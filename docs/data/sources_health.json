@@ -6,7 +6,7 @@
     "lang": "EN",
     "status": "error",
     "count": 0,
-    "updated_at": "2026-12-25T17:57:22.322773+00:00",
+    "updated_at": "2026-12-25T18:14:44.070301+00:00",
     "note": ""
   },
   {
@@ -16,7 +16,7 @@
     "lang": "EN",
     "status": "online",
     "count": 0,
-    "updated_at": "2026-12-25T17:57:22.322773+00:00",
+    "updated_at": "2026-12-25T18:14:44.070301+00:00",
     "note": ""
   },
   {
@@ -26,7 +26,7 @@
     "lang": "EN",
     "status": "online",
     "count": 4,
-    "updated_at": "2026-12-25T17:57:22.322773+00:00",
+    "updated_at": "2026-12-25T18:14:44.070301+00:00",
     "note": ""
   },
   {
@@ -36,7 +36,7 @@
     "lang": "EN",
     "status": "error",
     "count": 0,
-    "updated_at": "2026-12-25T17:57:22.322773+00:00",
+    "updated_at": "2026-12-25T18:14:44.070301+00:00",
     "note": "Client error '404 Not Found' for url 'https://www.ncl.com/about/careers/entertainment'\nFor more information check: https://developer.mozilla.org/en-US"
   },
   {
@@ -46,7 +46,7 @@
     "lang": "EN/IT",
     "status": "online",
     "count": 0,
-    "updated_at": "2026-12-25T17:57:22.322773+00:00",
+    "updated_at": "2026-12-25T18:14:44.070301+00:00",
     "note": ""
   },
   {
@@ -56,7 +56,7 @@
     "lang": "EN",
     "status": "online",
     "count": 0,
-    "updated_at": "2026-12-25T17:57:22.322773+00:00",
+    "updated_at": "2026-12-25T18:14:44.070301+00:00",
     "note": ""
   },
   {
@@ -66,7 +66,7 @@
     "lang": "EN",
     "status": "online",
     "count": 5,
-    "updated_at": "2026-12-25T17:57:22.322773+00:00",
+    "updated_at": "2026-12-25T18:14:44.070301+00:00",
     "note": ""
   },
   {
@@ -76,7 +76,7 @@
     "lang": "EN",
     "status": "error",
     "count": 0,
-    "updated_at": "2026-12-25T17:57:22.322773+00:00",
+    "updated_at": "2026-12-25T18:14:44.070301+00:00",
     "note": "Client error '404 Not Found' for url 'https://www.hollandamerica.com/en/us/careers'\nFor more information check: https://developer.mozilla.org/en-US/do"
   },
   {
@@ -86,7 +86,7 @@
     "lang": "EN",
     "status": "error",
     "count": 0,
-    "updated_at": "2026-12-25T17:57:22.322773+00:00",
+    "updated_at": "2026-12-25T18:14:44.070301+00:00",
     "note": "Client error '404 Not Found' for url 'https://www.cunard.com/en-gb/about-us/careers'\nFor more information check: https://developer.mozilla.org/en-US/d"
   },
   {
@@ -96,7 +96,7 @@
     "lang": "IT/EN",
     "status": "error",
     "count": 0,
-    "updated_at": "2026-12-25T17:57:22.322773+00:00",
+    "updated_at": "2026-12-25T18:14:44.070301+00:00",
     "note": "Client error '404 Not Found' for url 'https://www.costacruises.com/about-us/careers.html'\nFor more information check: https://developer.mozilla.org/en"
   },
   {
@@ -106,7 +106,7 @@
     "lang": "DE",
     "status": "online",
     "count": 1,
-    "updated_at": "2026-12-25T17:57:22.322773+00:00",
+    "updated_at": "2026-12-25T18:14:44.070301+00:00",
     "note": ""
   },
   {
@@ -116,7 +116,7 @@
     "lang": "DE",
     "status": "error",
     "count": 0,
-    "updated_at": "2026-12-25T17:57:22.322773+00:00",
+    "updated_at": "2026-12-25T18:14:44.070301+00:00",
     "note": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.tuicruises.com'. (_ssl.c:1011)"
   },
   {
@@ -126,7 +126,7 @@
     "lang": "EN",
     "status": "online",
     "count": 1,
-    "updated_at": "2026-12-25T17:57:22.322773+00:00",
+    "updated_at": "2026-12-25T18:14:44.070301+00:00",
     "note": ""
   },
   {
@@ -136,7 +136,7 @@
     "lang": "EN",
     "status": "online",
     "count": 4,
-    "updated_at": "2026-12-25T17:57:22.322773+00:00",
+    "updated_at": "2026-12-25T18:14:44.070301+00:00",
     "note": ""
   },
   {
@@ -146,7 +146,7 @@
     "lang": "EN",
     "status": "online",
     "count": 0,
-    "updated_at": "2026-12-25T17:57:22.322773+00:00",
+    "updated_at": "2026-12-25T18:14:44.070301+00:00",
     "note": ""
   },
   {
@@ -156,7 +156,7 @@
     "lang": "EN",
     "status": "error",
     "count": 0,
-    "updated_at": "2026-12-25T17:57:22.322773+00:00",
+    "updated_at": "2026-12-25T18:14:44.070301+00:00",
     "note": "Client error '404 Not Found' for url 'https://www.rssc.com/careers'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Stat"
   },
   {
@@ -166,7 +166,7 @@
     "lang": "EN",
     "status": "error",
     "count": 0,
-    "updated_at": "2026-12-25T17:57:22.322773+00:00",
+    "updated_at": "2026-12-25T18:14:44.070301+00:00",
     "note": "Client error '403 Forbidden' for url 'https://www.viking.com/careers'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/St"
   },
   {
@@ -176,7 +176,7 @@
     "lang": "EN",
     "status": "error",
     "count": 0,
-    "updated_at": "2026-12-25T17:57:22.322773+00:00",
+    "updated_at": "2026-12-25T18:14:44.070301+00:00",
     "note": "Client error '404 Not Found' for url 'https://www.fredolsencruises.com/about-us/careers'\nFor more information check: https://developer.mozilla.org/en-"
   },
   {
@@ -186,7 +186,7 @@
     "lang": "EN",
     "status": "error",
     "count": 0,
-    "updated_at": "2026-12-25T17:57:22.322773+00:00",
+    "updated_at": "2026-12-25T18:14:44.070301+00:00",
     "note": "Client error '404 Not Found' for url 'https://www.pocruises.com/about-us/careers'\nFor more information check: https://developer.mozilla.org/en-US/docs"
   },
   {
@@ -196,7 +196,7 @@
     "lang": "EN",
     "status": "error",
     "count": 0,
-    "updated_at": "2026-12-25T17:57:22.322773+00:00",
+    "updated_at": "2026-12-25T18:14:44.070301+00:00",
     "note": "Client error '404 Not Found' for url 'https://www.tui.co.uk/destinations/cruises/careers'\nFor more information check: https://developer.mozilla.org/en"
   },
   {
@@ -206,7 +206,7 @@
     "lang": "EN",
     "status": "online",
     "count": 0,
-    "updated_at": "2026-12-25T17:57:22.322773+00:00",
+    "updated_at": "2026-12-25T18:14:44.070301+00:00",
     "note": ""
   },
   {
@@ -216,7 +216,7 @@
     "lang": "EN",
     "status": "error",
     "count": 0,
-    "updated_at": "2026-12-25T17:57:22.322773+00:00",
+    "updated_at": "2026-12-25T18:14:44.070301+00:00",
     "note": "[Errno -2] Name or service not known"
   },
   {
@@ -226,7 +226,7 @@
     "lang": "EN",
     "status": "online",
     "count": 0,
-    "updated_at": "2026-12-25T17:57:22.322773+00:00",
+    "updated_at": "2026-12-25T18:14:44.070301+00:00",
     "note": ""
   },
   {
@@ -236,7 +236,7 @@
     "lang": "EN/FR",
     "status": "online",
     "count": 1,
-    "updated_at": "2026-12-25T17:57:22.322773+00:00",
+    "updated_at": "2026-12-25T18:14:44.070301+00:00",
     "note": ""
   },
   {
@@ -246,7 +246,7 @@
     "lang": "JA",
     "status": "error",
     "count": 0,
-    "updated_at": "2026-12-25T17:57:22.322773+00:00",
+    "updated_at": "2026-12-25T18:14:44.070301+00:00",
     "note": "Client error '404 Not Found' for url 'https://www.tokyodisneyresort.jp/dream/'\nFor more information check: https://developer.mozilla.org/en-US/docs/We"
   },
   {
@@ -256,7 +256,7 @@
     "lang": "EN",
     "status": "online",
     "count": 0,
-    "updated_at": "2026-12-25T17:57:22.322773+00:00",
+    "updated_at": "2026-12-25T18:14:44.070301+00:00",
     "note": ""
   },
   {
@@ -266,7 +266,7 @@
     "lang": "EN",
     "status": "online",
     "count": 0,
-    "updated_at": "2026-12-25T17:57:22.322773+00:00",
+    "updated_at": "2026-12-25T18:14:44.070301+00:00",
     "note": ""
   },
   {
@@ -276,7 +276,7 @@
     "lang": "JA",
     "status": "error",
     "count": 0,
-    "updated_at": "2026-12-25T17:57:22.322773+00:00",
+    "updated_at": "2026-12-25T18:14:44.070301+00:00",
     "note": ""
   },
   {
@@ -286,8 +286,8 @@
     "lang": "ZH/EN",
     "status": "error",
     "count": 0,
-    "updated_at": "2026-12-25T17:57:22.322773+00:00",
-    "note": ""
+    "updated_at": "2026-12-25T18:14:44.070301+00:00",
+    "note": "Client error '404 Not Found' for url 'https://www.universalbeijingresort.com/en/careers'\nFor more information check: https://developer.mozilla.org/en-"
   },
   {
     "id": "cirque_casting",
@@ -296,7 +296,7 @@
     "lang": "EN/FR",
     "status": "online",
     "count": 4,
-    "updated_at": "2026-12-25T17:57:22.322773+00:00",
+    "updated_at": "2026-12-25T18:14:44.070301+00:00",
     "note": ""
   },
   {
@@ -306,7 +306,7 @@
     "lang": "DE",
     "status": "online",
     "count": 0,
-    "updated_at": "2026-12-25T17:57:22.322773+00:00",
+    "updated_at": "2026-12-25T18:14:44.070301+00:00",
     "note": ""
   },
   {
@@ -316,7 +316,7 @@
     "lang": "DE",
     "status": "error",
     "count": 0,
-    "updated_at": "2026-12-25T17:57:22.322773+00:00",
+    "updated_at": "2026-12-25T18:14:44.070301+00:00",
     "note": "Client error '404 Not Found' for url 'https://www.phantasialand.de/de/job-karriere/'\nFor more information check: https://developer.mozilla.org/en-US/d"
   },
   {
@@ -326,7 +326,7 @@
     "lang": "NL",
     "status": "error",
     "count": 0,
-    "updated_at": "2026-12-25T17:57:22.322773+00:00",
+    "updated_at": "2026-12-25T18:14:44.070301+00:00",
     "note": ""
   },
   {
@@ -336,7 +336,7 @@
     "lang": "FR",
     "status": "error",
     "count": 0,
-    "updated_at": "2026-12-25T17:57:22.322773+00:00",
+    "updated_at": "2026-12-25T18:14:44.070301+00:00",
     "note": "Client error '403 Forbidden' for url 'https://www.puydufou.com/france/fr/rejoignez-nous'\nFor more information check: https://developer.mozilla.org/en-"
   },
   {
@@ -346,7 +346,7 @@
     "lang": "ES",
     "status": "error",
     "count": 0,
-    "updated_at": "2026-12-25T17:57:22.322773+00:00",
+    "updated_at": "2026-12-25T18:14:44.070301+00:00",
     "note": "Client error '404 Not Found' for url 'https://www.portaventuraworld.com/es/trabaja-con-nosotros'\nFor more information check: https://developer.mozilla"
   },
   {
@@ -356,7 +356,7 @@
     "lang": "EN",
     "status": "online",
     "count": 0,
-    "updated_at": "2026-12-25T17:57:22.322773+00:00",
+    "updated_at": "2026-12-25T18:14:44.070301+00:00",
     "note": ""
   },
   {
@@ -366,7 +366,7 @@
     "lang": "EN",
     "status": "online",
     "count": 0,
-    "updated_at": "2026-12-25T17:57:22.322773+00:00",
+    "updated_at": "2026-12-25T18:14:44.070301+00:00",
     "note": ""
   },
   {
@@ -376,7 +376,7 @@
     "lang": "EN",
     "status": "error",
     "count": 0,
-    "updated_at": "2026-12-25T17:57:22.322773+00:00",
+    "updated_at": "2026-12-25T18:14:44.070301+00:00",
     "note": "Client error '404 Not Found' for url 'https://www.sixflags.com/careers'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/"
   },
   {
@@ -386,7 +386,7 @@
     "lang": "EN",
     "status": "error",
     "count": 0,
-    "updated_at": "2026-12-25T17:57:22.322773+00:00",
+    "updated_at": "2026-12-25T18:14:44.070301+00:00",
     "note": "Client error '403 Forbidden' for url 'https://www.backstage.com/casting/open-casting-calls/dance-auditions/'\nFor more information check: https://devel"
   },
   {
@@ -396,7 +396,7 @@
     "lang": "EN",
     "status": "error",
     "count": 0,
-    "updated_at": "2026-12-25T17:57:22.322773+00:00",
+    "updated_at": "2026-12-25T18:14:44.070301+00:00",
     "note": "Client error '404 Not Found' for url 'https://jobs.thestage.co.uk/jobs/dance/'\nFor more information check: https://developer.mozilla.org/en-US/docs/We"
   },
   {
@@ -406,7 +406,7 @@
     "lang": "EN",
     "status": "online",
     "count": 13,
-    "updated_at": "2026-12-25T17:57:22.322773+00:00",
+    "updated_at": "2026-12-25T18:14:44.070301+00:00",
     "note": ""
   },
   {
@@ -416,7 +416,7 @@
     "lang": "EN",
     "status": "error",
     "count": 0,
-    "updated_at": "2026-12-25T17:57:22.322773+00:00",
+    "updated_at": "2026-12-25T18:14:44.070301+00:00",
     "note": "Client error '403 Forbidden' for url 'https://www.mandy.com/aa/jobs/dance'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HT"
   },
   {
@@ -426,7 +426,7 @@
     "lang": "EN",
     "status": "error",
     "count": 0,
-    "updated_at": "2026-12-25T17:57:22.322773+00:00",
+    "updated_at": "2026-12-25T18:14:44.070301+00:00",
     "note": "Client error '403 Forbidden' for url 'https://www.starnow.com/casting-calls/dancers/'\nFor more information check: https://developer.mozilla.org/en-US/"
   },
   {
@@ -436,7 +436,7 @@
     "lang": "EN",
     "status": "requires-setup",
     "count": 0,
-    "updated_at": "2026-12-25T17:57:22.322773+00:00",
+    "updated_at": "2026-12-25T18:14:44.070301+00:00",
     "note": "Client error '403 Forbidden' for url 'https://www.castingnetworks.com/casting-calls/'\nFor more information check: https://developer.mozilla.org/en-US/"
   },
   {
@@ -446,7 +446,7 @@
     "lang": "EN",
     "status": "online",
     "count": 20,
-    "updated_at": "2026-12-25T17:57:22.322773+00:00",
+    "updated_at": "2026-12-25T18:14:44.070301+00:00",
     "note": ""
   },
   {
@@ -456,7 +456,7 @@
     "lang": "EN",
     "status": "online",
     "count": 13,
-    "updated_at": "2026-12-25T17:57:22.322773+00:00",
+    "updated_at": "2026-12-25T18:14:44.070301+00:00",
     "note": ""
   },
   {
@@ -466,7 +466,7 @@
     "lang": "EN",
     "status": "online",
     "count": 11,
-    "updated_at": "2026-12-25T17:57:22.322773+00:00",
+    "updated_at": "2026-12-25T18:14:44.070301+00:00",
     "note": ""
   },
   {
@@ -476,7 +476,7 @@
     "lang": "EN",
     "status": "online",
     "count": 1,
-    "updated_at": "2026-12-25T17:57:22.322773+00:00",
+    "updated_at": "2026-12-25T18:14:44.070301+00:00",
     "note": ""
   },
   {
@@ -486,7 +486,7 @@
     "lang": "EN",
     "status": "error",
     "count": 0,
-    "updated_at": "2026-12-25T17:57:22.322773+00:00",
+    "updated_at": "2026-12-25T18:14:44.070301+00:00",
     "note": "Client error '404 Not Found' for url 'https://www.danceinforma.com/category/auditions/'\nFor more information check: https://developer.mozilla.org/en-U"
   },
   {
@@ -496,7 +496,7 @@
     "lang": "EN",
     "status": "online",
     "count": 0,
-    "updated_at": "2026-12-25T17:57:22.322773+00:00",
+    "updated_at": "2026-12-25T18:14:44.070301+00:00",
     "note": ""
   },
   {
@@ -506,7 +506,7 @@
     "lang": "EN",
     "status": "online",
     "count": 0,
-    "updated_at": "2026-12-25T17:57:22.322773+00:00",
+    "updated_at": "2026-12-25T18:14:44.070301+00:00",
     "note": ""
   },
   {
@@ -516,7 +516,7 @@
     "lang": "EN",
     "status": "online",
     "count": 1,
-    "updated_at": "2026-12-25T17:57:22.322773+00:00",
+    "updated_at": "2026-12-25T18:14:44.070301+00:00",
     "note": ""
   },
   {
@@ -526,7 +526,7 @@
     "lang": "EN",
     "status": "online",
     "count": 0,
-    "updated_at": "2026-12-25T17:57:22.322773+00:00",
+    "updated_at": "2026-12-25T18:14:44.070301+00:00",
     "note": ""
   },
   {
@@ -536,7 +536,7 @@
     "lang": "EN",
     "status": "online",
     "count": 6,
-    "updated_at": "2026-12-25T17:57:22.322773+00:00",
+    "updated_at": "2026-12-25T18:14:44.070301+00:00",
     "note": ""
   },
   {
@@ -546,7 +546,7 @@
     "lang": "EN",
     "status": "online",
     "count": 0,
-    "updated_at": "2026-12-25T17:57:22.322773+00:00",
+    "updated_at": "2026-12-25T18:14:44.070301+00:00",
     "note": ""
   },
   {
@@ -556,7 +556,7 @@
     "lang": "EN",
     "status": "online",
     "count": 0,
-    "updated_at": "2026-12-25T17:57:22.322773+00:00",
+    "updated_at": "2026-12-25T18:14:44.070301+00:00",
     "note": ""
   },
   {
@@ -566,7 +566,7 @@
     "lang": "EN",
     "status": "online",
     "count": 0,
-    "updated_at": "2026-12-25T17:57:22.322773+00:00",
+    "updated_at": "2026-12-25T18:14:44.070301+00:00",
     "note": ""
   },
   {
@@ -576,7 +576,7 @@
     "lang": "EN",
     "status": "online",
     "count": 0,
-    "updated_at": "2026-12-25T17:57:22.322773+00:00",
+    "updated_at": "2026-12-25T18:14:44.070301+00:00",
     "note": ""
   },
   {
@@ -586,7 +586,7 @@
     "lang": "DE",
     "status": "error",
     "count": 0,
-    "updated_at": "2026-12-25T17:57:22.322773+00:00",
+    "updated_at": "2026-12-25T18:14:44.070301+00:00",
     "note": "Client error '404 Not Found' for url 'https://www.tanznetz.de/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Stat"
   },
   {
@@ -596,7 +596,7 @@
     "lang": "DE/EN",
     "status": "error",
     "count": 0,
-    "updated_at": "2026-12-25T17:57:22.322773+00:00",
+    "updated_at": "2026-12-25T18:14:44.070301+00:00",
     "note": "Client error '404 Not Found' for url 'https://www.theapolis.de/en/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/"
   },
   {
@@ -604,9 +604,9 @@
     "name": "Kulturmanagement Tanz (DE)",
     "url": "https://www.kulturmanagement.net/",
     "lang": "DE",
-    "status": "online",
+    "status": "error",
     "count": 0,
-    "updated_at": "2026-12-25T17:57:22.322773+00:00",
+    "updated_at": "2026-12-25T18:14:44.070301+00:00",
     "note": ""
   },
   {
@@ -616,7 +616,7 @@
     "lang": "DE/EN",
     "status": "online",
     "count": 5,
-    "updated_at": "2026-12-25T17:57:22.322773+00:00",
+    "updated_at": "2026-12-25T18:14:44.070301+00:00",
     "note": ""
   },
   {
@@ -626,7 +626,7 @@
     "lang": "DE/EN",
     "status": "error",
     "count": 0,
-    "updated_at": "2026-12-25T17:57:22.322773+00:00",
+    "updated_at": "2026-12-25T18:14:44.070301+00:00",
     "note": "Client error '403 Forbidden' for url 'https://www.staatsoper.de/bayerisches-staatsballett'\nFor more information check: https://developer.mozilla.org/e"
   },
   {
@@ -636,7 +636,7 @@
     "lang": "DE/EN",
     "status": "online",
     "count": 5,
-    "updated_at": "2026-12-25T17:57:22.322773+00:00",
+    "updated_at": "2026-12-25T18:14:44.070301+00:00",
     "note": ""
   },
   {
@@ -646,7 +646,7 @@
     "lang": "FR",
     "status": "error",
     "count": 0,
-    "updated_at": "2026-12-25T17:57:22.322773+00:00",
+    "updated_at": "2026-12-25T18:14:44.070301+00:00",
     "note": "Client error '404 Not Found' for url 'https://www.cnd.fr/fr/page/103-auditions'\nFor more information check: https://developer.mozilla.org/en-US/docs/W"
   },
   {
@@ -656,7 +656,7 @@
     "lang": "FR/EN",
     "status": "error",
     "count": 0,
-    "updated_at": "2026-12-25T17:57:22.322773+00:00",
+    "updated_at": "2026-12-25T18:14:44.070301+00:00",
     "note": "Client error '404 Not Found' for url 'https://www.operadeparis.fr/en/auditions'\nFor more information check: https://developer.mozilla.org/en-US/docs/W"
   },
   {
@@ -666,7 +666,7 @@
     "lang": "ES",
     "status": "online",
     "count": 1,
-    "updated_at": "2026-12-25T17:57:22.322773+00:00",
+    "updated_at": "2026-12-25T18:14:44.070301+00:00",
     "note": ""
   },
   {
@@ -676,7 +676,7 @@
     "lang": "ES",
     "status": "online",
     "count": 2,
-    "updated_at": "2026-12-25T17:57:22.322773+00:00",
+    "updated_at": "2026-12-25T18:14:44.070301+00:00",
     "note": ""
   },
   {
@@ -686,7 +686,7 @@
     "lang": "ES/CA/EN",
     "status": "online",
     "count": 0,
-    "updated_at": "2026-12-25T17:57:22.322773+00:00",
+    "updated_at": "2026-12-25T18:14:44.070301+00:00",
     "note": ""
   },
   {
@@ -696,7 +696,7 @@
     "lang": "PT",
     "status": "error",
     "count": 0,
-    "updated_at": "2026-12-25T17:57:22.322773+00:00",
+    "updated_at": "2026-12-25T18:14:44.070301+00:00",
     "note": "Disallowed by robots.txt"
   },
   {
@@ -706,7 +706,7 @@
     "lang": "PT",
     "status": "online",
     "count": 0,
-    "updated_at": "2026-12-25T17:57:22.322773+00:00",
+    "updated_at": "2026-12-25T18:14:44.070301+00:00",
     "note": ""
   },
   {
@@ -716,7 +716,7 @@
     "lang": "IT/EN",
     "status": "online",
     "count": 2,
-    "updated_at": "2026-12-25T17:57:22.322773+00:00",
+    "updated_at": "2026-12-25T18:14:44.070301+00:00",
     "note": ""
   },
   {
@@ -726,7 +726,7 @@
     "lang": "JA",
     "status": "error",
     "count": 0,
-    "updated_at": "2026-12-25T17:57:22.322773+00:00",
+    "updated_at": "2026-12-25T18:14:44.070301+00:00",
     "note": "[Errno -3] Temporary failure in name resolution"
   },
   {
@@ -736,7 +736,7 @@
     "lang": "JA/EN",
     "status": "online",
     "count": 0,
-    "updated_at": "2026-12-25T17:57:22.322773+00:00",
+    "updated_at": "2026-12-25T18:14:44.070301+00:00",
     "note": ""
   },
   {
@@ -746,7 +746,7 @@
     "lang": "KO",
     "status": "online",
     "count": 0,
-    "updated_at": "2026-12-25T17:57:22.322773+00:00",
+    "updated_at": "2026-12-25T18:14:44.070301+00:00",
     "note": ""
   },
   {
@@ -756,7 +756,7 @@
     "lang": "KO",
     "status": "error",
     "count": 0,
-    "updated_at": "2026-12-25T17:57:22.322773+00:00",
+    "updated_at": "2026-12-25T18:14:44.070301+00:00",
     "note": ""
   },
   {
@@ -766,7 +766,7 @@
     "lang": "ZH",
     "status": "error",
     "count": 0,
-    "updated_at": "2026-12-25T17:57:22.322773+00:00",
+    "updated_at": "2026-12-25T18:14:44.070301+00:00",
     "note": "Server error '502 Bad Gateway' for url 'https://www.chinadance.cn/wudao/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTT"
   },
   {
@@ -776,7 +776,7 @@
     "lang": "ZH/EN",
     "status": "online",
     "count": 0,
-    "updated_at": "2026-12-25T17:57:22.322773+00:00",
+    "updated_at": "2026-12-25T18:14:44.070301+00:00",
     "note": ""
   },
   {
@@ -786,7 +786,7 @@
     "lang": "EN/AR",
     "status": "online",
     "count": 0,
-    "updated_at": "2026-12-25T17:57:22.322773+00:00",
+    "updated_at": "2026-12-25T18:14:44.070301+00:00",
     "note": ""
   },
   {
@@ -796,7 +796,7 @@
     "lang": "EN/AR",
     "status": "error",
     "count": 0,
-    "updated_at": "2026-12-25T17:57:22.322773+00:00",
+    "updated_at": "2026-12-25T18:14:44.070301+00:00",
     "note": "Client error '404 Not Found' for url 'https://mixfame.com/casting-calls/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTT"
   },
   {
@@ -806,7 +806,7 @@
     "lang": "RU",
     "status": "error",
     "count": 0,
-    "updated_at": "2026-12-25T17:57:22.322773+00:00",
+    "updated_at": "2026-12-25T18:14:44.070301+00:00",
     "note": ""
   },
   {
@@ -816,7 +816,7 @@
     "lang": "RU",
     "status": "online",
     "count": 0,
-    "updated_at": "2026-12-25T17:57:22.322773+00:00",
+    "updated_at": "2026-12-25T18:14:44.070301+00:00",
     "note": ""
   },
   {
@@ -826,7 +826,7 @@
     "lang": "RU",
     "status": "error",
     "count": 0,
-    "updated_at": "2026-12-25T17:57:22.322773+00:00",
+    "updated_at": "2026-12-25T18:14:44.070301+00:00",
     "note": "[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)"
   },
   {
@@ -836,7 +836,7 @@
     "lang": "RU",
     "status": "online",
     "count": 0,
-    "updated_at": "2026-12-25T17:57:22.322773+00:00",
+    "updated_at": "2026-12-25T18:14:44.070301+00:00",
     "note": ""
   },
   {
@@ -846,7 +846,7 @@
     "lang": "RU/EN",
     "status": "online",
     "count": 0,
-    "updated_at": "2026-12-25T17:57:22.322773+00:00",
+    "updated_at": "2026-12-25T18:14:44.070301+00:00",
     "note": ""
   },
   {
@@ -856,7 +856,7 @@
     "lang": "RU/EN",
     "status": "online",
     "count": 0,
-    "updated_at": "2026-12-25T17:57:22.322773+00:00",
+    "updated_at": "2026-12-25T18:14:44.070301+00:00",
     "note": ""
   },
   {
@@ -866,7 +866,7 @@
     "lang": "RU/EN",
     "status": "online",
     "count": 0,
-    "updated_at": "2026-12-25T17:57:22.322773+00:00",
+    "updated_at": "2026-12-25T18:14:44.070301+00:00",
     "note": ""
   },
   {
@@ -876,7 +876,7 @@
     "lang": "EN/RU",
     "status": "online",
     "count": 0,
-    "updated_at": "2026-12-25T17:57:22.322773+00:00",
+    "updated_at": "2026-12-25T18:14:44.070301+00:00",
     "note": ""
   },
   {
@@ -886,7 +886,7 @@
     "lang": "RU/EN",
     "status": "online",
     "count": 0,
-    "updated_at": "2026-12-25T17:57:22.322773+00:00",
+    "updated_at": "2026-12-25T18:14:44.070301+00:00",
     "note": ""
   },
   {
@@ -896,7 +896,7 @@
     "lang": "RU/EN",
     "status": "online",
     "count": 0,
-    "updated_at": "2026-12-25T17:57:22.322773+00:00",
+    "updated_at": "2026-12-25T18:14:44.070301+00:00",
     "note": ""
   },
   {
@@ -906,7 +906,7 @@
     "lang": "EN/RU",
     "status": "online",
     "count": 0,
-    "updated_at": "2026-12-25T17:57:22.322773+00:00",
+    "updated_at": "2026-12-25T18:14:44.070301+00:00",
     "note": ""
   },
   {
@@ -916,7 +916,7 @@
     "lang": "EN/RU",
     "status": "online",
     "count": 0,
-    "updated_at": "2026-12-25T17:57:22.322773+00:00",
+    "updated_at": "2026-12-25T18:14:44.070301+00:00",
     "note": ""
   },
   {
@@ -926,7 +926,7 @@
     "lang": "RU/EN",
     "status": "online",
     "count": 0,
-    "updated_at": "2026-12-25T17:57:22.322773+00:00",
+    "updated_at": "2026-12-25T18:14:44.070301+00:00",
     "note": ""
   },
   {
@@ -936,7 +936,7 @@
     "lang": "EN/RU",
     "status": "online",
     "count": 0,
-    "updated_at": "2026-12-25T17:57:22.322773+00:00",
+    "updated_at": "2026-12-25T18:14:44.070301+00:00",
     "note": ""
   },
   {
@@ -946,7 +946,7 @@
     "lang": "EN/RU",
     "status": "online",
     "count": 0,
-    "updated_at": "2026-12-25T17:57:22.322773+00:00",
+    "updated_at": "2026-12-25T18:14:44.070301+00:00",
     "note": ""
   },
   {
@@ -956,7 +956,7 @@
     "lang": "RU/EN",
     "status": "online",
     "count": 0,
-    "updated_at": "2026-12-25T17:57:22.322773+00:00",
+    "updated_at": "2026-12-25T18:14:44.070301+00:00",
     "note": ""
   },
   {
@@ -966,7 +966,7 @@
     "lang": "EN/RU",
     "status": "online",
     "count": 0,
-    "updated_at": "2026-12-25T17:57:22.322773+00:00",
+    "updated_at": "2026-12-25T18:14:44.070301+00:00",
     "note": ""
   },
   {
@@ -976,7 +976,7 @@
     "lang": "EN/RU/ES",
     "status": "online",
     "count": 0,
-    "updated_at": "2026-12-25T17:57:22.322773+00:00",
+    "updated_at": "2026-12-25T18:14:44.070301+00:00",
     "note": ""
   },
   {
@@ -986,7 +986,7 @@
     "lang": "EN/FR/DE",
     "status": "online",
     "count": 0,
-    "updated_at": "2026-12-25T17:57:22.322773+00:00",
+    "updated_at": "2026-12-25T18:14:44.070301+00:00",
     "note": ""
   },
   {
@@ -996,7 +996,7 @@
     "lang": "EN/KO",
     "status": "online",
     "count": 0,
-    "updated_at": "2026-12-25T17:57:22.322773+00:00",
+    "updated_at": "2026-12-25T18:14:44.070301+00:00",
     "note": ""
   },
   {
@@ -1006,7 +1006,7 @@
     "lang": "RU/EN",
     "status": "online",
     "count": 0,
-    "updated_at": "2026-12-25T17:57:22.322773+00:00",
+    "updated_at": "2026-12-25T18:14:44.070301+00:00",
     "note": ""
   },
   {
@@ -1016,7 +1016,7 @@
     "lang": "EN/RU",
     "status": "online",
     "count": 0,
-    "updated_at": "2026-12-25T17:57:22.322773+00:00",
+    "updated_at": "2026-12-25T18:14:44.070301+00:00",
     "note": ""
   },
   {
@@ -1026,7 +1026,7 @@
     "lang": "Multi",
     "status": "requires-setup",
     "count": 0,
-    "updated_at": "2026-12-25T17:57:22.322773+00:00",
+    "updated_at": "2026-12-25T18:14:44.070301+00:00",
     "note": "requires-setup: META_ACCESS_TOKEN / META_PAGE_IDS not set"
   },
   {
@@ -1036,7 +1036,7 @@
     "lang": "Multi",
     "status": "requires-setup",
     "count": 0,
-    "updated_at": "2026-12-25T17:57:22.322773+00:00",
+    "updated_at": "2026-12-25T18:14:44.070301+00:00",
     "note": "requires-setup: META_ACCESS_TOKEN / META_PAGE_IDS not set"
   }
 ]
