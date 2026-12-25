@@ -311,6 +311,7 @@ PWA_HTML = """<!DOCTYPE html>
     .top-tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; align-items: center; justify-content: space-between; }
     .tab-group { display: flex; flex-wrap: wrap; gap: 8px; }
     .tab-btn.active { border-color: var(--gold); color: var(--gold); }
+    .summary-line { font-size: 0.85rem; color: var(--muted); margin-bottom: 10px; display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
 
     .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); gap: 14px; }
     .card {
@@ -402,6 +403,7 @@ PWA_HTML = """<!DOCTYPE html>
         <button class="tab-btn" data-view="health" id="tab-health">Источники (104)</button>
       </div>
       <div class="tab-group">
+        <button id="btn-reset-filters">Сбросить фильтры</button>
         <button id="btn-toggle-filters">Фильтры</button>
         <button id="btn-save-preset">+ Свой пресет</button>
       </div>
@@ -438,6 +440,7 @@ PWA_HTML = """<!DOCTYPE html>
           <option value="asia">Азия / Asia</option>
           <option value="middle_east">Ближний Восток</option>
           <option value="latin_america">Латинская Америка</option>
+          <option value="other">Другое / Other</option>
         </select>
       </div>
       <div class="field"><label id="l-minpay">Мин. USD/мес: <span id="v-minpay">0</span></label><input id="f-minpay" type="range" min="0" max="7000" step="100" value="0" /></div>
@@ -450,11 +453,12 @@ PWA_HTML = """<!DOCTYPE html>
           <option value="show">Шоу / Show</option>
           <option value="season">Сезон / Season</option>
           <option value="gig">Разовый / Gig</option>
+          <option value="other">Другое / Other</option>
         </select>
       </div>
       <div class="field"><label id="l-couple">Пара (Couple)</label>
         <select id="f-couple">
-          <option value="">Не важно</option>
+          <option value="">Не важно (все)</option>
           <option value="true">Да (Couple)</option>
           <option value="false">Соло / Нет</option>
         </select>
@@ -502,6 +506,7 @@ PWA_HTML = """<!DOCTYPE html>
       </div>
     </section>
 
+    <div class="summary-line" id="contracts-summary"></div>
     <section id="view-contracts" class="grid"></section>
     <section id="view-tracker" style="display:none"></section>
     <section id="view-health" style="display:none"></section>
@@ -528,18 +533,19 @@ PWA_HTML = """<!DOCTYPE html>
 
   <script>
     const BUILTIN_PRESETS = [
+      { id: "all_contracts", name: "Все контракты", filters: { genre: "", couple: "" } },
       { id: "ballroom_couple", name: "Бальная пара — Latin + Standard, couple=true", filters: { genre: "latin", couple: "true" } },
-      { id: "classical", name: "Классика", filters: { genre: "classical" } },
-      { id: "neoclassical", name: "Неоклассика", filters: { genre: "neoclassical" } },
-      { id: "contemporary", name: "Контемп", filters: { genre: "contemporary" } },
-      { id: "modern", name: "Модерн", filters: { genre: "modern" } },
-      { id: "jazz", name: "Джаз", filters: { genre: "jazz" } },
-      { id: "hiphop", name: "Хип-хоп/стрит", filters: { genre: "hiphop" } },
-      { id: "ballroom", name: "Бальные", filters: { genre: "ballroom" } },
-      { id: "musical", name: "Мюзикл/шоу", filters: { genre: "musical" } },
-      { id: "acro", name: "Акро", filters: { genre: "acro" } },
-      { id: "kpop", name: "K-pop", filters: { genre: "kpop" } },
-      { id: "folk", name: "Народные", filters: { genre: "folk" } },
+      { id: "classical", name: "Классика", filters: { genre: "classical", couple: "" } },
+      { id: "neoclassical", name: "Неоклассика", filters: { genre: "neoclassical", couple: "" } },
+      { id: "contemporary", name: "Контемп", filters: { genre: "contemporary", couple: "" } },
+      { id: "modern", name: "Модерн", filters: { genre: "modern", couple: "" } },
+      { id: "jazz", name: "Джаз", filters: { genre: "jazz", couple: "" } },
+      { id: "hiphop", name: "Хип-хоп/стрит", filters: { genre: "hiphop", couple: "" } },
+      { id: "ballroom", name: "Бальные", filters: { genre: "ballroom", couple: "" } },
+      { id: "musical", name: "Мюзикл/шоу", filters: { genre: "musical", couple: "" } },
+      { id: "acro", name: "Акро", filters: { genre: "acro", couple: "" } },
+      { id: "kpop", name: "K-pop", filters: { genre: "kpop", couple: "" } },
+      { id: "folk", name: "Народные", filters: { genre: "folk", couple: "" } },
     ];
 
     const SYNONYMS = {
@@ -567,7 +573,7 @@ PWA_HTML = """<!DOCTYPE html>
       customPresets: JSON.parse(localStorage.getItem("dcr_presets") || "[]"),
       profile: JSON.parse(localStorage.getItem("dcr_profile") || "{}"),
       seenIds: new Set(JSON.parse(localStorage.getItem("dcr_seen_ids") || "[]")),
-      activePreset: "ballroom_couple",
+      activePreset: "all_contracts",
       lastAction: null,
     };
 
@@ -624,6 +630,25 @@ PWA_HTML = """<!DOCTYPE html>
       return max ? Math.round((pts / max) * 100) : null;
     }
 
+    function resetAllFilters() {
+      document.getElementById("f-search").value = "";
+      document.getElementById("f-genre").value = "";
+      document.getElementById("f-region").value = "";
+      document.getElementById("f-minpay").value = "0";
+      document.getElementById("v-minpay").textContent = "0";
+      document.getElementById("f-type").value = "";
+      document.getElementById("f-couple").value = "";
+      document.getElementById("f-visa").value = "";
+      document.getElementById("f-housing").value = "";
+      document.getElementById("f-flights").value = "";
+      document.getElementById("f-deadline").value = "";
+      document.getElementById("f-source").value = "";
+      document.getElementById("f-neg").value = "";
+      document.getElementById("f-sort").value = "score";
+      state.activePreset = "all_contracts";
+      renderAll();
+    }
+
     function getFilteredContracts() {
       const q = document.getElementById("f-search").value.trim().toLowerCase();
       const genre = document.getElementById("f-genre").value;
@@ -641,7 +666,7 @@ PWA_HTML = """<!DOCTYPE html>
 
       let list = state.contracts.filter(c => {
         if (state.hidden.includes(c.id)) return false;
-        if (c.total_value_score < minPay) return false;
+        if ((c.total_value_score || 0) < minPay) return false;
         if (region && c.location?.region !== region) return false;
         if (cType && c.contract_type !== cType) return false;
         if (couple === "true" && c.couple !== true) return false;
@@ -663,7 +688,7 @@ PWA_HTML = """<!DOCTYPE html>
         }
 
         if (srcQ) {
-          const sMatch = (c.sources || []).some(s => (s.name + " " + s.url).toLowerCase().includes(srcQ));
+          const sMatch = (c.sources || []).some(s => ((s.name || "") + " " + (s.url || "")).toLowerCase().includes(srcQ));
           if (!sMatch) return false;
         }
 
@@ -723,9 +748,16 @@ PWA_HTML = """<!DOCTYPE html>
 
     function renderContracts() {
       const wrap = document.getElementById("view-contracts");
+      const summary = document.getElementById("contracts-summary");
+      const visibleTotal = state.contracts.filter(c => !state.hidden.includes(c.id)).length;
       const items = getFilteredContracts();
+
+      summary.innerHTML = state.lang === "ru"
+        ? `<span>Показано: <b>${items.length}</b> из <b>${visibleTotal}</b> контрактов</span>${state.hidden.length ? `<button onclick="unhideAll()">Показать скрытые (${state.hidden.length})</button>` : ""}`
+        : `<span>Showing: <b>${items.length}</b> of <b>${visibleTotal}</b> contracts</span>${state.hidden.length ? `<button onclick="unhideAll()">Show hidden (${state.hidden.length})</button>` : ""}`;
+
       if (!items.length) {
-        wrap.innerHTML = `<div class="card"><p>${state.lang === "ru" ? "Подходящих контрактов по текущим фильтрам нет." : "No contracts match current filters."}</p></div>`;
+        wrap.innerHTML = `<div class="card"><p>${state.lang === "ru" ? "Подходящих контрактов по текущим фильтрам нет. Нажмите «Все контракты» или «Сбросить фильтры»." : "No contracts match current filters. Click 'Все контракты' or 'Сбросить фильтры'."}</p></div>`;
         return;
       }
 
@@ -808,6 +840,12 @@ PWA_HTML = """<!DOCTYPE html>
       items.forEach(c => state.seenIds.add(c.id));
       saveLocal();
     }
+
+    window.unhideAll = () => {
+      state.hidden = [];
+      saveLocal();
+      renderContracts();
+    };
 
     window.setTrackerStatus = (id, st) => {
       const prev = state.tracker[id] || "";
@@ -921,6 +959,7 @@ PWA_HTML = """<!DOCTYPE html>
       renderAll();
     };
     document.getElementById("btn-reload").onclick = () => loadData();
+    document.getElementById("btn-reset-filters").onclick = () => resetAllFilters();
     document.getElementById("btn-toggle-filters").onclick = () => {
       document.getElementById("filters-panel").classList.toggle("mobile-sheet");
     };
@@ -992,8 +1031,8 @@ PWA_HTML = """<!DOCTYPE html>
       navigator.serviceWorker.register("sw.js").catch(() => {});
     }
 
-    document.getElementById("f-genre").value = "latin";
-    document.getElementById("f-couple").value = "true";
+    document.getElementById("f-genre").value = "";
+    document.getElementById("f-couple").value = "";
     loadData();
   </script>
 </body>
