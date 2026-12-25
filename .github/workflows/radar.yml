@@ -1,0 +1,41 @@
+name: Dance Contract Radar
+
+on:
+  schedule:
+    - cron: "0 */2 * * *"
+    - cron: "0 9 */25 * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  run-radar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run Dance Contract Radar (auto-bootstrap PWA + data)
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          META_ACCESS_TOKEN: ${{ secrets.META_ACCESS_TOKEN }}
+          META_PAGE_IDS: ${{ secrets.META_PAGE_IDS }}
+        run: |
+          pip install -q httpx beautifulsoup4 feedparser
+          python radar.py
+
+      - name: Commit PWA & data updates
+        run: |
+          git config user.name "radar-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/ data/
+          if ! git diff --staged --quiet; then
+            git commit -m "chore(radar): sync PWA and contracts data [skip ci]"
+            git push
+          fi
