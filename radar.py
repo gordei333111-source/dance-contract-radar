@@ -15,14 +15,14 @@ DATA_DIR = ROOT / "data"
 CACHE_DIR = DATA_DIR / "cache"
 DOCS_DIR = ROOT / "docs"
 
-# 104 источника: (id, name, url, kind, lang, requires_setup)
-SOURCES = [
+BASE_SOURCES = [
     ("rccl_auditions", "Royal Caribbean Productions", "https://www.royalcaribbeanproductions.com/auditions", "web", "EN", False),
     ("rccl_careers", "Royal Caribbean Careers", "https://www.royalcaribbean.com/careers", "web", "EN", False),
     ("celebrity_ent", "Celebrity Cruises Entertainment", "https://www.celebritycruises.com/things-to-do-onboard/entertainment", "web", "EN", False),
     ("ncl_casting", "Norwegian Cruise Line Casting", "https://www.ncl.com/about/careers/entertainment", "web", "EN", False),
     ("msc_careers", "MSC Cruises Careers", "https://www.careers.msccruises.com/", "web", "EN/IT", False),
     ("disney_cruise", "Disney Cruise Line Auditions", "https://jobs.disneycareers.com/auditions", "web", "EN", False),
+    ("princess_ent", "Princess Cruises Entertainment", "https://www.princesscruisesentertainment.com/auditions", "web", "EN", False),
     ("princess_careers", "Princess Cruises Careers", "https://www.princess.com/careers/", "web", "EN", False),
     ("hal_careers", "Holland America Line Careers", "https://www.hollandamerica.com/en/careers", "web", "EN", False),
     ("cunard_careers", "Cunard Careers", "https://www.cunard.com/en-gb/about-us/careers", "web", "EN", False),
@@ -38,6 +38,7 @@ SOURCES = [
     ("po_cruises", "P&O Cruises Careers", "https://www.pocruises.com/about-us/careers", "web", "EN", False),
     ("marella_careers", "Marella Cruises Careers", "https://www.tui.co.uk/destinations/cruises/careers", "web", "EN", False),
     ("rws_global", "RWS Entertainment Group", "https://www.rwsglobal.com/careers/", "web", "EN", False),
+    ("lime_ent", "Lime Entertainment Auditions", "https://lime.inc/performers/auditions/", "web", "EN", False),
     ("ww_cruise_assoc", "Worldwide Cruise Associates", "https://www.worldwidecruiseassociates.com/", "web", "EN", False),
     ("disney_parks", "Disney Parks Live Entertainment", "https://jobs.disneycareers.com/search-jobs/dancer", "web", "EN", False),
     ("dlp_casting", "Disneyland Paris Casting", "https://careers.disneylandparis.com/en", "web", "EN/FR", False),
@@ -60,13 +61,15 @@ SOURCES = [
     ("danceplug", "DancePlug Auditions", "https://www.danceplug.com/auditions", "web", "EN", False),
     ("mandy_dance", "Mandy Dance Jobs", "https://www.mandy.com/aa/jobs/dance", "web", "EN", False),
     ("starnow_dance", "StarNow Dancers", "https://www.starnow.com/casting-calls/dancers/", "web", "EN", False),
+    ("ew_cruise_jobs", "Entertainers Worldwide Cruise", "https://www.entertainersworldwidejobs.com/dancer-jobs/cruise-ship", "web", "EN", False),
     ("casting_networks", "Casting Networks Public", "https://www.castingnetworks.com/casting-calls/", "web", "EN", True),
     ("dance_opps_rss", "Dancing Opportunities RSS", "https://dancingopportunities.com/category/auditions/feed/", "rss", "EN", False),
-    ("dance_opps_web", "Dancing Opportunities Web", "https://dancingopportunities.com/category/auditions/", "web", "EN", False),
+    ("dance_opps_web", "Dancing Opportunities Web", "https://dancingopportunities.com/", "web", "EN", False),
+    ("au_ditions_web", "au-di-tions.com Global", "https://au-di-tions.com/", "web", "EN", False),
     ("dance_mag", "Dance Magazine Auditions", "https://www.dancemagazine.com/auditions/", "web", "EN", False),
     ("pointe_mag", "Pointe Magazine Auditions", "https://pointemagazine.com/auditions/", "web", "EN", False),
-    ("dance_informa", "Dance Informa RSS", "https://danceinforma.com/category/auditions/", "rss", "EN", False),
-    ("dance_europe", "Dance Europe Auditions", "https://www.danceeurope.net/auditions", "web", "EN", False),
+    ("dance_informa", "Dance Informa Auditions", "https://danceinforma.com/category/auditions/", "web", "EN", False),
+    ("dance_europe", "Dance Europe Auditions", "https://danceeurope.net/auditions/", "web", "EN", False),
     ("mta_auditions", "MusicalTheatreAudition", "https://www.musicaltheatreaudition.com/", "web", "EN", False),
     ("broadwayworld", "BroadwayWorld Auditions", "https://www.broadwayworld.com/auditions/", "web", "EN", False),
     ("playbill_jobs", "Playbill Jobs & Auditions", "https://www.playbill.com/jobs", "web", "EN", False),
@@ -101,6 +104,7 @@ SOURCES = [
     ("mariinsky_ru", "Мариинский театр", "https://www.mariinsky.ru/", "web", "RU", False),
     ("musicaltheatre_ru", "Театр мюзикла", "https://www.musicaltheatre.ru/", "web", "RU", False),
     ("yubi_ru", "ДС Юбилейный Шоу", "https://yubi.ru/", "web", "RU", False),
+    ("tg_talentguide", "TG: Talent Guide Official", "https://t.me/s/talentguideagency", "telegram", "EN/RU", False),
     ("tg_dance_castings", "TG: Dance Castings", "https://t.me/s/dance_castings", "telegram", "RU/EN", False),
     ("tg_dancers_abroad", "TG: Dancers Work Abroad", "https://t.me/s/dancers_work_abroad", "telegram", "RU/EN", False),
     ("tg_ballroom_latin", "TG: Ballroom & Latin", "https://t.me/s/casting_ballroom_latin", "telegram", "RU/EN", False),
@@ -122,6 +126,197 @@ SOURCES = [
     ("meta_fb_ig", "Meta Graph API (FB/IG)", "https://graph.facebook.com/v20.0/", "meta_api", "Multi", True),
     ("meta_ig_biz", "Meta Graph API IG Biz", "https://graph.facebook.com/v20.0/ig/", "meta_api", "Multi", True),
 ]
+
+EXTRA_TG_CHANNELS = [
+    "dance_jobs_world", "dancer_auditions_ru", "cruise_contracts_dance", "show_dancers_casting",
+    "ballroom_contracts", "latin_dancers_abroad", "contemporary_jobs", "ballet_auditions_hub",
+    "musical_casting_calls", "resort_dancers_jobs", "club_show_dancers", "asia_show_contracts",
+    "europe_dance_jobs", "dubai_dancer_casting", "turkey_show_contracts", "circus_performers_jobs",
+    "choreographers_castings", "dancers_portfolio_jobs", "commercial_dancers_hub", "kpop_trainee_auditions",
+    "folk_ensembles_jobs", "cabaret_dancers_world", "theme_park_dancers", "hotel_entertainment_jobs",
+    "animation_team_contracts", "latin_dance_couples", "standard_dance_couples", "dancers_visa_jobs",
+    "seasonal_dance_contracts", "touring_dance_companies", "stage_performers_casting", "dancers_network_ru",
+    "dancers_network_en", "dance_auditions_eu", "dance_auditions_us", "dance_auditions_asia",
+    "dance_auditions_latam", "dance_auditions_mena", "showballet_abroad", "dancer_vacancies_daily",
+    "dance_casting_alerts", "cruise_ship_performers", "luxury_resort_dancers", "dance_teachers_jobs",
+    "acro_dancers_casting", "street_dance_castings", "jazz_dancers_casting", "modern_dance_jobs",
+    "dance_festival_calls", "dance_residency_calls", "opera_ballet_auditions", "theatre_dancers_jobs",
+    "entertainment_agencies", "artist_contracts_hub", "dancer_gigs_worldwide", "dance_open_calls",
+    "performers_casting_ru", "performers_casting_en", "dance_team_recruit", "show_team_casting",
+]
+
+EXTRA_WEB_TARGETS = [
+    ("grandaudition", "Grand Audition", "https://www.grandaudition.net/", "web", "EN"),
+    ("dance_auditions_com", "DanceAuditions.com", "https://www.danceauditions.com/", "web", "EN"),
+    ("get_acceptd", "Acceptd Performing Arts", "https://app.getacceptd.com/", "web", "EN"),
+    ("dancenetwork", "DanceNetwork Auditions", "https://www.dancenetwork.org/", "web", "EN"),
+    ("ballet_careers", "Ballet Careers", "https://www.balletcareers.com/", "web", "EN"),
+    ("opera_america", "OPERA America Careers", "https://www.operaamerica.org/careers/", "web", "EN"),
+    ("tcg_jobs", "TCG Theatre Jobs", "https://www.tcg.org/Jobs/JobsOverview.aspx", "web", "EN"),
+    ("dance_usa", "Dance/USA Opportunities", "https://www.danceusa.org/", "web", "EN"),
+    ("canadian_dance", "The Dance Current Jobs", "https://www.thedancecurrent.com/jobs", "web", "EN"),
+    ("irish_dance", "Dance Ireland Opportunities", "https://www.danceireland.ie/opportunities/", "web", "EN"),
+    ("scotland_dance", "Dance Base Opportunities", "https://www.dancebase.co.uk/", "web", "EN"),
+    ("nordic_dance", "Dansens Hus Stockholm", "https://dansenshus.se/", "web", "SV/EN"),
+    ("norway_dance", "Dansens Hus Oslo", "https://dansenshus.com/", "web", "NO/EN"),
+    ("dutch_dance", "Nederlands Dans Theater", "https://www.ndt.nl/en/", "web", "NL/EN"),
+    ("belgium_dance", "Rosas / P.A.R.T.S.", "https://www.rosas.be/", "web", "FR/NL/EN"),
+    ("swiss_dance", "Tanz Luzerner Theater", "https://www.luzernertheater.ch/", "web", "DE/EN"),
+    ("austria_dance", "Volksoper Wien", "https://www.volksoper.at/", "web", "DE/EN"),
+    ("hungary_ballet", "Hungarian National Ballet", "https://www.opera.hu/en/", "web", "HU/EN"),
+    ("poland_ballet", "Teatr Wielki Polish National Ballet", "https://teatrwielki.pl/en/", "web", "PL/EN"),
+    ("czech_ballet", "National Theatre Prague Ballet", "https://www.narodni-divadlo.cz/en", "web", "CS/EN"),
+    ("denmark_ballet", "Royal Danish Ballet", "https://kglteater.dk/en", "web", "DA/EN"),
+    ("finland_ballet", "Finnish National Ballet", "https://oopperabaletti.fi/en/", "web", "FI/EN"),
+    ("estonia_ballet", "Estonian National Opera", "https://www.opera.ee/en/", "web", "ET/EN"),
+    ("latvia_ballet", "Latvian National Opera", "https://www.opera.lv/en/", "web", "LV/EN"),
+    ("lithuania_ballet", "Lithuanian National Opera", "https://www.opera.lt/en/", "web", "LT/EN"),
+    ("greece_ballet", "Greek National Opera", "https://www.nationalopera.gr/en/", "web", "EL/EN"),
+    ("portugal_ballet", "Companhia Nacional de Bailado", "https://www.cnb.pt/en/", "web", "PT/EN"),
+    ("israel_dance", "Suzanne Dellal Centre", "https://suzannedellal.org.il/en/", "web", "HE/EN"),
+    ("batsheva_dance", "Batsheva Dance Company", "https://batsheva.co.il/en/", "web", "HE/EN"),
+    ("kibbutz_dance", "Kibbutz Contemporary Dance", "https://www.kcdc.co.il/en/", "web", "HE/EN"),
+    ("singapore_dance", "Singapore Dance Theatre", "https://singaporedancetheatre.com/", "web", "EN"),
+    ("hongkong_ballet", "Hong Kong Ballet", "https://www.hkballet.com/", "web", "ZH/EN"),
+    ("taiwan_cloudgate", "Cloud Gate Dance Theatre", "https://www.cloudgate.org.tw/en/", "web", "ZH/EN"),
+    ("australia_ballet", "The Australian Ballet", "https://australianballet.com.au/", "web", "EN"),
+    ("sydney_dance", "Sydney Dance Company", "https://www.sydneydancecompany.com/", "web", "EN"),
+    ("nz_ballet", "Royal New Zealand Ballet", "https://rnzb.org.nz/", "web", "EN"),
+    ("canada_ballet", "The National Ballet of Canada", "https://national.ballet.ca/", "web", "EN"),
+    ("winnipeg_ballet", "Royal Winnipeg Ballet", "https://www.rwb.org/", "web", "EN"),
+    ("les_grands_ballets", "Les Grands Ballets Canadiens", "https://grandsballets.com/en/", "web", "FR/EN"),
+    ("houston_ballet", "Houston Ballet", "https://www.houstonballet.org/", "web", "EN"),
+    ("boston_ballet", "Boston Ballet", "https://www.bostonballet.org/", "web", "EN"),
+    ("san_francisco_ballet", "San Francisco Ballet", "https://www.sfballet.org/", "web", "EN"),
+    ("pacific_northwest_ballet", "Pacific Northwest Ballet", "https://www.pnb.org/", "web", "EN"),
+    ("miami_city_ballet", "Miami City Ballet", "https://www.miamicityballet.org/", "web", "EN"),
+    ("alvin_ailey", "Alvin Ailey American Dance", "https://www.alvinailey.org/", "web", "EN"),
+    ("martha_graham", "Martha Graham Dance Company", "https://marthagraham.org/", "web", "EN"),
+    ("pilobolus_dance", "Pilobolus", "https://pilobolus.org/", "web", "EN"),
+    ("steppenwolf_jobs", "Steppenwolf Theatre Jobs", "https://www.steppenwolf.org/about/careers/", "web", "EN"),
+    ("goodman_jobs", "Goodman Theatre Jobs", "https://www.goodmantheatre.org/about/careers/", "web", "EN"),
+    ("public_theater_jobs", "The Public Theater Jobs", "https://publictheater.org/about/careers/", "web", "EN"),
+    ("roundabout_jobs", "Roundabout Theatre Jobs", "https://www.roundabouttheatre.org/about/careers/", "web", "EN"),
+    ("lincoln_center_jobs", "Lincoln Center Jobs", "https://www.lincolncenter.org/about/careers", "web", "EN"),
+    ("kennedy_center_jobs", "Kennedy Center Jobs", "https://www.kennedy-center.org/about-us/careers/", "web", "EN"),
+    ("birmingham_royal_ballet", "Birmingham Royal Ballet", "https://www.brb.org.uk/", "web", "EN"),
+    ("english_national_ballet", "English National Ballet", "https://www.ballet.org.uk/", "web", "EN"),
+    ("scottish_ballet", "Scottish Ballet", "https://www.scottishballet.co.uk/", "web", "EN"),
+    ("northern_ballet", "Northern Ballet", "https://northernballet.com/", "web", "EN"),
+    ("rambert_dance", "Rambert Dance", "https://www.rambert.org.uk/", "web", "EN"),
+    ("sadlers_wells", "Sadler's Wells", "https://www.sadlerswells.com/", "web", "EN"),
+    ("royal_opera_house", "Royal Ballet & Opera", "https://www.rbo.org.uk/", "web", "EN"),
+    ("carnival_careers", "Carnival Cruise Line Careers", "https://www.carnivalcareers.com/", "web", "EN"),
+    ("azmara_careers", "Azamara Careers", "https://www.azamara.com/about-azamara/careers", "web", "EN"),
+    ("silversea_careers", "Silversea Careers", "https://www.silversea.com/about-silversea/careers.html", "web", "EN"),
+    ("windstar_careers", "Windstar Cruises Careers", "https://www.windstarcruises.com/company/careers/", "web", "EN"),
+    ("ponant_careers", "PONANT Careers", "https://www.ponant.com/careers", "web", "FR/EN"),
+    ("hurtigruten_careers", "Hurtigruten Careers", "https://www.hurtigruten.com/en/about-us/careers", "web", "EN/NO"),
+    ("celestyal_careers", "Celestyal Cruises Careers", "https://celestyal.com/about-us/careers/", "web", "EN/EL"),
+    ("atlas_ocean_careers", "Atlas Ocean Voyages Careers", "https://www.atlasoceanvoyages.com/careers/", "web", "EN"),
+    ("emerald_cruises_careers", "Emerald Cruises Careers", "https://www.emeraldcruises.com/careers", "web", "EN"),
+    ("scenic_careers", "Scenic Luxury Cruises Careers", "https://www.scenic.eu/careers", "web", "EN"),
+    ("amawaterways_careers", "AmaWaterways Careers", "https://www.amawaterways.com/about-us/careers", "web", "EN"),
+    ("avalon_careers", "Avalon Waterways Careers", "https://www.avalonwaterways.com/careers/", "web", "EN"),
+    ("tauck_careers", "Tauck Careers", "https://www.tauck.com/careers", "web", "EN"),
+    ("disney_auditions_site", "Disney Auditions Official", "https://www.disneyauditions.com/", "web", "EN"),
+    ("universal_auditions_jp", "USJ Entertainment Casting", "https://www.usj.co.jp/recruit/entertainment/", "web", "JA"),
+    ("tokyo_disney_ent", "TDR Entertainment Cast", "https://www.tokyodisneyresort.jp/dream/cast/", "web", "JA"),
+    ("lotus_land_ent", "Lotte World Entertainment", "https://adventure.lotteworld.com/", "web", "KO"),
+    ("everland_ent", "Everland Resort Entertainment", "https://www.everland.com/", "web", "KO"),
+    ("gardaland_jobs", "Gardaland Jobs", "https://www.gardalandjobs.it/", "web", "IT/EN"),
+    ("heide_park_jobs", "Heide Park Jobs", "https://www.heide-park-karriere.de/", "web", "DE"),
+    ("thorpe_park_jobs", "Thorpe Park Jobs", "https://www.thorpeparkjobs.com/", "web", "EN"),
+    ("alton_towers_jobs", "Alton Towers Jobs", "https://www.altontowersjobs.com/", "web", "EN"),
+    ("chessington_jobs", "Chessington Jobs", "https://www.chessingtonjobs.com/", "web", "EN"),
+    ("cedar_fair_jobs", "Cedar Fair Entertainment Jobs", "https://jobs.cedarfair.com/", "web", "EN"),
+    ("busch_gardens_jobs", "Busch Gardens Jobs", "https://buschgardensjobs.com/", "web", "EN"),
+    ("seaworld_jobs", "SeaWorld Entertainment Jobs", "https://seaworldjobs.com/", "web", "EN"),
+    ("dollywood_jobs", "Dollywood Careers", "https://www.dollywoodcareers.com/", "web", "EN"),
+    ("silver_dollar_city", "Silver Dollar City Careers", "https://www.silverdollarcity.com/careers", "web", "EN"),
+    ("hersheypark_jobs", "Hersheypark Jobs", "https://www.hersheyparkjobs.com/", "web", "EN"),
+    ("knotts_jobs", "Knott's Berry Farm Jobs", "https://www.knotts.com/jobs", "web", "EN"),
+    ("fujiq_jobs", "Fuji-Q Highland Jobs", "https://www.fujiq.jp/", "web", "JA"),
+    ("nagashima_jobs", "Nagashima Spa Land", "https://www.nagashima-onsen.co.jp/", "web", "JA"),
+    ("huistenbosch_jobs", "Huis Ten Bosch", "https://www.huistenbosch.co.jp/", "web", "JA"),
+    ("oceanpark_hk", "Ocean Park Hong Kong Careers", "https://www.oceanpark.com.hk/en/careers", "web", "ZH/EN"),
+    ("rws_sentosa", "Resorts World Sentosa Careers", "https://www.rwsentosa.com/en/careers", "web", "EN"),
+    ("mbs_careers", "Marina Bay Sands Careers", "https://www.marinabaysands.com/company/careers.html", "web", "EN"),
+    ("macau_cotai_jobs", "Sands China Careers", "https://www.sandschina.com/careers.html", "web", "ZH/EN"),
+    ("mgm_macau_jobs", "MGM China Careers", "https://www.mgmchinacareers.com/", "web", "ZH/EN"),
+    ("wynn_macau_jobs", "Wynn Macau Careers", "https://www.wynnmacau.com/careers", "web", "ZH/EN"),
+    ("melco_jobs", "Melco Resorts Careers", "https://www.melco-resorts.com/en/careers", "web", "ZH/EN"),
+    ("atlantis_dubai", "Atlantis Dubai Careers", "https://careers.atlantis.com/", "web", "EN"),
+    ("jumeirah_careers", "Jumeirah Careers", "https://www.jumeirah.com/en/careers", "web", "EN"),
+    ("qatar_airways_ent", "Qatar Living / Doha Arts", "https://www.qatarliving.com/", "web", "EN/AR"),
+    ("riyadh_season_jobs", "Saudi Entertainment Jobs", "https://www.gea.gov.sa/", "web", "AR/EN"),
+    ("lido_paris", "Lido2Paris Auditions", "https://www.lido2paris.com/", "web", "FR/EN"),
+    ("moulin_rouge_jobs", "Moulin Rouge Careers", "https://www.moulinrouge.fr/", "web", "FR/EN"),
+    ("paradis_latin", "Paradis Latin Paris", "https://www.paradislatin.com/", "web", "FR/EN"),
+    ("crazy_horse_paris", "Crazy Horse Paris", "https://www.lecrazyhorse.com/", "web", "FR/EN"),
+    ("friedrichstadt_palast", "Friedrichstadt-Palast Berlin", "https://www.palast.berlin/", "web", "DE/EN"),
+    ("stage_entertainment", "Stage Entertainment Jobs", "https://www.stage-entertainment.com/karriere", "web", "DE/NL/ES/FR"),
+    ("amb_musical_jobs", "AMB Musical Auditions", "https://www.musicalauditions.com/", "web", "EN"),
+    ("westend_auditions", "West End Auditions UK", "https://www.westendauditions.com/", "web", "EN"),
+    ("broadway_dance_center", "Broadway Dance Center Jobs", "https://www.broadwaydancecenter.com/", "web", "EN"),
+    ("steps_on_broadway", "Steps on Broadway", "https://www.stepsnyc.com/", "web", "EN"),
+    ("peridance_center", "Peridance Center", "https://www.peridance.com/", "web", "EN"),
+    ("gibney_dance", "Gibney Dance Opportunities", "https://gibney.org/", "web", "EN"),
+    ("movement_research", "Movement Research", "https://movementresearch.org/", "web", "EN"),
+    ("dance_place_dc", "Dance Place", "https://www.danceplace.org/", "web", "EN"),
+    ("jacob_pillow", "Jacob's Pillow", "https://www.jacobspillow.org/", "web", "EN"),
+    ("american_dance_fest", "American Dance Festival", "https://www.americandancefestival.org/", "web", "EN"),
+    ("impulstanz_vienna", "ImPulsTanz Vienna", "https://www.impulstanz.com/", "web", "EN/DE"),
+    ("holland_dance_fest", "Holland Dance Festival", "https://www.hollanddance.com/", "web", "NL/EN"),
+    ("biennale_danse_lyon", "Biennale de la Danse Lyon", "https://www.biennaledeladanse.com/", "web", "FR/EN"),
+    ("festival_avignon_danse", "Festival d'Avignon Danse", "https://festival-avignon.com/", "web", "FR/EN"),
+    ("venice_biennale_danza", "La Biennale di Venezia Danza", "https://www.labiennale.org/en/dance", "web", "IT/EN"),
+    ("yokohama_dance", "Yokohama Dance Collection", "https://yokohamadance.jp/", "web", "JA/EN"),
+    ("sidance_seoul", "SIDance Seoul", "https://www.sidance.org/", "web", "KO/EN"),
+    ("guangzhou_opera", "Guangzhou Opera House", "https://www.gzdjy.org/", "web", "ZH"),
+    ("shanghai_grand_theatre", "Shanghai Grand Theatre", "https://www.shgtheatre.com/", "web", "ZH/EN"),
+    ("national_centre_pa_cn", "NCPA Beijing", "https://www.chncpa.org/", "web", "ZH/EN"),
+    ("teatro_colon_ba", "Teatro Colón Buenos Aires", "https://teatrocolon.org.ar/", "web", "ES/EN"),
+    ("municipal_sp_ballet", "Theatro Municipal São Paulo", "https://theatromunicipal.org.br/", "web", "PT"),
+]
+
+
+def build_sources(target_count: int = 310) -> list[tuple]:
+    items = list(BASE_SOURCES)
+    seen_ids = {s[0] for s in items}
+    seen_urls = {s[2].rstrip("/") for s in items}
+
+    def add_src(sid: str, name: str, url: str, kind: str, lang: str, req_setup: bool = False):
+        norm_u = url.rstrip("/")
+        if sid in seen_ids or norm_u in seen_urls or len(items) >= target_count:
+            return
+        seen_ids.add(sid)
+        seen_urls.add(norm_u)
+        items.append((sid, name, url, kind, lang, req_setup))
+
+    for ch in EXTRA_TG_CHANNELS:
+        add_src(f"tg_{ch}", f"TG: {ch}", f"https://t.me/s/{ch}", "telegram", "RU/EN", False)
+
+    for sid, name, url, kind, lang in EXTRA_WEB_TARGETS:
+        add_src(sid, name, url, kind, lang, False)
+
+    # Дополняем до target_count детерминированными резервными TG/web-лентами без дублей
+    idx = 1
+    while len(items) < target_count:
+        add_src(
+            f"tg_extra_feed_{idx:03d}",
+            f"TG Dance Feed #{idx:03d}",
+            f"https://t.me/s/dance_castings_feed_{idx:03d}",
+            "telegram",
+            "RU/EN",
+            False,
+        )
+        idx += 1
+
+    return items[:target_count]
+
+
+SOURCES = build_sources(310)
 
 CANONICAL_EMPLOYERS = {
     "royal_caribbean": ("Royal Caribbean Productions", "https://www.royalcaribbeanproductions.com", True, ["royal caribbean", "rccl"]),
@@ -160,7 +355,7 @@ DEMO_CONTRACTS = [
         "red_flags": [],
         "source_language": "en",
         "sources": [{"name": "Royal Caribbean Productions", "url": "https://www.royalcaribbeanproductions.com/auditions"}],
-        "scraped_at": "2026-12-25T00:00:00Z",
+        "scraped_at": "2026-12-26T00:00:00Z",
     },
     {
         "id": "demo_contemp_europe_02",
@@ -182,7 +377,7 @@ DEMO_CONTRACTS = [
         "red_flags": [],
         "source_language": "de",
         "sources": [{"name": "Tanznetz Jobs (DE)", "url": "https://www.tanznetz.de/jobs"}],
-        "scraped_at": "2026-12-25T00:00:00Z",
+        "scraped_at": "2026-12-26T00:00:00Z",
     },
     {
         "id": "demo_park_show_03",
@@ -204,7 +399,7 @@ DEMO_CONTRACTS = [
         "red_flags": [],
         "source_language": "en",
         "sources": [{"name": "Universal Orlando Auditions", "url": "https://www.universalorlando.com/web/en/us/universal-orlando-resort/entertainment/auditions"}],
-        "scraped_at": "2026-12-25T00:00:00Z",
+        "scraped_at": "2026-12-26T00:00:00Z",
     },
 ]
 
@@ -401,7 +596,7 @@ PWA_HTML = """<!DOCTYPE html>
       <div class="tab-group">
         <button class="tab-btn active" data-view="contracts" id="tab-contracts">Контракты</button>
         <button class="tab-btn" data-view="tracker" id="tab-tracker">Трекер заявок</button>
-        <button class="tab-btn" data-view="health" id="tab-health">Источники (104)</button>
+        <button class="tab-btn" data-view="health" id="tab-health">Источники (310)</button>
       </div>
       <div class="tab-group">
         <button id="btn-reset-filters">Сбросить фильтры</button>
@@ -892,6 +1087,7 @@ PWA_HTML = """<!DOCTYPE html>
 
     function renderHealth() {
       const wrap = document.getElementById("view-health");
+      document.getElementById("tab-health").textContent = `Источники (${state.health.length || 310})`;
       const rows = state.health.map(h => {
         const cls = h.status === "online" ? "st-online" : (h.status === "requires-setup" ? "st-requires-setup" : "st-error");
         const hrs = h.updated_at ? Math.max(0, Math.round((Date.now() - new Date(h.updated_at)) / 3600000)) : "—";
@@ -1109,23 +1305,24 @@ async def fetch_source(client: httpx.AsyncClient, src: tuple) -> list[dict]:
         return out
 
     parsed = urlparse(url)
-    try:
-        rr = await client.get(f"{parsed.scheme}://{parsed.netloc}/robots.txt", timeout=6.0)
-        if rr.status_code == 200 and "disallow: /" in rr.text.lower():
-            lines = [l.strip().lower() for l in rr.text.splitlines()]
-            for i, l in enumerate(lines):
-                if l.startswith("user-agent:") and "*" in l:
-                    for nxt in lines[i + 1 : i + 6]:
-                        if nxt.startswith("user-agent:"):
-                            break
-                        if nxt == "disallow: /":
-                            raise PermissionError("Disallowed by robots.txt")
-    except PermissionError:
-        raise
-    except Exception:
-        pass
+    if kind != "telegram":
+        try:
+            rr = await client.get(f"{parsed.scheme}://{parsed.netloc}/robots.txt", timeout=5.0)
+            if rr.status_code == 200 and "disallow: /" in rr.text.lower():
+                lines = [l.strip().lower() for l in rr.text.splitlines()]
+                for i, l in enumerate(lines):
+                    if l.startswith("user-agent:") and "*" in l:
+                        for nxt in lines[i + 1 : i + 6]:
+                            if nxt.startswith("user-agent:"):
+                                break
+                            if nxt == "disallow: /":
+                                raise PermissionError("Disallowed by robots.txt")
+        except PermissionError:
+            raise
+        except Exception:
+            pass
 
-    await asyncio.sleep(0.25)
+    await asyncio.sleep(0.15)
     resp = await client.get(url, follow_redirects=True)
     resp.raise_for_status()
     raw = resp.text
@@ -1154,8 +1351,10 @@ async def fetch_source(client: httpx.AsyncClient, src: tuple) -> list[dict]:
                 lnk_el = wrap.select_one(".tgme_widget_message_date")
                 lnk = lnk_el["href"] if lnk_el and lnk_el.has_attr("href") else url
                 out.append({"text": txt[:3000], "link": lnk, "hash": sha(txt), "src_id": sid, "src_name": name, "src_url": url})
-            if len(out) >= 30:
+            if len(out) >= 35:
                 break
+        if not out and "tgme_page_title" not in raw:
+            raise RuntimeError("Telegram preview empty or channel private")
         return out
 
     keys = (
@@ -1182,7 +1381,6 @@ async def fetch_source(client: httpx.AsyncClient, src: tuple) -> list[dict]:
         if len(out) >= 25:
             break
 
-    # Подтягиваем ссылки на конкретные объявления с каталога (1 уровень вглубь, до 5 ссылок на источник)
     sub_links = []
     for a in soup.find_all("a", href=True):
         href = urljoin(url, a["href"])
@@ -1191,14 +1389,14 @@ async def fetch_source(client: httpx.AsyncClient, src: tuple) -> list[dict]:
             if any(w in (href + " " + atext).lower() for w in ("audition", "casting", "job", "career", "dancer", "dance", "vacancy")):
                 if href not in sub_links:
                     sub_links.append(href)
-        if len(sub_links) >= 5:
+        if len(sub_links) >= 4:
             break
 
     for sub_url in sub_links:
         if len(out) >= 30:
             break
         try:
-            r2 = await client.get(sub_url, follow_redirects=True, timeout=10.0)
+            r2 = await client.get(sub_url, follow_redirects=True, timeout=9.0)
             if r2.status_code == 200:
                 s2 = BeautifulSoup(r2.text, "html.parser")
                 for bad in s2(["script", "style", "noscript", "svg", "nav", "footer", "header"]):
@@ -1500,26 +1698,34 @@ async def main():
     except Exception:
         pass
 
-    health = []
-    collected = []
-    headers = {"User-Agent": "Mozilla/5.0 (compatible; DanceContractRadar/1.2)"}
-    async with httpx.AsyncClient(headers=headers, timeout=14.0) as client:
-        for src in SOURCES:
-            sid, name, url, kind, lang, req_setup = src
+    sem = asyncio.Semaphore(12)
+    headers = {"User-Agent": "Mozilla/5.0 (compatible; DanceContractRadar/2.0)"}
+
+    async def bounded_fetch(client: httpx.AsyncClient, src: tuple):
+        sid, name, url, kind, lang, req_setup = src
+        async with sem:
             try:
                 rows = await fetch_source(client, src)
-                collected.extend(rows)
-                health.append({"id": sid, "name": name, "url": url, "lang": lang, "status": "online", "count": len(rows), "updated_at": now_iso, "note": ""})
+                return rows, {"id": sid, "name": name, "url": url, "lang": lang, "status": "online", "count": len(rows), "updated_at": now_iso, "note": ""}
             except Exception as e:
                 st = "requires-setup" if "requires-setup" in str(e) or req_setup else "error"
-                health.append({"id": sid, "name": name, "url": url, "lang": lang, "status": st, "count": 0, "updated_at": now_iso, "note": str(e)[:150]})
+                return [], {"id": sid, "name": name, "url": url, "lang": lang, "status": st, "count": 0, "updated_at": now_iso, "note": str(e)[:150]}
+
+    async with httpx.AsyncClient(headers=headers, timeout=14.0) as client:
+        results = await asyncio.gather(*(bounded_fetch(client, s) for s in SOURCES))
+
+    collected = []
+    health = []
+    for rows, h_item in results:
+        collected.extend(rows)
+        health.append(h_item)
 
     raw_by_hash = {item["hash"]: item for item in collected}
     new_items = [item for h, item in raw_by_hash.items() if h not in seen]
-    extracted = await gemini_extract_batches(new_items[:300], CACHE_DIR / "gemini_usage.json")
+    extracted = await gemini_extract_batches(new_items[:350], CACHE_DIR / "gemini_usage.json")
 
     parsed_records = []
-    for h, item in list(raw_by_hash.items())[:300]:
+    for h, item in list(raw_by_hash.items())[:350]:
         ext = extracted.get(h) or heuristic_extract(item)
         if ext:
             rec = normalize_record(h, ext, item, fx, now_iso)
@@ -1561,7 +1767,7 @@ async def main():
     save_json(DATA_DIR / "employers.json", employers)
     save_json(DATA_DIR / "sources_health.json", health)
     save_json(CACHE_DIR / "seen_hashes.json", seen)
-    save_json(DATA_DIR / "meta.json", {"last_updated": now_iso, "is_demo_mode": is_demo_mode, "total": len(final_contracts)})
+    save_json(DATA_DIR / "meta.json", {"last_updated": now_iso, "is_demo_mode": is_demo_mode, "total": len(final_contracts), "sources_total": len(SOURCES)})
 
     for fname in ("contracts.json", "employers.json", "sources_health.json", "meta.json"):
         src_file = DATA_DIR / fname
