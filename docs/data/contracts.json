@@ -1,0 +1,215 @@
+[
+  {
+    "id": "demo_ballroom_couple_01",
+    "is_demo": true,
+    "title": {
+      "en": "Ballroom & Latin Couple — Luxury Cruise",
+      "ru": "Бальная пара (Latin + Standard) — круизный лайнер"
+    },
+    "employer": "Royal Caribbean Productions",
+    "employer_canonical": "royal_caribbean",
+    "location": {
+      "country": "USA",
+      "city": "Miami / Global",
+      "region": "cruise_global"
+    },
+    "genres": [
+      "ballroom",
+      "latin",
+      "standard"
+    ],
+    "contract_type": "cruise",
+    "couple": true,
+    "compensation": {
+      "amount_min": 3400,
+      "amount_max": 4000,
+      "currency": "USD",
+      "period": "month",
+      "usd_month_base": 3700
+    },
+    "benefits": {
+      "housing": true,
+      "flights": true,
+      "meals": true,
+      "visa_sponsored": true,
+      "visa_type": "C1/D"
+    },
+    "total_value_score": 5430,
+    "badges": [
+      "High pay",
+      "Verified",
+      "DEMO"
+    ],
+    "dates": {
+      "start": "2027-02-10",
+      "duration_months": 6,
+      "deadline": "2027-01-18"
+    },
+    "requirements": {
+      "height": "F 163-172cm, M 175-186cm",
+      "age": "21+",
+      "languages": [
+        "EN"
+      ],
+      "experience": "Competitive Latin & Standard"
+    },
+    "contacts": {
+      "website": "https://www.royalcaribbeanproductions.com",
+      "email": "auditions@rccl.com",
+      "phone": "",
+      "social": "",
+      "director": "Production Casting"
+    },
+    "red_flags": [],
+    "source_language": "en",
+    "sources": [
+      {
+        "name": "Royal Caribbean Productions",
+        "url": "https://www.royalcaribbeanproductions.com/auditions"
+      }
+    ],
+    "scraped_at": "2026-12-25T00:00:00Z"
+  },
+  {
+    "id": "demo_contemp_europe_02",
+    "is_demo": true,
+    "title": {
+      "en": "Contemporary & Neoclassical Ensemble",
+      "ru": "Контемпорари и неоклассика — театральный сезон"
+    },
+    "employer": "Berlin Stage Collective",
+    "employer_canonical": "berlin_stage",
+    "location": {
+      "country": "Germany",
+      "city": "Berlin",
+      "region": "europe"
+    },
+    "genres": [
+      "contemporary",
+      "neoclassical",
+      "modern"
+    ],
+    "contract_type": "season",
+    "couple": false,
+    "compensation": {
+      "amount_min": 2800,
+      "amount_max": 3200,
+      "currency": "EUR",
+      "period": "month",
+      "usd_month_base": 3260
+    },
+    "benefits": {
+      "housing": false,
+      "flights": true,
+      "meals": false,
+      "visa_sponsored": true,
+      "visa_type": "EU Work"
+    },
+    "total_value_score": 3590,
+    "badges": [
+      "High pay",
+      "DEMO"
+    ],
+    "dates": {
+      "start": "2027-03-01",
+      "duration_months": 9,
+      "deadline": "2027-01-09"
+    },
+    "requirements": {
+      "height": "Any",
+      "age": "19+",
+      "languages": [
+        "EN",
+        "DE"
+      ],
+      "experience": "2+ years stage"
+    },
+    "contacts": {
+      "website": "https://www.tanznetz.de/jobs",
+      "email": "casting@example-stage.de",
+      "phone": "",
+      "social": "",
+      "director": "Artistic Board"
+    },
+    "red_flags": [],
+    "source_language": "de",
+    "sources": [
+      {
+        "name": "Tanznetz Jobs (DE)",
+        "url": "https://www.tanznetz.de/jobs"
+      }
+    ],
+    "scraped_at": "2026-12-25T00:00:00Z"
+  },
+  {
+    "id": "demo_park_show_03",
+    "is_demo": true,
+    "title": {
+      "en": "Theme Park Parade & Show Dancer",
+      "ru": "Артист шоу и парадов — тематический парк"
+    },
+    "employer": "Universal Destinations",
+    "employer_canonical": "universal",
+    "location": {
+      "country": "USA",
+      "city": "Orlando",
+      "region": "north_america"
+    },
+    "genres": [
+      "jazz",
+      "hiphop",
+      "show",
+      "commercial"
+    ],
+    "contract_type": "park",
+    "couple": false,
+    "compensation": {
+      "amount_min": 2600,
+      "amount_max": 3100,
+      "currency": "USD",
+      "period": "month",
+      "usd_month_base": 2850
+    },
+    "benefits": {
+      "housing": false,
+      "flights": false,
+      "meals": false,
+      "visa_sponsored": false,
+      "visa_type": ""
+    },
+    "total_value_score": 2850,
+    "badges": [
+      "Verified",
+      "DEMO"
+    ],
+    "dates": {
+      "start": "2027-02-01",
+      "duration_months": 12,
+      "deadline": "2027-01-25"
+    },
+    "requirements": {
+      "height": "165-185cm",
+      "age": "18+",
+      "languages": [
+        "EN"
+      ],
+      "experience": "Strong commercial & jazz"
+    },
+    "contacts": {
+      "website": "https://www.universalorlando.com",
+      "email": "entertainment@universal.com",
+      "phone": "",
+      "social": "",
+      "director": "Live Ent Casting"
+    },
+    "red_flags": [],
+    "source_language": "en",
+    "sources": [
+      {
+        "name": "Universal Orlando Auditions",
+        "url": "https://www.universalorlando.com/web/en/us/universal-orlando-resort/entertainment/auditions"
+      }
+    ],
+    "scraped_at": "2026-12-25T00:00:00Z"
+  }
+]
