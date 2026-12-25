@@ -1,0 +1,33 @@
+{
+  "royal_caribbean": {
+    "name": "Royal Caribbean Productions",
+    "website": "https://www.royalcaribbeanproductions.com",
+    "positive_reviews": [
+      "Стабильные выплаты и понятный график контрактов",
+      "Виза C1/D и перелёты за счёт компании"
+    ],
+    "negative_reviews": [
+      "Высокая интенсивность репетиций на борту"
+    ],
+    "reviews_status": "OK",
+    "red_flags": []
+  },
+  "berlin_stage": {
+    "name": "Berlin Stage Collective",
+    "website": "https://www.tanznetz.de/jobs",
+    "positive_reviews": [],
+    "negative_reviews": [],
+    "reviews_status": "— (источники не найдены)",
+    "red_flags": []
+  },
+  "universal": {
+    "name": "Universal Destinations",
+    "website": "https://www.universalorlando.com",
+    "positive_reviews": [
+      "Регулярные шоу и понятные стандарты безопасности"
+    ],
+    "negative_reviews": [],
+    "reviews_status": "OK",
+    "red_flags": []
+  }
+}

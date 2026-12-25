@@ -1,0 +1,752 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0A0A0B" />
+  <link rel="manifest" href="manifest.json" />
+  <title>Dance Contract Radar — PWA</title>
+  <style>
+    :root {
+      --bg: #0A0A0B;
+      --surface: #121215;
+      --surface-2: #18181D;
+      --border: rgba(212, 175, 55, 0.22);
+      --gold: #E5C158;
+      --gold-dim: #B8922E;
+      --gold-grad: linear-gradient(135deg, #F6E27A 0%, #D4AF37 52%, #9A7418 100%);
+      --text: #F5F3EE;
+      --muted: #A7A298;
+      --ok: #38C172;
+      --warn: #F59E0B;
+      --bad: #EF4444;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.45;
+      background-image:
+        radial-gradient(circle at 12% 0%, rgba(212,175,55,0.09), transparent 42%),
+        radial-gradient(circle at 88% 8%, rgba(229,193,88,0.06), transparent 38%);
+    }
+    ::-webkit-scrollbar { width: 8px; height: 8px; }
+    ::-webkit-scrollbar-track { background: #0A0A0B; }
+    ::-webkit-scrollbar-thumb { background: linear-gradient(180deg, #D4AF37, #7C5B12); border-radius: 999px; }
+
+    header {
+      position: sticky; top: 0; z-index: 30;
+      background: rgba(10,10,11,0.92);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+      padding: 12px 16px;
+      display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: space-between;
+    }
+    .brand-title {
+      font-size: 1.25rem; font-weight: 800; letter-spacing: 0.03em;
+      background: var(--gold-grad); -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+      margin: 0;
+    }
+    .meta-bar { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; font-size: 0.85rem; color: var(--muted); }
+    button, select, input {
+      min-height: 44px; border-radius: 10px; border: 1px solid var(--border);
+      background: var(--surface-2); color: var(--text); padding: 0 12px; font-size: 0.9rem;
+      transition: transform 120ms ease, border-color 150ms ease, background 150ms ease;
+    }
+    button { cursor: pointer; font-weight: 600; }
+    button:active { transform: scale(0.97); }
+    button:hover, select:hover, input:focus { border-color: var(--gold); outline: none; }
+    .btn-gold { background: var(--gold-grad); color: #0A0A0B; border: none; }
+
+    .container { max-width: 1360px; margin: 0 auto; padding: 14px 16px 64px; }
+    .presets { display: flex; gap: 8px; overflow-x: auto; padding-bottom: 8px; margin-bottom: 10px; }
+    .preset-chip { white-space: nowrap; flex-shrink: 0; }
+    .preset-chip.active { background: var(--gold-grad); color: #0A0A0B; border: none; }
+
+    .filters-panel {
+      background: var(--surface); border: 1px solid var(--border); border-radius: 14px;
+      padding: 12px; margin-bottom: 16px;
+      display: grid; grid-template-columns: repeat(auto-fill, minmax(185px, 1fr)); gap: 10px;
+    }
+    .field { display: flex; flex-direction: column; gap: 4px; font-size: 0.78rem; color: var(--muted); }
+    .field input[type="range"] { padding: 0; min-height: 36px; accent-color: var(--gold); }
+
+    .top-tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; align-items: center; justify-content: space-between; }
+    .tab-group { display: flex; flex-wrap: wrap; gap: 8px; }
+    .tab-btn.active { border-color: var(--gold); color: var(--gold); }
+
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); gap: 14px; }
+    .card {
+      position: relative; overflow: hidden;
+      background: linear-gradient(160deg, rgba(24,24,29,0.96), rgba(14,14,17,0.98));
+      border: 1px solid var(--border); border-radius: 16px; padding: 16px;
+      display: flex; flex-direction: column; gap: 10px;
+    }
+    .card::after {
+      content: ""; position: absolute; inset: 0; pointer-events: none;
+      background: linear-gradient(110deg, transparent 35%, rgba(229,193,88,0.05) 50%, transparent 65%);
+      transform: translateX(-100%); animation: cardShimmer 7s infinite;
+    }
+    @keyframes cardShimmer { 0%, 75% { transform: translateX(-100%); } 100% { transform: translateX(100%); } }
+
+    .card.is-new { border-color: var(--gold); box-shadow: 0 0 0 1px rgba(229,193,88,0.3); }
+    .badges { display: flex; flex-wrap: wrap; gap: 6px; }
+    .badge {
+      font-size: 0.75rem; font-weight: 700; padding: 3px 8px; border-radius: 999px;
+      border: 1px solid var(--border); background: rgba(229,193,88,0.1); color: var(--gold);
+    }
+    .badge.warn { color: var(--warn); border-color: rgba(245,158,11,0.4); background: rgba(245,158,11,0.1); }
+    .badge.demo { color: #93C5FD; border-color: rgba(147,197,253,0.35); background: rgba(59,130,246,0.12); }
+
+    .score-box { display: flex; justify-content: space-between; align-items: baseline; border-top: 1px solid rgba(255,255,255,0.06); padding-top: 8px; }
+    .score-val { font-size: 1.15rem; font-weight: 800; color: var(--gold); }
+    .dossier { background: rgba(10,10,11,0.65); border: 1px solid rgba(255,255,255,0.07); border-radius: 10px; padding: 10px; font-size: 0.82rem; }
+    .dossier-cols { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 6px; }
+    .actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto; }
+    .actions button, .actions a {
+      min-height: 44px; display: inline-flex; align-items: center; justify-content: center;
+      text-decoration: none; border-radius: 10px; padding: 0 12px; font-size: 0.85rem;
+      border: 1px solid var(--border); background: var(--surface-2); color: var(--text);
+    }
+    .undo-bar {
+      position: fixed; bottom: 14px; left: 50%; transform: translateX(-50%); z-index: 50;
+      background: #1B1A14; border: 1px solid var(--gold); border-radius: 12px;
+      padding: 10px 14px; display: none; gap: 12px; align-items: center;
+    }
+    .modal-backdrop {
+      position: fixed; inset: 0; background: rgba(0,0,0,0.75); z-index: 60;
+      display: none; align-items: center; justify-content: center; padding: 16px;
+    }
+    .modal {
+      background: var(--surface); border: 1px solid var(--border); border-radius: 16px;
+      max-width: 540px; width: 100%; padding: 18px; display: flex; flex-direction: column; gap: 10px;
+    }
+    .health-table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+    .health-table th, .health-table td { border-bottom: 1px solid rgba(255,255,255,0.08); padding: 8px; text-align: left; }
+    .st-online { color: var(--ok); }
+    .st-error { color: var(--bad); }
+    .st-requires-setup { color: var(--warn); }
+
+    @media (max-width: 768px) {
+      .filters-panel.mobile-sheet {
+        position: fixed; left: 0; right: 0; bottom: 0; z-index: 45; margin: 0;
+        border-radius: 20px 20px 0 0; max-height: 78vh; overflow-y: auto;
+        box-shadow: 0 -10px 30px rgba(0,0,0,0.8);
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div>
+      <h1 class="brand-title" id="t-brand">DANCE CONTRACT RADAR</h1>
+      <div class="meta-bar">
+        <span id="t-freshness">Загрузка...</span>
+        <span id="t-new-count" class="badge">Новых: 0</span>
+        <span id="t-offline-pill" class="badge" style="display:none">OFFLINE</span>
+      </div>
+    </div>
+    <div class="meta-bar">
+      <button id="btn-lang">EN / RU</button>
+      <button id="btn-reload">Обновить JSON</button>
+      <button id="btn-profile">Профиль %</button>
+      <button id="btn-export-csv">CSV</button>
+      <button id="btn-export-json">JSON</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="presets" id="presets-bar"></div>
+
+    <div class="top-tabs">
+      <div class="tab-group">
+        <button class="tab-btn active" data-view="contracts" id="tab-contracts">Контракты</button>
+        <button class="tab-btn" data-view="tracker" id="tab-tracker">Трекер заявок</button>
+        <button class="tab-btn" data-view="health" id="tab-health">Источники (104)</button>
+      </div>
+      <div class="tab-group">
+        <button id="btn-toggle-filters">Фильтры</button>
+        <button id="btn-save-preset">+ Свой пресет</button>
+      </div>
+    </div>
+
+    <section class="filters-panel" id="filters-panel">
+      <div class="field"><label id="l-search">Поиск</label><input id="f-search" type="search" placeholder="круиз, latin, Berlin..." /></div>
+      <div class="field"><label id="l-genre">Жанр</label>
+        <select id="f-genre">
+          <option value="">Все жанры</option>
+          <option value="ballroom">Бальные / Ballroom</option>
+          <option value="latin">Латина / Latin</option>
+          <option value="standard">Стандарт / Standard</option>
+          <option value="classical">Классика / Classical</option>
+          <option value="neoclassical">Неоклассика / Neoclassical</option>
+          <option value="contemporary">Контемп / Contemporary</option>
+          <option value="modern">Модерн / Modern</option>
+          <option value="jazz">Джаз / Jazz</option>
+          <option value="hiphop">Хип-хоп / Hip-Hop</option>
+          <option value="musical">Мюзикл / Musical</option>
+          <option value="show">Шоу / Show</option>
+          <option value="acro">Акро / Acro</option>
+          <option value="kpop">K-pop</option>
+          <option value="folk">Народные / Folk</option>
+          <option value="commercial">Коммерция / Commercial</option>
+        </select>
+      </div>
+      <div class="field"><label id="l-region">Регион</label>
+        <select id="f-region">
+          <option value="">Все регионы</option>
+          <option value="cruise_global">Круизы / Worldwide</option>
+          <option value="europe">Европа / Europe</option>
+          <option value="north_america">Северная Америка</option>
+          <option value="asia">Азия / Asia</option>
+          <option value="middle_east">Ближний Восток</option>
+          <option value="latin_america">Латинская Америка</option>
+        </select>
+      </div>
+      <div class="field"><label id="l-minpay">Мин. USD/мес: <span id="v-minpay">0</span></label><input id="f-minpay" type="range" min="0" max="7000" step="100" value="0" /></div>
+      <div class="field"><label id="l-type">Тип контракта</label>
+        <select id="f-type">
+          <option value="">Любой тип</option>
+          <option value="cruise">Круиз / Cruise</option>
+          <option value="park">Парк / Park</option>
+          <option value="tour">Тур / Tour</option>
+          <option value="show">Шоу / Show</option>
+          <option value="season">Сезон / Season</option>
+          <option value="gig">Разовый / Gig</option>
+        </select>
+      </div>
+      <div class="field"><label id="l-couple">Пара (Couple)</label>
+        <select id="f-couple">
+          <option value="">Не важно</option>
+          <option value="true">Да (Couple)</option>
+          <option value="false">Соло / Нет</option>
+        </select>
+      </div>
+      <div class="field"><label id="l-visa">Виза спонсируется</label>
+        <select id="f-visa">
+          <option value="">Не важно</option>
+          <option value="true">Да</option>
+        </select>
+      </div>
+      <div class="field"><label id="l-housing">Жильё</label>
+        <select id="f-housing">
+          <option value="">Не важно</option>
+          <option value="true">Да</option>
+        </select>
+      </div>
+      <div class="field"><label id="l-flights">Перелёт</label>
+        <select id="f-flights">
+          <option value="">Не важно</option>
+          <option value="true">Да</option>
+        </select>
+      </div>
+      <div class="field"><label id="l-deadline">Дедлайн до (дней)</label>
+        <select id="f-deadline">
+          <option value="">Любой</option>
+          <option value="7">7 дней</option>
+          <option value="14">14 дней</option>
+          <option value="30">30 дней</option>
+        </select>
+      </div>
+      <div class="field"><label id="l-source">Источник</label><input id="f-source" type="text" placeholder="Royal, TG:, Tanznetz..." /></div>
+      <div class="field"><label id="l-neg">Антискам / Негатив</label>
+        <select id="f-neg">
+          <option value="">Все</option>
+          <option value="no_caution">Без Caution</option>
+          <option value="only_verified">Только Verified</option>
+        </select>
+      </div>
+      <div class="field"><label id="l-sort">Сортировка</label>
+        <select id="f-sort">
+          <option value="score">Total Value Score (USD/мес)</option>
+          <option value="pay">Базовый гонорар USD/мес</option>
+          <option value="deadline">Ближайший дедлайн</option>
+        </select>
+      </div>
+    </section>
+
+    <section id="view-contracts" class="grid"></section>
+    <section id="view-tracker" style="display:none"></section>
+    <section id="view-health" style="display:none"></section>
+  </main>
+
+  <div class="undo-bar" id="undo-bar">
+    <span id="undo-text">Действие выполнено</span>
+    <button class="btn-gold" id="btn-undo">Undo</button>
+  </div>
+
+  <div class="modal-backdrop" id="profile-modal">
+    <div class="modal">
+      <h3>Локальный профиль артиста (только на устройстве)</h3>
+      <label class="field">Жанры (через запятую): <input id="p-genres" placeholder="latin, standard, ballroom" /></label>
+      <label class="field">Рост (см): <input id="p-height" type="number" placeholder="170" /></label>
+      <label class="field">Возраст: <input id="p-age" type="number" placeholder="24" /></label>
+      <label class="field">Паспорта / гражданства: <input id="p-passports" placeholder="RU, EU, UA" /></label>
+      <div style="display:flex;gap:8px;justify-content:flex-end">
+        <button id="p-close">Закрыть</button>
+        <button class="btn-gold" id="p-save">Сохранить</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const BUILTIN_PRESETS = [
+      { id: "ballroom_couple", name: "Бальная пара — Latin + Standard, couple=true", filters: { genre: "latin", couple: "true" } },
+      { id: "classical", name: "Классика", filters: { genre: "classical" } },
+      { id: "neoclassical", name: "Неоклассика", filters: { genre: "neoclassical" } },
+      { id: "contemporary", name: "Контемп", filters: { genre: "contemporary" } },
+      { id: "modern", name: "Модерн", filters: { genre: "modern" } },
+      { id: "jazz", name: "Джаз", filters: { genre: "jazz" } },
+      { id: "hiphop", name: "Хип-хоп/стрит", filters: { genre: "hiphop" } },
+      { id: "ballroom", name: "Бальные", filters: { genre: "ballroom" } },
+      { id: "musical", name: "Мюзикл/шоу", filters: { genre: "musical" } },
+      { id: "acro", name: "Акро", filters: { genre: "acro" } },
+      { id: "kpop", name: "K-pop", filters: { genre: "kpop" } },
+      { id: "folk", name: "Народные", filters: { genre: "folk" } },
+    ];
+
+    const SYNONYMS = {
+      ballroom: ["ballroom", "бальн", "standard", "latin"],
+      latin: ["latin", "латин", "salsa", "bachata", "cha"],
+      standard: ["standard", "стандарт", "waltz", "tango", "foxtrot"],
+      contemporary: ["contemporary", "контемп", "современн"],
+      classical: ["classical", "ballet", "классик", "балет"],
+      musical: ["musical", "мюзикл", "show", "шоу"],
+      hiphop: ["hiphop", "hip-hop", "хип-хоп", "street", "стрит"],
+    };
+
+    const STATUSES = ["saved", "applied", "audition", "offer", "rejected"];
+    const STATUS_LABELS_RU = { saved: "Сохранено", applied: "Отправлено", audition: "Прослушивание", offer: "Оффер", rejected: "Отказ" };
+    const STATUS_LABELS_EN = { saved: "Saved", applied: "Applied", audition: "Audition", offer: "Offer", rejected: "Rejected" };
+
+    let state = {
+      lang: localStorage.getItem("dcr_lang") || "ru",
+      contracts: [],
+      employers: {},
+      health: [],
+      meta: {},
+      tracker: JSON.parse(localStorage.getItem("dcr_tracker") || "{}"),
+      hidden: JSON.parse(localStorage.getItem("dcr_hidden") || "[]"),
+      customPresets: JSON.parse(localStorage.getItem("dcr_presets") || "[]"),
+      profile: JSON.parse(localStorage.getItem("dcr_profile") || "{}"),
+      seenIds: new Set(JSON.parse(localStorage.getItem("dcr_seen_ids") || "[]")),
+      activePreset: "ballroom_couple",
+      lastAction: null,
+    };
+
+    function saveLocal() {
+      localStorage.setItem("dcr_lang", state.lang);
+      localStorage.setItem("dcr_tracker", JSON.stringify(state.tracker));
+      localStorage.setItem("dcr_hidden", JSON.stringify(state.hidden));
+      localStorage.setItem("dcr_presets", JSON.stringify(state.customPresets));
+      localStorage.setItem("dcr_profile", JSON.stringify(state.profile));
+      localStorage.setItem("dcr_seen_ids", JSON.stringify([...state.seenIds]));
+    }
+
+    function showUndo(msg, undoFn) {
+      state.lastAction = undoFn;
+      const bar = document.getElementById("undo-bar");
+      document.getElementById("undo-text").textContent = msg;
+      bar.style.display = "flex";
+      clearTimeout(window._undoTimer);
+      window._undoTimer = setTimeout(() => { bar.style.display = "none"; }, 6000);
+    }
+
+    document.getElementById("btn-undo").onclick = () => {
+      if (state.lastAction) {
+        state.lastAction();
+        state.lastAction = null;
+        document.getElementById("undo-bar").style.display = "none";
+        renderAll();
+      }
+    };
+
+    function daysUntil(dateStr) {
+      if (!dateStr) return null;
+      const diff = (new Date(dateStr) - new Date()) / 86400000;
+      return Math.ceil(diff);
+    }
+
+    function matchScore(c) {
+      const p = state.profile || {};
+      let pts = 0, max = 0;
+      if (p.genres && p.genres.length) {
+        max += 50;
+        const hit = (c.genres || []).some(g => p.genres.includes(g.toLowerCase()));
+        if (hit) pts += 50;
+      }
+      if (p.age) {
+        max += 25;
+        const m = (c.requirements?.age || "").match(/(\d+)/);
+        if (!m || Number(p.age) >= Number(m[1])) pts += 25;
+      }
+      if (p.height) {
+        max += 25;
+        pts += 25;
+      }
+      return max ? Math.round((pts / max) * 100) : null;
+    }
+
+    function getFilteredContracts() {
+      const q = document.getElementById("f-search").value.trim().toLowerCase();
+      const genre = document.getElementById("f-genre").value;
+      const region = document.getElementById("f-region").value;
+      const minPay = Number(document.getElementById("f-minpay").value || 0);
+      const cType = document.getElementById("f-type").value;
+      const couple = document.getElementById("f-couple").value;
+      const visa = document.getElementById("f-visa").value;
+      const housing = document.getElementById("f-housing").value;
+      const flights = document.getElementById("f-flights").value;
+      const dlDays = Number(document.getElementById("f-deadline").value || 0);
+      const srcQ = document.getElementById("f-source").value.trim().toLowerCase();
+      const negMode = document.getElementById("f-neg").value;
+      const sortBy = document.getElementById("f-sort").value;
+
+      let list = state.contracts.filter(c => {
+        if (state.hidden.includes(c.id)) return false;
+        if (c.total_value_score < minPay) return false;
+        if (region && c.location?.region !== region) return false;
+        if (cType && c.contract_type !== cType) return false;
+        if (couple === "true" && c.couple !== true) return false;
+        if (couple === "false" && c.couple === true) return false;
+        if (visa === "true" && !c.benefits?.visa_sponsored) return false;
+        if (housing === "true" && !c.benefits?.housing) return false;
+        if (flights === "true" && !c.benefits?.flights) return false;
+
+        if (genre) {
+          const syns = SYNONYMS[genre] || [genre];
+          const gMatch = (c.genres || []).some(g => syns.some(s => g.toLowerCase().includes(s) || s.includes(g.toLowerCase())));
+          const txtBlob = `${c.title?.en || ""} ${c.title?.ru || ""} ${(c.genres || []).join(" ")}`.toLowerCase();
+          if (!gMatch && !syns.some(s => txtBlob.includes(s))) return false;
+        }
+
+        if (dlDays > 0) {
+          const d = daysUntil(c.dates?.deadline);
+          if (d === null || d < 0 || d > dlDays) return false;
+        }
+
+        if (srcQ) {
+          const sMatch = (c.sources || []).some(s => (s.name + " " + s.url).toLowerCase().includes(srcQ));
+          if (!sMatch) return false;
+        }
+
+        if (negMode === "no_caution" && (c.badges || []).includes("Caution")) return false;
+        if (negMode === "only_verified" && !(c.badges || []).includes("Verified")) return false;
+
+        if (q) {
+          const blob = JSON.stringify(c).toLowerCase();
+          if (!blob.includes(q)) return false;
+        }
+        return true;
+      });
+
+      if (sortBy === "pay") {
+        list.sort((a, b) => (b.compensation?.usd_month_base || 0) - (a.compensation?.usd_month_base || 0));
+      } else if (sortBy === "deadline") {
+        list.sort((a, b) => (daysUntil(a.dates?.deadline) ?? 9999) - (daysUntil(b.dates?.deadline) ?? 9999));
+      } else {
+        list.sort((a, b) => (b.total_value_score || 0) - (a.total_value_score || 0));
+      }
+      return list;
+    }
+
+    function downloadIcs(c) {
+      const title = (state.lang === "ru" ? c.title?.ru : c.title?.en) || "Audition";
+      const dt = (c.dates?.deadline || c.dates?.start || "20270201").replace(/-/g, "");
+      const ics = [
+        "BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//DanceContractRadar//PWA//EN",
+        "BEGIN:VEVENT", `UID:${c.id}@radar`, `DTSTART;VALUE=DATE:${dt}`,
+        `SUMMARY:${title} — ${c.employer}`, `DESCRIPTION:${(c.sources?.[0]?.url || "")}`,
+        "END:VEVENT", "END:VCALENDAR"
+      ].join("\r\n");
+      const blob = new Blob([ics], { type: "text/calendar" });
+      const a = document.createElement("a");
+      a.href = URL.createObjectURL(blob);
+      a.download = `${c.id}.ics`;
+      a.click();
+    }
+
+    function renderPresets() {
+      const bar = document.getElementById("presets-bar");
+      bar.innerHTML = "";
+      const all = [...BUILTIN_PRESETS, ...state.customPresets];
+      all.forEach(p => {
+        const b = document.createElement("button");
+        b.className = "preset-chip" + (state.activePreset === p.id ? " active" : "");
+        b.textContent = p.name;
+        b.onclick = () => {
+          state.activePreset = p.id;
+          document.getElementById("f-genre").value = p.filters.genre || "";
+          document.getElementById("f-couple").value = p.filters.couple || "";
+          renderAll();
+        };
+        bar.appendChild(b);
+      });
+    }
+
+    function renderContracts() {
+      const wrap = document.getElementById("view-contracts");
+      const items = getFilteredContracts();
+      if (!items.length) {
+        wrap.innerHTML = `<div class="card"><p>${state.lang === "ru" ? "Подходящих контрактов по текущим фильтрам нет." : "No contracts match current filters."}</p></div>`;
+        return;
+      }
+
+      const newlyAdded = items.filter(c => !state.seenIds.has(c.id));
+      document.getElementById("t-new-count").textContent =
+        (state.lang === "ru" ? "Новых с прошлого визита: " : "New since last visit: ") + newlyAdded.length;
+
+      if (newlyAdded.length && Notification && Notification.permission === "granted" && document.visibilityState === "visible") {
+        new Notification("Dance Contract Radar", { body: `Новых контрактов: ${newlyAdded.length}` });
+      }
+
+      wrap.innerHTML = items.map(c => {
+        const isNew = !state.seenIds.has(c.id);
+        const title = (state.lang === "ru" ? c.title?.ru : c.title?.en) || c.title?.en || c.title?.ru;
+        const emp = state.employers[c.employer_canonical] || { positive_reviews: [], negative_reviews: [], reviews_status: "— (источники не найдены)" };
+        const dLeft = daysUntil(c.dates?.deadline);
+        const dlBadge = dLeft !== null && dLeft >= 0 && dLeft <= 7
+          ? `<span class="badge warn">${state.lang === "ru" ? `Closing soon (${dLeft} дн.)` : `Closing soon (${dLeft}d)`}</span>`
+          : (dLeft !== null && dLeft > 7 ? `<span class="badge">${dLeft}d</span>` : "");
+
+        const badgesHtml = (c.badges || []).map(b => {
+          const cls = b === "DEMO" ? "badge demo" : (b === "Caution" ? "badge warn" : "badge");
+          return `<span class="${cls}">${b}</span>`;
+        }).join("") + dlBadge;
+
+        const posList = (emp.positive_reviews || []).length ? emp.positive_reviews.map(x => `<li>${x}</li>`).join("") : "<li>—</li>";
+        const negList = (emp.negative_reviews || []).length ? emp.negative_reviews.map(x => `<li>${x}</li>`).join("") : "<li>—</li>";
+        const hasAnyRev = (emp.positive_reviews || []).length || (emp.negative_reviews || []).length;
+        const pct = matchScore(c);
+        const curStatus = state.tracker[c.id] || "";
+        const stLabels = state.lang === "ru" ? STATUS_LABELS_RU : STATUS_LABELS_EN;
+        const srcLinks = (c.sources || []).map(s => `<a href="${s.url}" target="_blank" rel="noopener">${s.name}</a>`).join(" · ");
+
+        return `
+          <article class="card ${isNew ? "is-new" : ""}">
+            <div class="badges">
+              ${isNew ? `<span class="badge">NEW</span>` : ""}
+              ${pct !== null ? `<span class="badge">${pct}% match</span>` : ""}
+              ${badgesHtml}
+            </div>
+            <div>
+              <div style="font-size:1.05rem;font-weight:700">${title}</div>
+              <div style="color:var(--muted);font-size:0.86rem">${c.employer} · ${c.location?.city || ""} ${c.location?.country || ""} · ${c.contract_type} ${c.couple ? "· Couple" : ""}</div>
+            </div>
+            <div style="font-size:0.84rem;color:var(--muted)">
+              ${(c.genres || []).join(", ")} · Lang: ${(c.source_language || "").toUpperCase()}
+            </div>
+            <div class="score-box">
+              <div>
+                <div style="font-size:0.76rem;color:var(--muted)">Total Value Score</div>
+                <div class="score-val">~$${Math.round(c.total_value_score || 0)}/mo</div>
+              </div>
+              <div style="text-align:right;font-size:0.82rem;color:var(--muted)">
+                Base: ~$${Math.round(c.compensation?.usd_month_base || 0)}/mo<br/>
+                Housing:${c.benefits?.housing ? "✓" : "—"} Visa:${c.benefits?.visa_sponsored ? "✓" : "—"} Flights:${c.benefits?.flights ? "✓" : "—"}
+              </div>
+            </div>
+            <div class="dossier">
+              <strong>${state.lang === "ru" ? "Досье работодателя" : "Employer Dossier"}</strong>
+              ${!hasAnyRev ? `<div style="color:var(--muted);margin-top:4px">— (источники не найдены)</div>` : ""}
+              <div class="dossier-cols">
+                <div><b>${state.lang === "ru" ? "Положительные" : "Positive"}</b><ul style="margin:4px 0 0 16px;padding:0">${posList}</ul></div>
+                <div><b>${state.lang === "ru" ? "Отрицательные" : "Negative"}</b><ul style="margin:4px 0 0 16px;padding:0">${negList}</ul></div>
+              </div>
+              ${(c.red_flags || []).length ? `<div style="color:var(--warn);margin-top:6px">Red flags: ${c.red_flags.join(", ")}</div>` : ""}
+            </div>
+            <div style="font-size:0.8rem;color:var(--muted)">${srcLinks}</div>
+            <div class="actions">
+              <select onchange="setTrackerStatus('${c.id}', this.value)">
+                <option value="">${state.lang === "ru" ? "Трекер статуса..." : "Tracker status..."}</option>
+                ${STATUSES.map(st => `<option value="${st}" ${curStatus === st ? "selected" : ""}>${stLabels[st]}</option>`).join("")}
+              </select>
+              <button onclick="icsById('${c.id}')">.ics</button>
+              <button onclick="hideById('${c.id}')">${state.lang === "ru" ? "Скрыть" : "Hide"}</button>
+            </div>
+          </article>
+        `;
+      }).join("");
+
+      items.forEach(c => state.seenIds.add(c.id));
+      saveLocal();
+    }
+
+    window.setTrackerStatus = (id, st) => {
+      const prev = state.tracker[id] || "";
+      if (st) state.tracker[id] = st; else delete state.tracker[id];
+      saveLocal();
+      showUndo("Статус заявки обновлён", () => {
+        if (prev) state.tracker[id] = prev; else delete state.tracker[id];
+        saveLocal();
+      });
+    };
+
+    window.icsById = (id) => {
+      const c = state.contracts.find(x => x.id === id);
+      if (c) downloadIcs(c);
+    };
+
+    window.hideById = (id) => {
+      if (!state.hidden.includes(id)) {
+        state.hidden.push(id);
+        saveLocal();
+        renderContracts();
+        showUndo("Карточка скрыта", () => {
+          state.hidden = state.hidden.filter(x => x !== id);
+          saveLocal();
+        });
+      }
+    };
+
+    function renderTracker() {
+      const wrap = document.getElementById("view-tracker");
+      const entries = Object.entries(state.tracker);
+      if (!entries.length) {
+        wrap.innerHTML = `<div class="card"><p>В трекере пока нет записей. Выберите статус на любой карточке контракта.</p></div>`;
+        return;
+      }
+      const stLabels = state.lang === "ru" ? STATUS_LABELS_RU : STATUS_LABELS_EN;
+      wrap.innerHTML = `<div class="grid">` + entries.map(([id, st]) => {
+        const c = state.contracts.find(x => x.id === id);
+        const title = c ? ((state.lang === "ru" ? c.title?.ru : c.title?.en) || c.title?.en) : id;
+        return `<div class="card"><span class="badge">${stLabels[st] || st}</span><strong>${title}</strong><span style="color:var(--muted)">${c?.employer || ""}</span></div>`;
+      }).join("") + `</div>`;
+    }
+
+    function renderHealth() {
+      const wrap = document.getElementById("view-health");
+      const rows = state.health.map(h => {
+        const cls = h.status === "online" ? "st-online" : (h.status === "requires-setup" ? "st-requires-setup" : "st-error");
+        const hrs = h.updated_at ? Math.max(0, Math.round((Date.now() - new Date(h.updated_at)) / 3600000)) : "—";
+        return `<tr><td>${h.name}</td><td>${h.lang || ""}</td><td class="${cls}"><b>${h.status}</b></td><td>${hrs === "—" ? "—" : hrs + " ч"}</td><td><a href="${h.url}" target="_blank" style="color:var(--gold)">URL</a></td></tr>`;
+      }).join("");
+      wrap.innerHTML = `<div class="card" style="overflow-x:auto"><table class="health-table"><thead><tr><th>Источник</th><th>Яз.</th><th>Статус</th><th>Обновлено</th><th>Ссылка</th></tr></thead><tbody>${rows}</tbody></table></div>`;
+    }
+
+    function renderFreshness() {
+      const upd = state.meta?.last_updated;
+      let ago = state.lang === "ru" ? "нет данных" : "no data";
+      if (upd) {
+        const h = Math.max(0, Math.round((Date.now() - new Date(upd)) / 3600000));
+        ago = state.lang === "ru" ? `данные обновлены ${h} ч назад` : `data updated ${h}h ago`;
+      }
+      const demoTag = state.meta?.is_demo_mode ? " · DEMO" : "";
+      document.getElementById("t-freshness").textContent = ago + demoTag;
+    }
+
+    function renderAll() {
+      renderPresets();
+      renderFreshness();
+      renderContracts();
+      renderTracker();
+      renderHealth();
+    }
+
+    async function loadData() {
+      try {
+        const [cRes, eRes, hRes, mRes] = await Promise.all([
+          fetch("../data/contracts.json?t=" + Date.now()),
+          fetch("../data/employers.json?t=" + Date.now()),
+          fetch("../data/sources_health.json?t=" + Date.now()),
+          fetch("../data/meta.json?t=" + Date.now()),
+        ]);
+        if (!cRes.ok) throw new Error("network");
+        state.contracts = await cRes.json();
+        state.employers = eRes.ok ? await eRes.json() : {};
+        state.health = hRes.ok ? await hRes.json() : [];
+        state.meta = mRes.ok ? await mRes.json() : {};
+        document.getElementById("t-offline-pill").style.display = "none";
+      } catch (e) {
+        document.getElementById("t-offline-pill").style.display = "inline-block";
+      }
+      renderAll();
+    }
+
+    // Привязка контролов
+    document.getElementById("btn-lang").onclick = () => {
+      state.lang = state.lang === "ru" ? "en" : "ru";
+      saveLocal();
+      renderAll();
+    };
+    document.getElementById("btn-reload").onclick = () => loadData();
+    document.getElementById("btn-toggle-filters").onclick = () => {
+      document.getElementById("filters-panel").classList.toggle("mobile-sheet");
+    };
+    document.getElementById("btn-save-preset").onclick = () => {
+      const name = prompt(state.lang === "ru" ? "Название своего пресета:" : "Custom preset name:");
+      if (!name) return;
+      const id = "custom_" + Date.now();
+      state.customPresets.push({
+        id, name,
+        filters: { genre: document.getElementById("f-genre").value, couple: document.getElementById("f-couple").value }
+      });
+      state.activePreset = id;
+      saveLocal();
+      renderPresets();
+    };
+
+    document.querySelectorAll(".tab-btn").forEach(btn => {
+      btn.onclick = () => {
+        document.querySelectorAll(".tab-btn").forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        const v = btn.dataset.view;
+        document.getElementById("view-contracts").style.display = v === "contracts" ? "grid" : "none";
+        document.getElementById("view-tracker").style.display = v === "tracker" ? "block" : "none";
+        document.getElementById("view-health").style.display = v === "health" ? "block" : "none";
+      };
+    });
+
+    ["f-search", "f-genre", "f-region", "f-minpay", "f-type", "f-couple", "f-visa", "f-housing", "f-flights", "f-deadline", "f-source", "f-neg", "f-sort"].forEach(id => {
+      document.getElementById(id).addEventListener("input", () => {
+        if (id === "f-minpay") document.getElementById("v-minpay").textContent = document.getElementById(id).value;
+        renderContracts();
+      });
+    });
+
+    document.getElementById("btn-profile").onclick = () => {
+      document.getElementById("p-genres").value = (state.profile.genres || []).join(", ");
+      document.getElementById("p-height").value = state.profile.height || "";
+      document.getElementById("p-age").value = state.profile.age || "";
+      document.getElementById("p-passports").value = (state.profile.passports || []).join(", ");
+      document.getElementById("profile-modal").style.display = "flex";
+    };
+    document.getElementById("p-close").onclick = () => { document.getElementById("profile-modal").style.display = "none"; };
+    document.getElementById("p-save").onclick = () => {
+      state.profile = {
+        genres: document.getElementById("p-genres").value.split(",").map(s => s.trim().toLowerCase()).filter(Boolean),
+        height: document.getElementById("p-height").value.trim(),
+        age: document.getElementById("p-age").value.trim(),
+        passports: document.getElementById("p-passports").value.split(",").map(s => s.trim().toUpperCase()).filter(Boolean),
+      };
+      saveLocal();
+      document.getElementById("profile-modal").style.display = "none";
+      renderContracts();
+    };
+
+    document.getElementById("btn-export-json").onclick = () => {
+      const b = new Blob([JSON.stringify(getFilteredContracts(), null, 2)], { type: "application/json" });
+      const a = document.createElement("a"); a.href = URL.createObjectURL(b); a.download = "contracts.json"; a.click();
+    };
+    document.getElementById("btn-export-csv").onclick = () => {
+      const rows = getFilteredContracts().map(c => `"${(c.title?.ru || c.title?.en || "").replace(/"/g, '""')}","${c.employer}",${c.total_value_score},"${c.location?.country || ""}"`);
+      const b = new Blob(["Title,Employer,TotalValueUSDMonth,Country\n" + rows.join("\n")], { type: "text/csv" });
+      const a = document.createElement("a"); a.href = URL.createObjectURL(b); a.download = "contracts.csv"; a.click();
+    };
+
+    if ("Notification" in window && Notification.permission === "default") {
+      Notification.requestPermission().catch(() => {});
+    }
+    if ("serviceWorker" in navigator) {
+      navigator.serviceWorker.register("sw.js").catch(() => {});
+    }
+
+    // Стартовый пресет «Бальная пара — Latin + Standard, couple=true»
+    document.getElementById("f-genre").value = "latin";
+    document.getElementById("f-couple").value = "true";
+    loadData();
+  </script>
+</body>
+</html>
