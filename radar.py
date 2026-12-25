@@ -1,0 +1,1409 @@
+import asyncio
+from datetime import datetime, timezone
+import hashlib
+import json
+import os
+from pathlib import Path
+from urllib.parse import urljoin, urlparse
+from bs4 import BeautifulSoup
+import feedparser
+import httpx
+
+ROOT = Path(__file__).resolve().parent
+DATA_DIR = ROOT / "data"
+CACHE_DIR = DATA_DIR / "cache"
+DOCS_DIR = ROOT / "docs"
+
+# 104 источника: (id, name, url, kind, lang, requires_setup)
+SOURCES = [
+    ("rccl_auditions", "Royal Caribbean Productions", "https://www.royalcaribbeanproductions.com/auditions", "web", "EN", False),
+    ("rccl_careers", "Royal Caribbean Careers", "https://www.royalcaribbean.com/careers", "web", "EN", False),
+    ("celebrity_ent", "Celebrity Cruises Entertainment", "https://www.celebritycruises.com/things-to-do-onboard/entertainment", "web", "EN", False),
+    ("ncl_casting", "Norwegian Cruise Line Casting", "https://www.ncl.com/about/careers/entertainment", "web", "EN", False),
+    ("msc_careers", "MSC Cruises Careers", "https://www.careers.msccruises.com/", "web", "EN/IT", False),
+    ("disney_cruise", "Disney Cruise Line Auditions", "https://jobs.disneycareers.com/auditions", "web", "EN", False),
+    ("princess_careers", "Princess Cruises Careers", "https://www.princess.com/careers/", "web", "EN", False),
+    ("hal_careers", "Holland America Line Careers", "https://www.hollandamerica.com/en/careers", "web", "EN", False),
+    ("cunard_careers", "Cunard Careers", "https://www.cunard.com/en-gb/about-us/careers", "web", "EN", False),
+    ("costa_careers", "Costa Crociere Careers", "https://www.costacruises.com/about-us/careers.html", "web", "IT/EN", False),
+    ("aida_careers", "AIDA Cruises Careers", "https://www.aida.de/karriere", "web", "DE", False),
+    ("tui_cruises", "TUI Cruises Careers", "https://www.tuicruises.com/karriere", "web", "DE", False),
+    ("virgin_voyages", "Virgin Voyages Careers", "https://www.virginvoyages.com/careers", "web", "EN", False),
+    ("seabourn_careers", "Seabourn Careers", "https://www.seabourn.com/en/careers", "web", "EN", False),
+    ("oceania_careers", "Oceania Cruises Careers", "https://www.oceaniacruises.com/careers", "web", "EN", False),
+    ("rssc_careers", "Regent Seven Seas Careers", "https://www.rssc.com/careers", "web", "EN", False),
+    ("viking_careers", "Viking Cruises Careers", "https://www.viking.com/careers", "web", "EN", False),
+    ("fred_olsen", "Fred. Olsen Cruise Lines", "https://www.fredolsencruises.com/about-us/careers", "web", "EN", False),
+    ("po_cruises", "P&O Cruises Careers", "https://www.pocruises.com/about-us/careers", "web", "EN", False),
+    ("marella_careers", "Marella Cruises Careers", "https://www.tui.co.uk/destinations/cruises/careers", "web", "EN", False),
+    ("rws_global", "RWS Entertainment Group", "https://www.rwsglobal.com/careers/", "web", "EN", False),
+    ("ww_cruise_assoc", "Worldwide Cruise Associates", "https://www.worldwidecruiseassociates.com/", "web", "EN", False),
+    ("disney_parks", "Disney Parks Live Entertainment", "https://jobs.disneycareers.com/search-jobs/dancer", "web", "EN", False),
+    ("dlp_casting", "Disneyland Paris Casting", "https://careers.disneylandparis.com/en", "web", "EN/FR", False),
+    ("tdr_casting", "Tokyo Disney Resort Casting", "https://www.tokyodisneyresort.jp/dream/", "web", "JA", False),
+    ("uo_auditions", "Universal Orlando Auditions", "https://www.universalorlando.com/web/en/us/universal-orlando-resort/entertainment/auditions", "web", "EN", False),
+    ("ush_careers", "Universal Studios Hollywood", "https://www.universalstudioshollywood.com/web/en/us/careers", "web", "EN", False),
+    ("usj_recruit", "Universal Studios Japan", "https://www.usj.co.jp/recruit/", "web", "JA", False),
+    ("ubr_careers", "Universal Beijing Resort", "https://www.universalbeijingresort.com/en/careers", "web", "ZH/EN", False),
+    ("cirque_casting", "Cirque du Soleil Casting", "https://casting.cirquedusoleil.com/", "web", "EN/FR", False),
+    ("europapark_jobs", "Europa-Park Jobs", "https://jobs.europapark.de/", "web", "DE", False),
+    ("phantasialand", "Phantasialand Karriere", "https://www.phantasialand.de/de/job-karriere/", "web", "DE", False),
+    ("efteling_jobs", "Efteling Werken bij", "https://www.werkenbijdeefteling.com/", "web", "NL", False),
+    ("puydufou_jobs", "Puy du Fou Casting", "https://www.puydufou.com/france/fr/rejoignez-nous", "web", "FR", False),
+    ("portaventura", "PortAventura Empleo", "https://www.portaventuraworld.com/es/trabaja-con-nosotros", "web", "ES", False),
+    ("merlin_careers", "Merlin Entertainments", "https://www.merlinentertainments.biz/careers/", "web", "EN", False),
+    ("legoland_careers", "Legoland Careers", "https://www.legoland.com/careers/", "web", "EN", False),
+    ("sixflags_careers", "Six Flags Careers", "https://www.sixflags.com/careers", "web", "EN", False),
+    ("backstage_dance", "Backstage Dance Auditions", "https://www.backstage.com/casting/open-casting-calls/dance-auditions/", "web", "EN", False),
+    ("stage_dance", "The Stage Jobs Dance", "https://jobs.thestage.co.uk/jobs/dance/", "web", "EN", False),
+    ("danceplug", "DancePlug Auditions", "https://www.danceplug.com/auditions", "web", "EN", False),
+    ("mandy_dance", "Mandy Dance Jobs", "https://www.mandy.com/aa/jobs/dance", "web", "EN", False),
+    ("starnow_dance", "StarNow Dancers", "https://www.starnow.com/casting-calls/dancers/", "web", "EN", False),
+    ("casting_networks", "Casting Networks Public", "https://www.castingnetworks.com/casting-calls/", "web", "EN", True),
+    ("dance_opps_rss", "Dancing Opportunities RSS", "https://dancingopportunities.com/category/auditions/feed/", "rss", "EN", False),
+    ("dance_opps_web", "Dancing Opportunities Web", "https://dancingopportunities.com/category/auditions/", "web", "EN", False),
+    ("dance_mag", "Dance Magazine Auditions", "https://www.dancemagazine.com/auditions/", "web", "EN", False),
+    ("pointe_mag", "Pointe Magazine Auditions", "https://pointemagazine.com/auditions/", "web", "EN", False),
+    ("dance_informa", "Dance Informa RSS", "https://danceinforma.com/category/auditions/", "rss", "EN", False),
+    ("dance_europe", "Dance Europe Auditions", "https://www.danceeurope.net/auditions", "web", "EN", False),
+    ("mta_auditions", "MusicalTheatreAudition", "https://www.musicaltheatreaudition.com/", "web", "EN", False),
+    ("broadwayworld", "BroadwayWorld Auditions", "https://www.broadwayworld.com/auditions/", "web", "EN", False),
+    ("playbill_jobs", "Playbill Jobs & Auditions", "https://www.playbill.com/jobs", "web", "EN", False),
+    ("spotlight_uk", "Spotlight UK", "https://www.spotlight.com/", "web", "EN", False),
+    ("actors_access", "Actors Access", "https://actorsaccess.com/", "web", "EN", True),
+    ("artshub_jobs", "ArtsHub Jobs", "https://www.artshub.co.uk/jobs/", "web", "EN", False),
+    ("ausdance_jobs", "Ausdance Auditions", "https://ausdance.org.au/", "web", "EN", False),
+    ("onedance_uk", "One Dance UK Jobs", "https://www.onedanceuk.org/jobs/", "web", "EN", False),
+    ("tanznetz_rss", "Tanznetz Jobs (DE)", "https://www.tanznetz.de/jobs", "rss", "DE", False),
+    ("theapolis_de", "Theapolis Jobs (DE/AT/CH)", "https://www.theapolis.de/en/jobs", "web", "DE/EN", False),
+    ("kulturmgmt_de", "Kulturmanagement Tanz (DE)", "https://www.kulturmanagement.net/", "web", "DE", False),
+    ("staatsballett_berlin", "Staatsballett Berlin", "https://www.staatsballett-berlin.de/", "web", "DE/EN", False),
+    ("bayerisches_ballett", "Bayerisches Staatsballett", "https://www.staatsoper.de/bayerisches-staatsballett", "web", "DE/EN", False),
+    ("wiener_ballett", "Wiener Staatsballett", "https://www.wiener-staatsballett.at/", "web", "DE/EN", False),
+    ("cnd_france", "CND France Auditions", "https://www.cnd.fr/fr/page/103-auditions", "web", "FR", False),
+    ("opera_paris", "Opéra National de Paris", "https://www.operadeparis.fr/en/auditions", "web", "FR/EN", False),
+    ("danza_es", "Danza.es INAEM", "https://www.danza.es/actualidad/audiciones", "web", "ES", False),
+    ("teatro_real_es", "Teatro Real Madrid", "https://www.teatroreal.es/", "web", "ES", False),
+    ("liceu_bcn", "Gran Teatre del Liceu", "https://www.liceubarcelona.cat/", "web", "ES/CA/EN", False),
+    ("danca_pauta_rss", "Dança em Pauta RSS", "https://dancaempauta.com.br/", "rss", "PT", False),
+    ("funarte_br", "Funarte Brasil", "https://www.gov.br/funarte/", "web", "PT", False),
+    ("la_scala_it", "Teatro alla Scala", "https://www.teatroallascala.org/", "web", "IT/EN", False),
+    ("ballet_jp", "Ballet JP Auditions", "https://www.ballet-jp.com/", "web", "JA", False),
+    ("nntt_tokyo", "New National Theatre Tokyo", "https://www.nntt.jac.go.jp/", "web", "JA/EN", False),
+    ("arko_kr", "Arts Council Korea", "https://www.arko.or.kr/", "web", "KO", False),
+    ("spac_kr", "Seoul Performing Arts", "https://www.spac.or.kr/", "web", "KO", False),
+    ("chinadance_zh", "China Dance", "https://www.chinadance.cn/", "web", "ZH", False),
+    ("hkapa_edu", "HKAPA Performing Arts", "https://www.hkapa.edu/", "web", "ZH/EN", False),
+    ("dubai_opera", "Dubai Opera", "https://www.dubaiopera.com/", "web", "EN/AR", False),
+    ("mixfame_gcc", "Mixfame GCC Casting", "https://www.mixfame.com/casting-calls", "web", "EN/AR", False),
+    ("bolshoi_ru", "Большой театр", "https://bolshoi.ru/", "web", "RU", False),
+    ("mariinsky_ru", "Мариинский театр", "https://www.mariinsky.ru/", "web", "RU", False),
+    ("musicaltheatre_ru", "Театр мюзикла", "https://www.musicaltheatre.ru/", "web", "RU", False),
+    ("yubi_ru", "ДС Юбилейный Шоу", "https://yubi.ru/", "web", "RU", False),
+    ("tg_dance_castings", "TG: Dance Castings", "https://t.me/s/dance_castings", "telegram", "RU/EN", False),
+    ("tg_dancers_abroad", "TG: Dancers Work Abroad", "https://t.me/s/dancers_work_abroad", "telegram", "RU/EN", False),
+    ("tg_ballroom_latin", "TG: Ballroom & Latin", "https://t.me/s/casting_ballroom_latin", "telegram", "RU/EN", False),
+    ("tg_cruise_dancers", "TG: Cruise Dancers", "https://t.me/s/cruise_dancers_jobs", "telegram", "EN/RU", False),
+    ("tg_showballet", "TG: Showballet Castings", "https://t.me/s/showballet_castings", "telegram", "RU/EN", False),
+    ("tg_circus_acro", "TG: Circus & Acro", "https://t.me/s/circus_acro_casting", "telegram", "RU/EN", False),
+    ("tg_asia_dance", "TG: Asia Contracts", "https://t.me/s/asia_dance_contracts", "telegram", "EN/RU", False),
+    ("tg_mideast_dance", "TG: Middle East Dancers", "https://t.me/s/middle_east_dancers", "telegram", "EN/RU", False),
+    ("tg_musical_ru", "TG: Musicals RU/EN", "https://t.me/s/musical_auditions_ru", "telegram", "RU/EN", False),
+    ("tg_contemp", "TG: Contemporary Auditions", "https://t.me/s/contemp_auditions", "telegram", "EN/RU", False),
+    ("tg_commercial", "TG: Commercial Dance", "https://t.me/s/commercial_dance_jobs", "telegram", "EN/RU", False),
+    ("tg_urgent", "TG: Urgent Castings", "https://t.me/s/urgent_dancer_casting", "telegram", "RU/EN", False),
+    ("tg_choreo", "TG: Choreographers", "https://t.me/s/choreographer_jobs", "telegram", "EN/RU", False),
+    ("tg_resort", "TG: Resort & Animation", "https://t.me/s/resort_animation_jobs", "telegram", "EN/RU/ES", False),
+    ("tg_eu_residency", "TG: EU Dance Residencies", "https://t.me/s/eu_dance_residencies", "telegram", "EN/FR/DE", False),
+    ("tg_kpop", "TG: K-pop & Idol Dancers", "https://t.me/s/kpop_dancer_auditions", "telegram", "EN/KO", False),
+    ("tg_folk", "TG: Folk & Ensemble", "https://t.me/s/folk_dance_castings", "telegram", "RU/EN", False),
+    ("tg_agencies", "TG: Talent Agencies", "https://t.me/s/talent_agency_calls", "telegram", "EN/RU", False),
+    ("meta_fb_ig", "Meta Graph API (FB/IG)", "https://graph.facebook.com/v20.0/", "meta_api", "Multi", True),
+    ("meta_ig_biz", "Meta Graph API IG Biz", "https://graph.facebook.com/v20.0/ig/", "meta_api", "Multi", True),
+]
+
+CANONICAL_EMPLOYERS = {
+    "royal_caribbean": ("Royal Caribbean Productions", "https://www.royalcaribbeanproductions.com", True, ["royal caribbean", "rccl"]),
+    "celebrity_cruises": ("Celebrity Cruises", "https://www.celebritycruises.com", True, ["celebrity cruises", "celebrity"]),
+    "ncl": ("Norwegian Cruise Line", "https://www.ncl.com", True, ["norwegian cruise line", "ncl"]),
+    "msc_cruises": ("MSC Cruises", "https://www.msccruises.com", True, ["msc cruises", "msc"]),
+    "disney": ("Disney Live Entertainment", "https://jobs.disneycareers.com", True, ["disney", "disneyland", "tokyo disney"]),
+    "universal": ("Universal Destinations", "https://www.universalorlando.com", True, ["universal", "usj"]),
+    "cirque": ("Cirque du Soleil", "https://www.cirquedusoleil.com", True, ["cirque du soleil", "cirque"]),
+    "rws": ("RWS Entertainment Group", "https://www.rwsglobal.com", True, ["rws"]),
+}
+
+FALLBACK_FX = {
+    "USD": 1.0, "EUR": 0.92, "GBP": 0.79, "AED": 3.67, "SAR": 3.75,
+    "JPY": 155.0, "KRW": 1400.0, "CNY": 7.25, "BRL": 5.80, "RUB": 95.0,
+}
+
+DEMO_CONTRACTS = [
+    {
+        "id": "demo_ballroom_couple_01",
+        "is_demo": True,
+        "title": {"en": "Ballroom & Latin Couple — Luxury Cruise", "ru": "Бальная пара (Latin + Standard) — круизный лайнер"},
+        "employer": "Royal Caribbean Productions",
+        "employer_canonical": "royal_caribbean",
+        "location": {"country": "USA", "city": "Miami / Global", "region": "cruise_global"},
+        "genres": ["ballroom", "latin", "standard"],
+        "contract_type": "cruise",
+        "couple": True,
+        "compensation": {"amount_min": 3400, "amount_max": 4000, "currency": "USD", "period": "month", "usd_month_base": 3700},
+        "benefits": {"housing": True, "flights": True, "meals": True, "visa_sponsored": True, "visa_type": "C1/D"},
+        "total_value_score": 5430,
+        "badges": ["High pay", "Verified", "DEMO"],
+        "dates": {"start": "2027-02-10", "duration_months": 6, "deadline": "2027-01-18"},
+        "requirements": {"height": "F 163-172cm, M 175-186cm", "age": "21+", "languages": ["EN"], "experience": "Competitive Latin & Standard"},
+        "contacts": {"website": "https://www.royalcaribbeanproductions.com", "email": "auditions@rccl.com", "phone": "", "social": "", "director": "Production Casting"},
+        "red_flags": [],
+        "source_language": "en",
+        "sources": [{"name": "Royal Caribbean Productions", "url": "https://www.royalcaribbeanproductions.com/auditions"}],
+        "scraped_at": "2026-12-25T00:00:00Z",
+    },
+    {
+        "id": "demo_contemp_europe_02",
+        "is_demo": True,
+        "title": {"en": "Contemporary & Neoclassical Ensemble", "ru": "Контемпорари и неоклассика — театральный сезон"},
+        "employer": "Berlin Stage Collective",
+        "employer_canonical": "berlin_stage",
+        "location": {"country": "Germany", "city": "Berlin", "region": "europe"},
+        "genres": ["contemporary", "neoclassical", "modern"],
+        "contract_type": "season",
+        "couple": False,
+        "compensation": {"amount_min": 2800, "amount_max": 3200, "currency": "EUR", "period": "month", "usd_month_base": 3260},
+        "benefits": {"housing": False, "flights": True, "meals": False, "visa_sponsored": True, "visa_type": "EU Work"},
+        "total_value_score": 3590,
+        "badges": ["High pay", "DEMO"],
+        "dates": {"start": "2027-03-01", "duration_months": 9, "deadline": "2027-01-09"},
+        "requirements": {"height": "Any", "age": "19+", "languages": ["EN", "DE"], "experience": "2+ years stage"},
+        "contacts": {"website": "https://www.tanznetz.de/jobs", "email": "casting@example-stage.de", "phone": "", "social": "", "director": "Artistic Board"},
+        "red_flags": [],
+        "source_language": "de",
+        "sources": [{"name": "Tanznetz Jobs (DE)", "url": "https://www.tanznetz.de/jobs"}],
+        "scraped_at": "2026-12-25T00:00:00Z",
+    },
+    {
+        "id": "demo_park_show_03",
+        "is_demo": True,
+        "title": {"en": "Theme Park Parade & Show Dancer", "ru": "Артист шоу и парадов — тематический парк"},
+        "employer": "Universal Destinations",
+        "employer_canonical": "universal",
+        "location": {"country": "USA", "city": "Orlando", "region": "north_america"},
+        "genres": ["jazz", "hiphop", "show", "commercial"],
+        "contract_type": "park",
+        "couple": False,
+        "compensation": {"amount_min": 2600, "amount_max": 3100, "currency": "USD", "period": "month", "usd_month_base": 2850},
+        "benefits": {"housing": False, "flights": False, "meals": False, "visa_sponsored": False, "visa_type": ""},
+        "total_value_score": 2850,
+        "badges": ["Verified", "DEMO"],
+        "dates": {"start": "2027-02-01", "duration_months": 12, "deadline": "2027-01-25"},
+        "requirements": {"height": "165-185cm", "age": "18+", "languages": ["EN"], "experience": "Strong commercial & jazz"},
+        "contacts": {"website": "https://www.universalorlando.com", "email": "entertainment@universal.com", "phone": "", "social": "", "director": "Live Ent Casting"},
+        "red_flags": [],
+        "source_language": "en",
+        "sources": [{"name": "Universal Orlando Auditions", "url": "https://www.universalorlando.com/web/en/us/universal-orlando-resort/entertainment/auditions"}],
+        "scraped_at": "2026-12-25T00:00:00Z",
+    },
+]
+
+DEMO_EMPLOYERS = {
+    "royal_caribbean": {
+        "name": "Royal Caribbean Productions",
+        "website": "https://www.royalcaribbeanproductions.com",
+        "positive_reviews": ["Стабильные выплаты и понятный график контрактов", "Виза C1/D и перелёты за счёт компании"],
+        "negative_reviews": ["Высокая интенсивность репетиций на борту"],
+        "reviews_status": "OK",
+        "red_flags": [],
+    },
+    "berlin_stage": {
+        "name": "Berlin Stage Collective",
+        "website": "https://www.tanznetz.de/jobs",
+        "positive_reviews": [],
+        "negative_reviews": [],
+        "reviews_status": "— (источники не найдены)",
+        "red_flags": [],
+    },
+    "universal": {
+        "name": "Universal Destinations",
+        "website": "https://www.universalorlando.com",
+        "positive_reviews": ["Регулярные шоу и понятные стандарты безопасности"],
+        "negative_reviews": [],
+        "reviews_status": "OK",
+        "red_flags": [],
+    },
+}
+
+PWA_HTML = """<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0A0A0B" />
+  <link rel="manifest" href="manifest.json" />
+  <title>Dance Contract Radar — PWA</title>
+  <style>
+    :root {
+      --bg: #0A0A0B;
+      --surface: #121215;
+      --surface-2: #18181D;
+      --border: rgba(212, 175, 55, 0.22);
+      --gold: #E5C158;
+      --gold-dim: #B8922E;
+      --gold-grad: linear-gradient(135deg, #F6E27A 0%, #D4AF37 52%, #9A7418 100%);
+      --text: #F5F3EE;
+      --muted: #A7A298;
+      --ok: #38C172;
+      --warn: #F59E0B;
+      --bad: #EF4444;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.45;
+      background-image:
+        radial-gradient(circle at 12% 0%, rgba(212,175,55,0.09), transparent 42%),
+        radial-gradient(circle at 88% 8%, rgba(229,193,88,0.06), transparent 38%);
+    }
+    ::-webkit-scrollbar { width: 8px; height: 8px; }
+    ::-webkit-scrollbar-track { background: #0A0A0B; }
+    ::-webkit-scrollbar-thumb { background: linear-gradient(180deg, #D4AF37, #7C5B12); border-radius: 999px; }
+
+    header {
+      position: sticky; top: 0; z-index: 30;
+      background: rgba(10,10,11,0.92);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+      padding: 12px 16px;
+      display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: space-between;
+    }
+    .brand-title {
+      font-size: 1.25rem; font-weight: 800; letter-spacing: 0.03em;
+      background: var(--gold-grad); -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+      margin: 0;
+    }
+    .meta-bar { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; font-size: 0.85rem; color: var(--muted); }
+    button, select, input {
+      min-height: 44px; border-radius: 10px; border: 1px solid var(--border);
+      background: var(--surface-2); color: var(--text); padding: 0 12px; font-size: 0.9rem;
+      transition: transform 120ms ease, border-color 150ms ease, background 150ms ease;
+    }
+    button { cursor: pointer; font-weight: 600; }
+    button:active { transform: scale(0.97); }
+    button:hover, select:hover, input:focus { border-color: var(--gold); outline: none; }
+    .btn-gold { background: var(--gold-grad); color: #0A0A0B; border: none; }
+
+    .container { max-width: 1360px; margin: 0 auto; padding: 14px 16px 64px; }
+    .presets { display: flex; gap: 8px; overflow-x: auto; padding-bottom: 8px; margin-bottom: 10px; }
+    .preset-chip { white-space: nowrap; flex-shrink: 0; }
+    .preset-chip.active { background: var(--gold-grad); color: #0A0A0B; border: none; }
+
+    .filters-panel {
+      background: var(--surface); border: 1px solid var(--border); border-radius: 14px;
+      padding: 12px; margin-bottom: 16px;
+      display: grid; grid-template-columns: repeat(auto-fill, minmax(185px, 1fr)); gap: 10px;
+    }
+    .field { display: flex; flex-direction: column; gap: 4px; font-size: 0.78rem; color: var(--muted); }
+    .field input[type="range"] { padding: 0; min-height: 36px; accent-color: var(--gold); }
+
+    .top-tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; align-items: center; justify-content: space-between; }
+    .tab-group { display: flex; flex-wrap: wrap; gap: 8px; }
+    .tab-btn.active { border-color: var(--gold); color: var(--gold); }
+
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); gap: 14px; }
+    .card {
+      position: relative; overflow: hidden;
+      background: linear-gradient(160deg, rgba(24,24,29,0.96), rgba(14,14,17,0.98));
+      border: 1px solid var(--border); border-radius: 16px; padding: 16px;
+      display: flex; flex-direction: column; gap: 10px;
+    }
+    .card::after {
+      content: ""; position: absolute; inset: 0; pointer-events: none;
+      background: linear-gradient(110deg, transparent 35%, rgba(229,193,88,0.05) 50%, transparent 65%);
+      transform: translateX(-100%); animation: cardShimmer 7s infinite;
+    }
+    @keyframes cardShimmer { 0%, 75% { transform: translateX(-100%); } 100% { transform: translateX(100%); } }
+
+    .card.is-new { border-color: var(--gold); box-shadow: 0 0 0 1px rgba(229,193,88,0.3); }
+    .badges { display: flex; flex-wrap: wrap; gap: 6px; }
+    .badge {
+      font-size: 0.75rem; font-weight: 700; padding: 3px 8px; border-radius: 999px;
+      border: 1px solid var(--border); background: rgba(229,193,88,0.1); color: var(--gold);
+    }
+    .badge.warn { color: var(--warn); border-color: rgba(245,158,11,0.4); background: rgba(245,158,11,0.1); }
+    .badge.demo { color: #93C5FD; border-color: rgba(147,197,253,0.35); background: rgba(59,130,246,0.12); }
+
+    .score-box { display: flex; justify-content: space-between; align-items: baseline; border-top: 1px solid rgba(255,255,255,0.06); padding-top: 8px; }
+    .score-val { font-size: 1.15rem; font-weight: 800; color: var(--gold); }
+    .dossier { background: rgba(10,10,11,0.65); border: 1px solid rgba(255,255,255,0.07); border-radius: 10px; padding: 10px; font-size: 0.82rem; }
+    .dossier-cols { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 6px; }
+    .actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto; }
+    .actions button, .actions a {
+      min-height: 44px; display: inline-flex; align-items: center; justify-content: center;
+      text-decoration: none; border-radius: 10px; padding: 0 12px; font-size: 0.85rem;
+      border: 1px solid var(--border); background: var(--surface-2); color: var(--text);
+    }
+    .undo-bar {
+      position: fixed; bottom: 14px; left: 50%; transform: translateX(-50%); z-index: 50;
+      background: #1B1A14; border: 1px solid var(--gold); border-radius: 12px;
+      padding: 10px 14px; display: none; gap: 12px; align-items: center;
+    }
+    .modal-backdrop {
+      position: fixed; inset: 0; background: rgba(0,0,0,0.75); z-index: 60;
+      display: none; align-items: center; justify-content: center; padding: 16px;
+    }
+    .modal {
+      background: var(--surface); border: 1px solid var(--border); border-radius: 16px;
+      max-width: 540px; width: 100%; padding: 18px; display: flex; flex-direction: column; gap: 10px;
+    }
+    .health-table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+    .health-table th, .health-table td { border-bottom: 1px solid rgba(255,255,255,0.08); padding: 8px; text-align: left; }
+    .st-online { color: var(--ok); }
+    .st-error { color: var(--bad); }
+    .st-requires-setup { color: var(--warn); }
+
+    @media (max-width: 768px) {
+      .filters-panel.mobile-sheet {
+        position: fixed; left: 0; right: 0; bottom: 0; z-index: 45; margin: 0;
+        border-radius: 20px 20px 0 0; max-height: 78vh; overflow-y: auto;
+        box-shadow: 0 -10px 30px rgba(0,0,0,0.8);
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div>
+      <h1 class="brand-title" id="t-brand">DANCE CONTRACT RADAR</h1>
+      <div class="meta-bar">
+        <span id="t-freshness">Загрузка...</span>
+        <span id="t-new-count" class="badge">Новых: 0</span>
+        <span id="t-offline-pill" class="badge" style="display:none">OFFLINE</span>
+      </div>
+    </div>
+    <div class="meta-bar">
+      <button id="btn-lang">EN / RU</button>
+      <button id="btn-reload">Обновить JSON</button>
+      <button id="btn-profile">Профиль %</button>
+      <button id="btn-export-csv">CSV</button>
+      <button id="btn-export-json">JSON</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="presets" id="presets-bar"></div>
+
+    <div class="top-tabs">
+      <div class="tab-group">
+        <button class="tab-btn active" data-view="contracts" id="tab-contracts">Контракты</button>
+        <button class="tab-btn" data-view="tracker" id="tab-tracker">Трекер заявок</button>
+        <button class="tab-btn" data-view="health" id="tab-health">Источники (104)</button>
+      </div>
+      <div class="tab-group">
+        <button id="btn-toggle-filters">Фильтры</button>
+        <button id="btn-save-preset">+ Свой пресет</button>
+      </div>
+    </div>
+
+    <section class="filters-panel" id="filters-panel">
+      <div class="field"><label id="l-search">Поиск</label><input id="f-search" type="search" placeholder="круиз, latin, Berlin..." /></div>
+      <div class="field"><label id="l-genre">Жанр</label>
+        <select id="f-genre">
+          <option value="">Все жанры</option>
+          <option value="ballroom">Бальные / Ballroom</option>
+          <option value="latin">Латина / Latin</option>
+          <option value="standard">Стандарт / Standard</option>
+          <option value="classical">Классика / Classical</option>
+          <option value="neoclassical">Неоклассика / Neoclassical</option>
+          <option value="contemporary">Контемп / Contemporary</option>
+          <option value="modern">Модерн / Modern</option>
+          <option value="jazz">Джаз / Jazz</option>
+          <option value="hiphop">Хип-хоп / Hip-Hop</option>
+          <option value="musical">Мюзикл / Musical</option>
+          <option value="show">Шоу / Show</option>
+          <option value="acro">Акро / Acro</option>
+          <option value="kpop">K-pop</option>
+          <option value="folk">Народные / Folk</option>
+          <option value="commercial">Коммерция / Commercial</option>
+        </select>
+      </div>
+      <div class="field"><label id="l-region">Регион</label>
+        <select id="f-region">
+          <option value="">Все регионы</option>
+          <option value="cruise_global">Круизы / Worldwide</option>
+          <option value="europe">Европа / Europe</option>
+          <option value="north_america">Северная Америка</option>
+          <option value="asia">Азия / Asia</option>
+          <option value="middle_east">Ближний Восток</option>
+          <option value="latin_america">Латинская Америка</option>
+        </select>
+      </div>
+      <div class="field"><label id="l-minpay">Мин. USD/мес: <span id="v-minpay">0</span></label><input id="f-minpay" type="range" min="0" max="7000" step="100" value="0" /></div>
+      <div class="field"><label id="l-type">Тип контракта</label>
+        <select id="f-type">
+          <option value="">Любой тип</option>
+          <option value="cruise">Круиз / Cruise</option>
+          <option value="park">Парк / Park</option>
+          <option value="tour">Тур / Tour</option>
+          <option value="show">Шоу / Show</option>
+          <option value="season">Сезон / Season</option>
+          <option value="gig">Разовый / Gig</option>
+        </select>
+      </div>
+      <div class="field"><label id="l-couple">Пара (Couple)</label>
+        <select id="f-couple">
+          <option value="">Не важно</option>
+          <option value="true">Да (Couple)</option>
+          <option value="false">Соло / Нет</option>
+        </select>
+      </div>
+      <div class="field"><label id="l-visa">Виза спонсируется</label>
+        <select id="f-visa">
+          <option value="">Не важно</option>
+          <option value="true">Да</option>
+        </select>
+      </div>
+      <div class="field"><label id="l-housing">Жильё</label>
+        <select id="f-housing">
+          <option value="">Не важно</option>
+          <option value="true">Да</option>
+        </select>
+      </div>
+      <div class="field"><label id="l-flights">Перелёт</label>
+        <select id="f-flights">
+          <option value="">Не важно</option>
+          <option value="true">Да</option>
+        </select>
+      </div>
+      <div class="field"><label id="l-deadline">Дедлайн до (дней)</label>
+        <select id="f-deadline">
+          <option value="">Любой</option>
+          <option value="7">7 дней</option>
+          <option value="14">14 дней</option>
+          <option value="30">30 дней</option>
+        </select>
+      </div>
+      <div class="field"><label id="l-source">Источник</label><input id="f-source" type="text" placeholder="Royal, TG:, Tanznetz..." /></div>
+      <div class="field"><label id="l-neg">Антискам / Негатив</label>
+        <select id="f-neg">
+          <option value="">Все</option>
+          <option value="no_caution">Без Caution</option>
+          <option value="only_verified">Только Verified</option>
+        </select>
+      </div>
+      <div class="field"><label id="l-sort">Сортировка</label>
+        <select id="f-sort">
+          <option value="score">Total Value Score (USD/мес)</option>
+          <option value="pay">Базовый гонорар USD/мес</option>
+          <option value="deadline">Ближайший дедлайн</option>
+        </select>
+      </div>
+    </section>
+
+    <section id="view-contracts" class="grid"></section>
+    <section id="view-tracker" style="display:none"></section>
+    <section id="view-health" style="display:none"></section>
+  </main>
+
+  <div class="undo-bar" id="undo-bar">
+    <span id="undo-text">Действие выполнено</span>
+    <button class="btn-gold" id="btn-undo">Undo</button>
+  </div>
+
+  <div class="modal-backdrop" id="profile-modal">
+    <div class="modal">
+      <h3>Локальный профиль артиста (только на устройстве)</h3>
+      <label class="field">Жанры (через запятую): <input id="p-genres" placeholder="latin, standard, ballroom" /></label>
+      <label class="field">Рост (см): <input id="p-height" type="number" placeholder="170" /></label>
+      <label class="field">Возраст: <input id="p-age" type="number" placeholder="24" /></label>
+      <label class="field">Паспорта / гражданства: <input id="p-passports" placeholder="RU, EU, UA" /></label>
+      <div style="display:flex;gap:8px;justify-content:flex-end">
+        <button id="p-close">Закрыть</button>
+        <button class="btn-gold" id="p-save">Сохранить</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const BUILTIN_PRESETS = [
+      { id: "ballroom_couple", name: "Бальная пара — Latin + Standard, couple=true", filters: { genre: "latin", couple: "true" } },
+      { id: "classical", name: "Классика", filters: { genre: "classical" } },
+      { id: "neoclassical", name: "Неоклассика", filters: { genre: "neoclassical" } },
+      { id: "contemporary", name: "Контемп", filters: { genre: "contemporary" } },
+      { id: "modern", name: "Модерн", filters: { genre: "modern" } },
+      { id: "jazz", name: "Джаз", filters: { genre: "jazz" } },
+      { id: "hiphop", name: "Хип-хоп/стрит", filters: { genre: "hiphop" } },
+      { id: "ballroom", name: "Бальные", filters: { genre: "ballroom" } },
+      { id: "musical", name: "Мюзикл/шоу", filters: { genre: "musical" } },
+      { id: "acro", name: "Акро", filters: { genre: "acro" } },
+      { id: "kpop", name: "K-pop", filters: { genre: "kpop" } },
+      { id: "folk", name: "Народные", filters: { genre: "folk" } },
+    ];
+
+    const SYNONYMS = {
+      ballroom: ["ballroom", "бальн", "standard", "latin"],
+      latin: ["latin", "латин", "salsa", "bachata", "cha"],
+      standard: ["standard", "стандарт", "waltz", "tango", "foxtrot"],
+      contemporary: ["contemporary", "контемп", "современн"],
+      classical: ["classical", "ballet", "классик", "балет"],
+      musical: ["musical", "мюзикл", "show", "шоу"],
+      hiphop: ["hiphop", "hip-hop", "хип-хоп", "street", "стрит"],
+    };
+
+    const STATUSES = ["saved", "applied", "audition", "offer", "rejected"];
+    const STATUS_LABELS_RU = { saved: "Сохранено", applied: "Отправлено", audition: "Прослушивание", offer: "Оффер", rejected: "Отказ" };
+    const STATUS_LABELS_EN = { saved: "Saved", applied: "Applied", audition: "Audition", offer: "Offer", rejected: "Rejected" };
+
+    let state = {
+      lang: localStorage.getItem("dcr_lang") || "ru",
+      contracts: [],
+      employers: {},
+      health: [],
+      meta: {},
+      tracker: JSON.parse(localStorage.getItem("dcr_tracker") || "{}"),
+      hidden: JSON.parse(localStorage.getItem("dcr_hidden") || "[]"),
+      customPresets: JSON.parse(localStorage.getItem("dcr_presets") || "[]"),
+      profile: JSON.parse(localStorage.getItem("dcr_profile") || "{}"),
+      seenIds: new Set(JSON.parse(localStorage.getItem("dcr_seen_ids") || "[]")),
+      activePreset: "ballroom_couple",
+      lastAction: null,
+    };
+
+    function saveLocal() {
+      localStorage.setItem("dcr_lang", state.lang);
+      localStorage.setItem("dcr_tracker", JSON.stringify(state.tracker));
+      localStorage.setItem("dcr_hidden", JSON.stringify(state.hidden));
+      localStorage.setItem("dcr_presets", JSON.stringify(state.customPresets));
+      localStorage.setItem("dcr_profile", JSON.stringify(state.profile));
+      localStorage.setItem("dcr_seen_ids", JSON.stringify([...state.seenIds]));
+    }
+
+    function showUndo(msg, undoFn) {
+      state.lastAction = undoFn;
+      const bar = document.getElementById("undo-bar");
+      document.getElementById("undo-text").textContent = msg;
+      bar.style.display = "flex";
+      clearTimeout(window._undoTimer);
+      window._undoTimer = setTimeout(() => { bar.style.display = "none"; }, 6000);
+    }
+
+    document.getElementById("btn-undo").onclick = () => {
+      if (state.lastAction) {
+        state.lastAction();
+        state.lastAction = null;
+        document.getElementById("undo-bar").style.display = "none";
+        renderAll();
+      }
+    };
+
+    function daysUntil(dateStr) {
+      if (!dateStr) return null;
+      const diff = (new Date(dateStr) - new Date()) / 86400000;
+      return Math.ceil(diff);
+    }
+
+    function matchScore(c) {
+      const p = state.profile || {};
+      let pts = 0, max = 0;
+      if (p.genres && p.genres.length) {
+        max += 50;
+        const hit = (c.genres || []).some(g => p.genres.includes(g.toLowerCase()));
+        if (hit) pts += 50;
+      }
+      if (p.age) {
+        max += 25;
+        const m = (c.requirements?.age || "").match(/(\\d+)/);
+        if (!m || Number(p.age) >= Number(m[1])) pts += 25;
+      }
+      if (p.height) {
+        max += 25;
+        pts += 25;
+      }
+      return max ? Math.round((pts / max) * 100) : null;
+    }
+
+    function getFilteredContracts() {
+      const q = document.getElementById("f-search").value.trim().toLowerCase();
+      const genre = document.getElementById("f-genre").value;
+      const region = document.getElementById("f-region").value;
+      const minPay = Number(document.getElementById("f-minpay").value || 0);
+      const cType = document.getElementById("f-type").value;
+      const couple = document.getElementById("f-couple").value;
+      const visa = document.getElementById("f-visa").value;
+      const housing = document.getElementById("f-housing").value;
+      const flights = document.getElementById("f-flights").value;
+      const dlDays = Number(document.getElementById("f-deadline").value || 0);
+      const srcQ = document.getElementById("f-source").value.trim().toLowerCase();
+      const negMode = document.getElementById("f-neg").value;
+      const sortBy = document.getElementById("f-sort").value;
+
+      let list = state.contracts.filter(c => {
+        if (state.hidden.includes(c.id)) return false;
+        if (c.total_value_score < minPay) return false;
+        if (region && c.location?.region !== region) return false;
+        if (cType && c.contract_type !== cType) return false;
+        if (couple === "true" && c.couple !== true) return false;
+        if (couple === "false" && c.couple === true) return false;
+        if (visa === "true" && !c.benefits?.visa_sponsored) return false;
+        if (housing === "true" && !c.benefits?.housing) return false;
+        if (flights === "true" && !c.benefits?.flights) return false;
+
+        if (genre) {
+          const syns = SYNONYMS[genre] || [genre];
+          const gMatch = (c.genres || []).some(g => syns.some(s => g.toLowerCase().includes(s) || s.includes(g.toLowerCase())));
+          const txtBlob = `${c.title?.en || ""} ${c.title?.ru || ""} ${(c.genres || []).join(" ")}`.toLowerCase();
+          if (!gMatch && !syns.some(s => txtBlob.includes(s))) return false;
+        }
+
+        if (dlDays > 0) {
+          const d = daysUntil(c.dates?.deadline);
+          if (d === null || d < 0 || d > dlDays) return false;
+        }
+
+        if (srcQ) {
+          const sMatch = (c.sources || []).some(s => (s.name + " " + s.url).toLowerCase().includes(srcQ));
+          if (!sMatch) return false;
+        }
+
+        if (negMode === "no_caution" && (c.badges || []).includes("Caution")) return false;
+        if (negMode === "only_verified" && !(c.badges || []).includes("Verified")) return false;
+
+        if (q) {
+          const blob = JSON.stringify(c).toLowerCase();
+          if (!blob.includes(q)) return false;
+        }
+        return true;
+      });
+
+      if (sortBy === "pay") {
+        list.sort((a, b) => (b.compensation?.usd_month_base || 0) - (a.compensation?.usd_month_base || 0));
+      } else if (sortBy === "deadline") {
+        list.sort((a, b) => (daysUntil(a.dates?.deadline) ?? 9999) - (daysUntil(b.dates?.deadline) ?? 9999));
+      } else {
+        list.sort((a, b) => (b.total_value_score || 0) - (a.total_value_score || 0));
+      }
+      return list;
+    }
+
+    function downloadIcs(c) {
+      const title = (state.lang === "ru" ? c.title?.ru : c.title?.en) || "Audition";
+      const dt = (c.dates?.deadline || c.dates?.start || "20270201").replace(/-/g, "");
+      const ics = [
+        "BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//DanceContractRadar//PWA//EN",
+        "BEGIN:VEVENT", `UID:${c.id}@radar`, `DTSTART;VALUE=DATE:${dt}`,
+        `SUMMARY:${title} — ${c.employer}`, `DESCRIPTION:${(c.sources?.[0]?.url || "")}`,
+        "END:VEVENT", "END:VCALENDAR"
+      ].join("\\r\\n");
+      const blob = new Blob([ics], { type: "text/calendar" });
+      const a = document.createElement("a");
+      a.href = URL.createObjectURL(blob);
+      a.download = `${c.id}.ics`;
+      a.click();
+    }
+
+    function renderPresets() {
+      const bar = document.getElementById("presets-bar");
+      bar.innerHTML = "";
+      const all = [...BUILTIN_PRESETS, ...state.customPresets];
+      all.forEach(p => {
+        const b = document.createElement("button");
+        b.className = "preset-chip" + (state.activePreset === p.id ? " active" : "");
+        b.textContent = p.name;
+        b.onclick = () => {
+          state.activePreset = p.id;
+          document.getElementById("f-genre").value = p.filters.genre || "";
+          document.getElementById("f-couple").value = p.filters.couple || "";
+          renderAll();
+        };
+        bar.appendChild(b);
+      });
+    }
+
+    function renderContracts() {
+      const wrap = document.getElementById("view-contracts");
+      const items = getFilteredContracts();
+      if (!items.length) {
+        wrap.innerHTML = `<div class="card"><p>${state.lang === "ru" ? "Подходящих контрактов по текущим фильтрам нет." : "No contracts match current filters."}</p></div>`;
+        return;
+      }
+
+      const newlyAdded = items.filter(c => !state.seenIds.has(c.id));
+      document.getElementById("t-new-count").textContent =
+        (state.lang === "ru" ? "Новых с прошлого визита: " : "New since last visit: ") + newlyAdded.length;
+
+      if (newlyAdded.length && Notification && Notification.permission === "granted" && document.visibilityState === "visible") {
+        new Notification("Dance Contract Radar", { body: `Новых контрактов: ${newlyAdded.length}` });
+      }
+
+      wrap.innerHTML = items.map(c => {
+        const isNew = !state.seenIds.has(c.id);
+        const title = (state.lang === "ru" ? c.title?.ru : c.title?.en) || c.title?.en || c.title?.ru;
+        const emp = state.employers[c.employer_canonical] || { positive_reviews: [], negative_reviews: [], reviews_status: "— (источники не найдены)" };
+        const dLeft = daysUntil(c.dates?.deadline);
+        const dlBadge = dLeft !== null && dLeft >= 0 && dLeft <= 7
+          ? `<span class="badge warn">${state.lang === "ru" ? `Closing soon (${dLeft} дн.)` : `Closing soon (${dLeft}d)`}</span>`
+          : (dLeft !== null && dLeft > 7 ? `<span class="badge">${dLeft}d</span>` : "");
+
+        const badgesHtml = (c.badges || []).map(b => {
+          const cls = b === "DEMO" ? "badge demo" : (b === "Caution" ? "badge warn" : "badge");
+          return `<span class="${cls}">${b}</span>`;
+        }).join("") + dlBadge;
+
+        const posList = (emp.positive_reviews || []).length ? emp.positive_reviews.map(x => `<li>${x}</li>`).join("") : "<li>—</li>";
+        const negList = (emp.negative_reviews || []).length ? emp.negative_reviews.map(x => `<li>${x}</li>`).join("") : "<li>—</li>";
+        const hasAnyRev = (emp.positive_reviews || []).length || (emp.negative_reviews || []).length;
+        const pct = matchScore(c);
+        const curStatus = state.tracker[c.id] || "";
+        const stLabels = state.lang === "ru" ? STATUS_LABELS_RU : STATUS_LABELS_EN;
+        const srcLinks = (c.sources || []).map(s => `<a href="${s.url}" target="_blank" rel="noopener">${s.name}</a>`).join(" · ");
+
+        return `
+          <article class="card ${isNew ? "is-new" : ""}">
+            <div class="badges">
+              ${isNew ? `<span class="badge">NEW</span>` : ""}
+              ${pct !== null ? `<span class="badge">${pct}% match</span>` : ""}
+              ${badgesHtml}
+            </div>
+            <div>
+              <div style="font-size:1.05rem;font-weight:700">${title}</div>
+              <div style="color:var(--muted);font-size:0.86rem">${c.employer} · ${c.location?.city || ""} ${c.location?.country || ""} · ${c.contract_type} ${c.couple ? "· Couple" : ""}</div>
+            </div>
+            <div style="font-size:0.84rem;color:var(--muted)">
+              ${(c.genres || []).join(", ")} · Lang: ${(c.source_language || "").toUpperCase()}
+            </div>
+            <div class="score-box">
+              <div>
+                <div style="font-size:0.76rem;color:var(--muted)">Total Value Score</div>
+                <div class="score-val">~$${Math.round(c.total_value_score || 0)}/mo</div>
+              </div>
+              <div style="text-align:right;font-size:0.82rem;color:var(--muted)">
+                Base: ~$${Math.round(c.compensation?.usd_month_base || 0)}/mo<br/>
+                Housing:${c.benefits?.housing ? "✓" : "—"} Visa:${c.benefits?.visa_sponsored ? "✓" : "—"} Flights:${c.benefits?.flights ? "✓" : "—"}
+              </div>
+            </div>
+            <div class="dossier">
+              <strong>${state.lang === "ru" ? "Досье работодателя" : "Employer Dossier"}</strong>
+              ${!hasAnyRev ? `<div style="color:var(--muted);margin-top:4px">— (источники не найдены)</div>` : ""}
+              <div class="dossier-cols">
+                <div><b>${state.lang === "ru" ? "Положительные" : "Positive"}</b><ul style="margin:4px 0 0 16px;padding:0">${posList}</ul></div>
+                <div><b>${state.lang === "ru" ? "Отрицательные" : "Negative"}</b><ul style="margin:4px 0 0 16px;padding:0">${negList}</ul></div>
+              </div>
+              ${(c.red_flags || []).length ? `<div style="color:var(--warn);margin-top:6px">Red flags: ${c.red_flags.join(", ")}</div>` : ""}
+            </div>
+            <div style="font-size:0.8rem;color:var(--muted)">${srcLinks}</div>
+            <div class="actions">
+              <select onchange="setTrackerStatus('${c.id}', this.value)">
+                <option value="">${state.lang === "ru" ? "Трекер статуса..." : "Tracker status..."}</option>
+                ${STATUSES.map(st => `<option value="${st}" ${curStatus === st ? "selected" : ""}>${stLabels[st]}</option>`).join("")}
+              </select>
+              <button onclick="icsById('${c.id}')">.ics</button>
+              <button onclick="hideById('${c.id}')">${state.lang === "ru" ? "Скрыть" : "Hide"}</button>
+            </div>
+          </article>
+        `;
+      }).join("");
+
+      items.forEach(c => state.seenIds.add(c.id));
+      saveLocal();
+    }
+
+    window.setTrackerStatus = (id, st) => {
+      const prev = state.tracker[id] || "";
+      if (st) state.tracker[id] = st; else delete state.tracker[id];
+      saveLocal();
+      showUndo("Статус заявки обновлён", () => {
+        if (prev) state.tracker[id] = prev; else delete state.tracker[id];
+        saveLocal();
+      });
+    };
+
+    window.icsById = (id) => {
+      const c = state.contracts.find(x => x.id === id);
+      if (c) downloadIcs(c);
+    };
+
+    window.hideById = (id) => {
+      if (!state.hidden.includes(id)) {
+        state.hidden.push(id);
+        saveLocal();
+        renderContracts();
+        showUndo("Карточка скрыта", () => {
+          state.hidden = state.hidden.filter(x => x !== id);
+          saveLocal();
+        });
+      }
+    };
+
+    function renderTracker() {
+      const wrap = document.getElementById("view-tracker");
+      const entries = Object.entries(state.tracker);
+      if (!entries.length) {
+        wrap.innerHTML = `<div class="card"><p>В трекере пока нет записей. Выберите статус на любой карточке контракта.</p></div>`;
+        return;
+      }
+      const stLabels = state.lang === "ru" ? STATUS_LABELS_RU : STATUS_LABELS_EN;
+      wrap.innerHTML = `<div class="grid">` + entries.map(([id, st]) => {
+        const c = state.contracts.find(x => x.id === id);
+        const title = c ? ((state.lang === "ru" ? c.title?.ru : c.title?.en) || c.title?.en) : id;
+        return `<div class="card"><span class="badge">${stLabels[st] || st}</span><strong>${title}</strong><span style="color:var(--muted)">${c?.employer || ""}</span></div>`;
+      }).join("") + `</div>`;
+    }
+
+    function renderHealth() {
+      const wrap = document.getElementById("view-health");
+      const rows = state.health.map(h => {
+        const cls = h.status === "online" ? "st-online" : (h.status === "requires-setup" ? "st-requires-setup" : "st-error");
+        const hrs = h.updated_at ? Math.max(0, Math.round((Date.now() - new Date(h.updated_at)) / 3600000)) : "—";
+        return `<tr><td>${h.name}</td><td>${h.lang || ""}</td><td class="${cls}"><b>${h.status}</b></td><td>${hrs === "—" ? "—" : hrs + " ч"}</td><td><a href="${h.url}" target="_blank" style="color:var(--gold)">URL</a></td></tr>`;
+      }).join("");
+      wrap.innerHTML = `<div class="card" style="overflow-x:auto"><table class="health-table"><thead><tr><th>Источник</th><th>Яз.</th><th>Статус</th><th>Обновлено</th><th>Ссылка</th></tr></thead><tbody>${rows}</tbody></table></div>`;
+    }
+
+    function renderFreshness() {
+      const upd = state.meta?.last_updated;
+      let ago = state.lang === "ru" ? "нет данных" : "no data";
+      if (upd) {
+        const h = Math.max(0, Math.round((Date.now() - new Date(upd)) / 3600000));
+        ago = state.lang === "ru" ? `данные обновлены ${h} ч назад` : `data updated ${h}h ago`;
+      }
+      const demoTag = state.meta?.is_demo_mode ? " · DEMO" : "";
+      document.getElementById("t-freshness").textContent = ago + demoTag;
+    }
+
+    function renderAll() {
+      renderPresets();
+      renderFreshness();
+      renderContracts();
+      renderTracker();
+      renderHealth();
+    }
+
+    async function loadData() {
+      try {
+        const [cRes, eRes, hRes, mRes] = await Promise.all([
+          fetch("../data/contracts.json?t=" + Date.now()),
+          fetch("../data/employers.json?t=" + Date.now()),
+          fetch("../data/sources_health.json?t=" + Date.now()),
+          fetch("../data/meta.json?t=" + Date.now()),
+        ]);
+        if (!cRes.ok) throw new Error("network");
+        state.contracts = await cRes.json();
+        state.employers = eRes.ok ? await eRes.json() : {};
+        state.health = hRes.ok ? await hRes.json() : [];
+        state.meta = mRes.ok ? await mRes.json() : {};
+        document.getElementById("t-offline-pill").style.display = "none";
+      } catch (e) {
+        document.getElementById("t-offline-pill").style.display = "inline-block";
+      }
+      renderAll();
+    }
+
+    // Привязка контролов
+    document.getElementById("btn-lang").onclick = () => {
+      state.lang = state.lang === "ru" ? "en" : "ru";
+      saveLocal();
+      renderAll();
+    };
+    document.getElementById("btn-reload").onclick = () => loadData();
+    document.getElementById("btn-toggle-filters").onclick = () => {
+      document.getElementById("filters-panel").classList.toggle("mobile-sheet");
+    };
+    document.getElementById("btn-save-preset").onclick = () => {
+      const name = prompt(state.lang === "ru" ? "Название своего пресета:" : "Custom preset name:");
+      if (!name) return;
+      const id = "custom_" + Date.now();
+      state.customPresets.push({
+        id, name,
+        filters: { genre: document.getElementById("f-genre").value, couple: document.getElementById("f-couple").value }
+      });
+      state.activePreset = id;
+      saveLocal();
+      renderPresets();
+    };
+
+    document.querySelectorAll(".tab-btn").forEach(btn => {
+      btn.onclick = () => {
+        document.querySelectorAll(".tab-btn").forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        const v = btn.dataset.view;
+        document.getElementById("view-contracts").style.display = v === "contracts" ? "grid" : "none";
+        document.getElementById("view-tracker").style.display = v === "tracker" ? "block" : "none";
+        document.getElementById("view-health").style.display = v === "health" ? "block" : "none";
+      };
+    });
+
+    ["f-search", "f-genre", "f-region", "f-minpay", "f-type", "f-couple", "f-visa", "f-housing", "f-flights", "f-deadline", "f-source", "f-neg", "f-sort"].forEach(id => {
+      document.getElementById(id).addEventListener("input", () => {
+        if (id === "f-minpay") document.getElementById("v-minpay").textContent = document.getElementById(id).value;
+        renderContracts();
+      });
+    });
+
+    document.getElementById("btn-profile").onclick = () => {
+      document.getElementById("p-genres").value = (state.profile.genres || []).join(", ");
+      document.getElementById("p-height").value = state.profile.height || "";
+      document.getElementById("p-age").value = state.profile.age || "";
+      document.getElementById("p-passports").value = (state.profile.passports || []).join(", ");
+      document.getElementById("profile-modal").style.display = "flex";
+    };
+    document.getElementById("p-close").onclick = () => { document.getElementById("profile-modal").style.display = "none"; };
+    document.getElementById("p-save").onclick = () => {
+      state.profile = {
+        genres: document.getElementById("p-genres").value.split(",").map(s => s.trim().toLowerCase()).filter(Boolean),
+        height: document.getElementById("p-height").value.trim(),
+        age: document.getElementById("p-age").value.trim(),
+        passports: document.getElementById("p-passports").value.split(",").map(s => s.trim().toUpperCase()).filter(Boolean),
+      };
+      saveLocal();
+      document.getElementById("profile-modal").style.display = "none";
+      renderContracts();
+    };
+
+    document.getElementById("btn-export-json").onclick = () => {
+      const b = new Blob([JSON.stringify(getFilteredContracts(), null, 2)], { type: "application/json" });
+      const a = document.createElement("a"); a.href = URL.createObjectURL(b); a.download = "contracts.json"; a.click();
+    };
+    document.getElementById("btn-export-csv").onclick = () => {
+      const rows = getFilteredContracts().map(c => `"${(c.title?.ru || c.title?.en || "").replace(/"/g, '""')}","${c.employer}",${c.total_value_score},"${c.location?.country || ""}"`);
+      const b = new Blob(["Title,Employer,TotalValueUSDMonth,Country\\n" + rows.join("\\n")], { type: "text/csv" });
+      const a = document.createElement("a"); a.href = URL.createObjectURL(b); a.download = "contracts.csv"; a.click();
+    };
+
+    if ("Notification" in window && Notification.permission === "default") {
+      Notification.requestPermission().catch(() => {});
+    }
+    if ("serviceWorker" in navigator) {
+      navigator.serviceWorker.register("sw.js").catch(() => {});
+    }
+
+    // Стартовый пресет «Бальная пара — Latin + Standard, couple=true»
+    document.getElementById("f-genre").value = "latin";
+    document.getElementById("f-couple").value = "true";
+    loadData();
+  </script>
+</body>
+</html>
+"""
+
+PWA_MANIFEST = json.dumps({
+    "name": "Dance Contract Radar",
+    "short_name": "ContractRadar",
+    "start_url": "./index.html",
+    "display": "standalone",
+    "background_color": "#0A0A0B",
+    "theme_color": "#0A0A0B",
+    "icons": []
+}, indent=2)
+
+PWA_SW = """const CACHE_NAME = 'dcr-v1';
+self.addEventListener('install', e => {
+  e.waitUntil(caches.open(CACHE_NAME).then(c => c.addAll(['./', './index.html', './manifest.json'])));
+});
+self.addEventListener('fetch', e => {
+  e.respondWith(
+    fetch(e.request).then(res => {
+      const clone = res.clone();
+      caches.open(CACHE_NAME).then(c => c.put(e.request, clone));
+      return res;
+    }).catch(() => caches.match(e.request))
+  );
+});
+"""
+
+
+def ensure_pwa_files():
+    DOCS_DIR.mkdir(parents=True, exist_ok=True)
+    index_p = DOCS_DIR / "index.html"
+    man_p = DOCS_DIR / "manifest.json"
+    sw_p = DOCS_DIR / "sw.js"
+    if not index_p.exists():
+        index_p.write_text(PWA_HTML, encoding="utf-8")
+    if not man_p.exists():
+        man_p.write_text(PWA_MANIFEST, encoding="utf-8")
+    if not sw_p.exists():
+        sw_p.write_text(PWA_SW, encoding="utf-8")
+
+
+def sha(txt: str) -> str:
+    return hashlib.sha256(" ".join(txt.lower().split()).encode("utf-8")).hexdigest()
+
+
+def load_json(p: Path, default):
+    if p.exists():
+        try:
+            return json.loads(p.read_text(encoding="utf-8"))
+        except Exception:
+            pass
+    return default
+
+
+def save_json(p: Path, obj) -> None:
+    p.parent.mkdir(parents=True, exist_ok=True)
+    p.write_text(json.dumps(obj, ensure_ascii=False, indent=2), encoding="utf-8")
+
+
+async def fetch_source(client: httpx.AsyncClient, src: tuple) -> list[dict]:
+    sid, name, url, kind, lang, req_setup = src
+    if kind == "meta_api":
+        tok = os.getenv("META_ACCESS_TOKEN", "").strip()
+        pids = [x.strip() for x in os.getenv("META_PAGE_IDS", "").split(",") if x.strip()]
+        if not tok or not pids:
+            raise RuntimeError("requires-setup: META_ACCESS_TOKEN / META_PAGE_IDS not set")
+        out = []
+        for pid in pids:
+            r = await client.get(f"https://graph.facebook.com/v20.0/{pid}/feed?fields=message,permalink_url,created_time&limit=15&access_token={tok}")
+            r.raise_for_status()
+            for row in r.json().get("data", []):
+                msg = (row.get("message") or "").strip()
+                if len(msg) > 25:
+                    out.append({"text": msg[:3000], "link": row.get("permalink_url") or url, "hash": sha(msg), "src_id": sid, "src_name": name, "src_url": url})
+        return out
+
+    parsed = urlparse(url)
+    try:
+        rr = await client.get(f"{parsed.scheme}://{parsed.netloc}/robots.txt", timeout=6.0)
+        if rr.status_code == 200 and "disallow: /" in rr.text.lower():
+            lines = [l.strip().lower() for l in rr.text.splitlines()]
+            for i, l in enumerate(lines):
+                if l.startswith("user-agent:") and "*" in l:
+                    for nxt in lines[i + 1 : i + 6]:
+                        if nxt.startswith("user-agent:"):
+                            break
+                        if nxt == "disallow: /":
+                            raise PermissionError("Disallowed by robots.txt")
+    except PermissionError:
+        raise
+    except Exception:
+        pass
+
+    await asyncio.sleep(0.4)
+    resp = await client.get(url, follow_redirects=True)
+    resp.raise_for_status()
+    raw = resp.text
+
+    if kind == "rss":
+        feed = feedparser.parse(raw)
+        out = []
+        for e in feed.entries[:20]:
+            txt = f"{e.get('title','')}\n{BeautifulSoup(e.get('summary',''), 'html.parser').get_text(' ', strip=True)}"
+            if len(txt.strip()) > 25:
+                out.append({"text": txt[:3000], "link": e.get("link") or url, "hash": sha(txt), "src_id": sid, "src_name": name, "src_url": url})
+        return out
+
+    soup = BeautifulSoup(raw, "html.parser")
+    for bad in soup(["script", "style", "noscript", "svg"]):
+        bad.decompose()
+
+    if kind == "telegram":
+        out = []
+        for wrap in reversed(soup.select(".tgme_widget_message_wrap")):
+            el = wrap.select_one(".tgme_widget_message_text")
+            if not el:
+                continue
+            txt = el.get_text("\n", strip=True)
+            if len(txt) > 25:
+                lnk_el = wrap.select_one(".tgme_widget_message_date")
+                lnk = lnk_el["href"] if lnk_el and lnk_el.has_attr("href") else url
+                out.append({"text": txt[:3000], "link": lnk, "hash": sha(txt), "src_id": sid, "src_name": name, "src_url": url})
+            if len(out) >= 20:
+                break
+        return out
+
+    keys = ("dance", "dancer", "ballroom", "latin", "ballet", "contemporary", "audition", "casting", "cruise", "танец", "танцор", "бальн", "кастинг", "danse", "tanz", "danza")
+    out = []
+    seen_h = set()
+    for card in soup.select("article, .job, .audition, .casting, .card, li")[:60]:
+        txt = " ".join(card.get_text(" ", strip=True).split())
+        if 40 <= len(txt) <= 2200 and any(k in txt.lower() for k in keys):
+            h = sha(txt)
+            if h not in seen_h:
+                seen_h.add(h)
+                a = card.find("a", href=True)
+                out.append({"text": txt, "link": urljoin(url, a["href"]) if a else url, "hash": h, "src_id": sid, "src_name": name, "src_url": url})
+                if len(out) >= 20:
+                    break
+    return out
+
+
+async def gemini_extract_batches(new_items: list[dict], usage_path: Path) -> dict[str, dict]:
+    key = os.getenv("GEMINI_API_KEY", "").strip()
+    if not key or not new_items:
+        return {}
+
+    today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+    usage = load_json(usage_path, {"date": today, "count": 0})
+    if usage.get("date") != today:
+        usage = {"date": today, "count": 0}
+
+    max_per_run = int(os.getenv("MAX_GEMINI_CALLS_PER_RUN", "30"))
+    daily_cap = int(os.getenv("DAILY_GEMINI_LIMIT", "750"))
+    model = os.getenv("GEMINI_MODEL", "gemini-2.0-flash")
+
+    prompt = (
+        "Extract structured dance/performing-arts contract JSON array from input items in any language. "
+        "Fields per item: index(int), is_dance_contract(bool), source_language(str), title_en(str), title_ru(str), "
+        "employer(str), country(str), city(str), region(cruise_global|europe|north_america|asia|middle_east|latin_america|other), "
+        "genres(list), contract_type(cruise|park|tour|show|season|gig|other), couple(bool|null), "
+        "compensation({amount_min,amount_max,currency,period}), "
+        "benefits({housing:bool|null,flights:bool|null,meals:bool|null,visa_sponsored:bool|null,visa_type:str}), "
+        "dates({start,duration_months,deadline}), requirements({height,age,languages:[],experience}), "
+        "contacts({website,email,phone,social,director}). Return ONLY JSON array."
+    )
+
+    out_map: dict[str, dict] = {}
+    calls = 0
+    batch_size = 6
+    endpoint = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={key}"
+
+    async with httpx.AsyncClient(timeout=30.0) as client:
+        for i in range(0, len(new_items), batch_size):
+            if calls >= max_per_run or usage["count"] >= daily_cap:
+                break
+            chunk = new_items[i : i + batch_size]
+            payload = [{"index": idx, "url": it["link"], "text": it["text"][:1800]} for idx, it in enumerate(chunk)]
+            body = {
+                "systemInstruction": {"parts": [{"text": prompt}]},
+                "contents": [{"parts": [{"text": json.dumps(payload, ensure_ascii=False)}]}],
+                "generationConfig": {"responseMimeType": "application/json", "temperature": 0.1},
+            }
+            for attempt in range(4):
+                calls += 1
+                usage["count"] += 1
+                r = await client.post(endpoint, json=body)
+                if r.status_code == 429:
+                    await asyncio.sleep(4.0 * (2 ** attempt))
+                    continue
+                if r.status_code >= 400:
+                    break
+                try:
+                    txt = r.json()["candidates"][0]["content"]["parts"][0]["text"]
+                    arr = json.loads(txt)
+                    if isinstance(arr, list):
+                        for row in arr:
+                            idx = row.get("index")
+                            if isinstance(idx, int) and 0 <= idx < len(chunk):
+                                out_map[chunk[idx]["hash"]] = row
+                except Exception:
+                    pass
+                break
+
+    save_json(usage_path, usage)
+    return out_map
+
+
+def resolve_emp(raw_name: str):
+    low = (raw_name or "").strip().lower()
+    for cid, (cname, site, verified, aliases) in CANONICAL_EMPLOYERS.items():
+        if low == cname.lower() or any(a in low for a in aliases):
+            return cname, cid, site, verified
+    slug = "".join(c if c.isalnum() else "_" for c in low).strip("_") or "unknown"
+    return (raw_name or "Unknown Employer").strip(), slug, "", False
+
+
+def normalize_record(h: str, ext: dict, raw_item: dict, fx: dict, now_iso: str) -> dict | None:
+    if not ext.get("is_dance_contract", True):
+        return None
+    emp_name, emp_id, emp_site, verified = resolve_emp(ext.get("employer", ""))
+    comp = ext.get("compensation") or {}
+    ben = ext.get("benefits") or {}
+    curr = (comp.get("currency") or "USD").upper()
+    rate = fx.get(curr, 1.0)
+    nums = [x for x in (comp.get("amount_min"), comp.get("amount_max")) if isinstance(x, (int, float)) and x > 0]
+    usd_raw = (sum(nums) / len(nums) / rate) if nums else 0.0
+    period = (comp.get("period") or "unknown").lower()
+    dur = (ext.get("dates") or {}).get("duration_months") or 3
+    if period == "week":
+        usd_month = usd_raw * 4.33
+    elif period == "day":
+        usd_month = usd_raw * 22.0
+    elif period == "contract":
+        usd_month = usd_raw / max(float(dur), 1.0)
+    else:
+        usd_month = usd_raw
+    usd_month = round(usd_month, 2)
+
+    bonus = (
+        (950 if ben.get("housing") else 0)
+        + (180 if ben.get("flights") else 0)
+        + (450 if ben.get("meals") else 0)
+        + (150 if ben.get("visa_sponsored") else 0)
+    )
+    tvs = round(usd_month + bonus, 2)
+
+    cnt = ext.get("contacts") or {}
+    low_txt = raw_item["text"].lower()
+    flags = []
+    if any(p in low_txt for p in ("pay a fee", "registration fee", "оплата за оформление", "взнос за кастинг")):
+        flags.append("upfront_payment_mention")
+    em = (cnt.get("email") or "").lower()
+    if any(em.endswith("@" + d) for d in ("gmail.com", "yahoo.com", "mail.ru", "yandex.ru", "hotmail.com")):
+        flags.append("free_email_contact")
+    site = cnt.get("website") or emp_site
+    if not site:
+        flags.append("no_official_website")
+
+    badges = []
+    if tvs >= 3500:
+        badges.append("High pay")
+    if verified and not flags:
+        badges.append("Verified")
+    elif flags:
+        badges.append("Caution")
+
+    return {
+        "id": h[:12],
+        "is_demo": False,
+        "title": {"en": ext.get("title_en") or "Dance Contract", "ru": ext.get("title_ru") or ext.get("title_en") or "Контракт для танцоров"},
+        "employer": emp_name,
+        "employer_canonical": emp_id,
+        "location": {"country": ext.get("country") or "", "city": ext.get("city") or "", "region": ext.get("region") or "other"},
+        "genres": ext.get("genres") or [],
+        "contract_type": ext.get("contract_type") or "other",
+        "couple": ext.get("couple"),
+        "compensation": {
+            "amount_min": comp.get("amount_min"),
+            "amount_max": comp.get("amount_max"),
+            "currency": curr,
+            "period": period,
+            "usd_month_base": usd_month,
+        },
+        "benefits": {
+            "housing": ben.get("housing"),
+            "flights": ben.get("flights"),
+            "meals": ben.get("meals"),
+            "visa_sponsored": ben.get("visa_sponsored"),
+            "visa_type": ben.get("visa_type") or "",
+        },
+        "total_value_score": tvs,
+        "badges": badges,
+        "dates": ext.get("dates") or {"start": "", "duration_months": None, "deadline": ""},
+        "requirements": ext.get("requirements") or {"height": "", "age": "", "languages": [], "experience": ""},
+        "contacts": {
+            "website": site,
+            "email": cnt.get("email") or "",
+            "phone": cnt.get("phone") or "",
+            "social": cnt.get("social") or "",
+            "director": cnt.get("director") or "",
+        },
+        "red_flags": flags,
+        "source_language": ext.get("source_language") or "en",
+        "sources": [{"name": raw_item["src_name"], "url": raw_item["link"]}],
+        "scraped_at": now_iso,
+    }
+
+
+def dedup_and_sort(items: list[dict]) -> list[dict]:
+    merged: dict[str, dict] = {}
+    for rec in items:
+        key = sha(f"{rec['employer_canonical']}|{rec['contract_type']}|{'_'.join(sorted(rec['genres']))}|{(rec['title']['en'] or rec['title']['ru']).lower()[:45]}")[:14]
+        if key not in merged:
+            rec["id"] = key
+            merged[key] = rec
+        else:
+            cur = merged[key]
+            known = {s["url"] for s in cur["sources"]}
+            for s in rec["sources"]:
+                if s["url"] not in known:
+                    cur["sources"].append(s)
+                    known.add(s["url"])
+            if rec["total_value_score"] > cur["total_value_score"]:
+                cur["total_value_score"] = rec["total_value_score"]
+                cur["compensation"] = rec["compensation"]
+            for b in rec["badges"]:
+                if b not in cur["badges"]:
+                    cur["badges"].append(b)
+    return sorted(merged.values(), key=lambda x: x["total_value_score"], reverse=True)
+
+
+async def main():
+    ensure_pwa_files()
+    now_iso = datetime.now(timezone.utc).isoformat()
+    seen = load_json(CACHE_DIR / "seen_hashes.json", {})
+    fx = dict(FALLBACK_FX)
+    try:
+        async with httpx.AsyncClient(timeout=8.0) as c:
+            r = await c.get("https://api.frankfurter.app/latest?from=USD")
+            if r.status_code == 200:
+                for k, v in r.json().get("rates", {}).items():
+                    fx[k.upper()] = float(v)
+    except Exception:
+        pass
+
+    health = []
+    collected = []
+    headers = {"User-Agent": "DanceContractRadar/1.0 (+public-auditions)"}
+    async with httpx.AsyncClient(headers=headers, timeout=14.0) as client:
+        for src in SOURCES:
+            sid, name, url, kind, lang, req_setup = src
+            try:
+                rows = await fetch_source(client, src)
+                collected.extend(rows)
+                health.append({"id": sid, "name": name, "url": url, "lang": lang, "status": "online", "count": len(rows), "updated_at": now_iso, "note": ""})
+            except Exception as e:
+                st = "requires-setup" if "requires-setup" in str(e) or req_setup else "error"
+                health.append({"id": sid, "name": name, "url": url, "lang": lang, "status": st, "count": 0, "updated_at": now_iso, "note": str(e)[:150]})
+
+    raw_by_hash = {item["hash"]: item for item in collected}
+    new_items = [item for h, item in raw_by_hash.items() if h not in seen]
+    extracted = await gemini_extract_batches(new_items, CACHE_DIR / "gemini_usage.json")
+
+    parsed_records = []
+    for h, ext in extracted.items():
+        rec = normalize_record(h, ext, raw_by_hash[h], fx, now_iso)
+        if rec:
+            parsed_records.append(rec)
+        seen[h] = now_iso
+
+    deduped = dedup_and_sort(parsed_records)
+
+    prev_contracts = load_json(DATA_DIR / "contracts.json", [])
+    real_prev = [c for c in prev_contracts if not c.get("is_demo")]
+
+    if deduped:
+        final_contracts = deduped
+        is_demo_mode = False
+    elif real_prev:
+        final_contracts = real_prev
+        is_demo_mode = False
+    else:
+        final_contracts = DEMO_CONTRACTS
+        is_demo_mode = True
+
+    employers = load_json(DATA_DIR / "employers.json", {})
+    if not employers:
+        employers = dict(DEMO_EMPLOYERS)
+    for c in final_contracts:
+        eid = c["employer_canonical"]
+        if eid not in employers:
+            employers[eid] = {
+                "name": c["employer"],
+                "website": c["contacts"].get("website", ""),
+                "positive_reviews": [],
+                "negative_reviews": [],
+                "reviews_status": "— (источники не найдены)",
+                "red_flags": c.get("red_flags", []),
+            }
+
+    save_json(DATA_DIR / "contracts.json", final_contracts)
+    save_json(DATA_DIR / "employers.json", employers)
+    save_json(DATA_DIR / "sources_health.json", health)
+    save_json(CACHE_DIR / "seen_hashes.json", seen)
+    save_json(DATA_DIR / "meta.json", {"last_updated": now_iso, "is_demo_mode": is_demo_mode, "total": len(final_contracts)})
+
+    bot_tok = os.getenv("TELEGRAM_BOT_TOKEN", "").strip()
+    chat_id = os.getenv("TELEGRAM_CHAT_ID", "").strip()
+    new_hp = [c for c in deduped if "High pay" in c.get("badges", [])][:8]
+    if bot_tok and chat_id and new_hp:
+        lines = ["<b>Dance Contract Radar — High pay</b>"]
+        for c in new_hp:
+            lnk = c["sources"][0]["url"] if c.get("sources") else ""
+            lines.append(f"• {c['title']['ru']} (~${int(c['total_value_score'])}/мес) — <a href='{lnk}'>открыть</a>")
+        async with httpx.AsyncClient(timeout=10.0) as c:
+            await c.post(f"https://api.telegram.org/bot{bot_tok}/sendMessage", json={"chat_id": chat_id, "text": "\n".join(lines), "parse_mode": "HTML", "disable_web_page_preview": True})
+
+
+if __name__ == "__main__":
+    asyncio.run(main())
