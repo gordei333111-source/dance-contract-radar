@@ -164,7 +164,7 @@
       <div class="tab-group">
         <button class="tab-btn active" data-view="contracts" id="tab-contracts">Контракты</button>
         <button class="tab-btn" data-view="tracker" id="tab-tracker">Трекер заявок</button>
-        <button class="tab-btn" data-view="health" id="tab-health">Источники (104)</button>
+        <button class="tab-btn" data-view="health" id="tab-health">Источники (310)</button>
       </div>
       <div class="tab-group">
         <button id="btn-reset-filters">Сбросить фильтры</button>
@@ -655,6 +655,7 @@
 
     function renderHealth() {
       const wrap = document.getElementById("view-health");
+      document.getElementById("tab-health").textContent = `Источники (${state.health.length || 310})`;
       const rows = state.health.map(h => {
         const cls = h.status === "online" ? "st-online" : (h.status === "requires-setup" ? "st-requires-setup" : "st-error");
         const hrs = h.updated_at ? Math.max(0, Math.round((Date.now() - new Date(h.updated_at)) / 3600000)) : "—";

@@ -127,5 +127,37 @@
     "negative_reviews": [],
     "reviews_status": "— (источники не найдены)",
     "red_flags": []
+  },
+  "princess_cruises_entertainment": {
+    "name": "Princess Cruises Entertainment",
+    "website": "https://www.princesscruisesentertainment.com/auditions#skip-content-line",
+    "positive_reviews": [],
+    "negative_reviews": [],
+    "reviews_status": "— (источники не найдены)",
+    "red_flags": []
+  },
+  "lime_entertainment_auditions": {
+    "name": "Lime Entertainment Auditions",
+    "website": "https://lime.inc/performers/auditions/#content",
+    "positive_reviews": [],
+    "negative_reviews": [],
+    "reviews_status": "— (источники не найдены)",
+    "red_flags": []
+  },
+  "au_di_tions_com_global": {
+    "name": "au-di-tions.com Global",
+    "website": "https://au-di-tions.com/",
+    "positive_reviews": [],
+    "negative_reviews": [],
+    "reviews_status": "— (источники не найдены)",
+    "red_flags": []
+  },
+  "entertainers_worldwide_cruise": {
+    "name": "Entertainers Worldwide Cruise",
+    "website": "https://www.entertainersworldwidejobs.com/",
+    "positive_reviews": [],
+    "negative_reviews": [],
+    "reviews_status": "— (источники не найдены)",
+    "red_flags": []
   }
 }

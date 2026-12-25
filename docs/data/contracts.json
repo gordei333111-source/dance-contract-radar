@@ -50,7 +50,7 @@
       "experience": ""
     },
     "contacts": {
-      "website": "https://www.rwsglobal.com/cdn-cgi/l/email-protection#99e9f1f0eaf1f0f7fed9ebeeeafef5f6fbf8f5b7faf6f4",
+      "website": "https://www.rwsglobal.com/cdn-cgi/l/email-protection#57273f3e243f3e393017252024303b3835363b7934383a",
       "email": "",
       "phone": "",
       "social": "",
@@ -61,10 +61,10 @@
     "sources": [
       {
         "name": "RWS Entertainment Group",
-        "url": "https://www.rwsglobal.com/cdn-cgi/l/email-protection#99e9f1f0eaf1f0f7fed9ebeeeafef5f6fbf8f5b7faf6f4"
+        "url": "https://www.rwsglobal.com/cdn-cgi/l/email-protection#57273f3e243f3e393017252024303b3835363b7934383a"
       }
     ],
-    "scraped_at": "2026-12-25T18:32:17.656541+00:00"
+    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
   },
   {
     "id": "6635d6fa6cea63",
@@ -131,7 +131,7 @@
         "url": "https://www.rwsglobal.com/careers"
       }
     ],
-    "scraped_at": "2026-12-25T18:32:17.656541+00:00"
+    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
   },
   {
     "id": "1211a143519650",
@@ -196,43 +196,42 @@
         "url": "https://dancingopportunities.com/international-casting-call-singers-dancers-summer-2027-greece/"
       }
     ],
-    "scraped_at": "2026-12-25T18:32:17.656541+00:00"
+    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
   },
   {
-    "id": "7742b7d437a0f2",
+    "id": "4ba18058700eac",
     "is_demo": false,
     "title": {
-      "en": "Dance Jobs | Dancing Opportunities Category: Dance Jobs Children’s Ballet Teacher – Tutu Toe Dance Academy, Ma",
-      "ru": "Dance Jobs | Dancing Opportunities Category: Dance Jobs Children’s Ballet Teacher – Tutu Toe Dance Academy, Ma"
+      "en": "Auditions | Princess Cruises Entertainment Musicians Solo Guitar-Vocalist House Band Bass House Band Drums See",
+      "ru": "Auditions | Princess Cruises Entertainment Musicians Solo Guitar-Vocalist House Band Bass House Band Drums See"
     },
-    "employer": "Dancing Opportunities Web",
-    "employer_canonical": "dancing_opportunities_web",
+    "employer": "Princess Cruises Entertainment",
+    "employer_canonical": "princess_cruises_entertainment",
     "location": {
       "country": "",
       "city": "",
       "region": "cruise_global"
     },
     "genres": [
-      "classical",
-      "jazz"
+      "show"
     ],
     "contract_type": "cruise",
     "couple": null,
     "compensation": {
       "amount_min": 2026.0,
-      "amount_max": 2026.0,
-      "currency": "EUR",
+      "amount_max": 2027.0,
+      "currency": "USD",
       "period": "month",
-      "usd_month_base": 2202.17
+      "usd_month_base": 2026.5
     },
     "benefits": {
       "housing": false,
-      "flights": false,
+      "flights": true,
       "meals": true,
-      "visa_sponsored": true,
+      "visa_sponsored": false,
       "visa_type": ""
     },
-    "total_value_score": 2802.17,
+    "total_value_score": 2656.5,
     "badges": [],
     "dates": {
       "start": "",
@@ -246,7 +245,7 @@
       "experience": ""
     },
     "contacts": {
-      "website": "https://dancingopportunities.com/category/dance-jobs/",
+      "website": "https://www.princesscruisesentertainment.com/auditions#skip-content-line",
       "email": "",
       "phone": "",
       "social": "",
@@ -256,11 +255,137 @@
     "source_language": "en",
     "sources": [
       {
-        "name": "Dancing Opportunities Web",
-        "url": "https://dancingopportunities.com/category/dance-jobs/"
+        "name": "Princess Cruises Entertainment",
+        "url": "https://www.princesscruisesentertainment.com/auditions#skip-content-line"
       }
     ],
-    "scraped_at": "2026-12-25T18:32:17.656541+00:00"
+    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+  },
+  {
+    "id": "a2ec062adff68b",
+    "is_demo": false,
+    "title": {
+      "en": "Auditions SEE AUDITIONS Sitemap Careers Auditions Life Onboard About Discover Quick Search SEARCH Careers Musi",
+      "ru": "Auditions SEE AUDITIONS Sitemap Careers Auditions Life Onboard About Discover Quick Search SEARCH Careers Musi"
+    },
+    "employer": "Princess Cruises Entertainment",
+    "employer_canonical": "princess_cruises_entertainment",
+    "location": {
+      "country": "",
+      "city": "",
+      "region": "cruise_global"
+    },
+    "genres": [
+      "show"
+    ],
+    "contract_type": "cruise",
+    "couple": null,
+    "compensation": {
+      "amount_min": 2026.0,
+      "amount_max": 2026.0,
+      "currency": "USD",
+      "period": "month",
+      "usd_month_base": 2026.0
+    },
+    "benefits": {
+      "housing": false,
+      "flights": true,
+      "meals": true,
+      "visa_sponsored": false,
+      "visa_type": ""
+    },
+    "total_value_score": 2656.0,
+    "badges": [],
+    "dates": {
+      "start": "",
+      "duration_months": null,
+      "deadline": ""
+    },
+    "requirements": {
+      "height": "",
+      "age": "",
+      "languages": [],
+      "experience": ""
+    },
+    "contacts": {
+      "website": "https://www.princesscruisesentertainment.com/careers",
+      "email": "",
+      "phone": "",
+      "social": "",
+      "director": ""
+    },
+    "red_flags": [],
+    "source_language": "en",
+    "sources": [
+      {
+        "name": "Princess Cruises Entertainment",
+        "url": "https://www.princesscruisesentertainment.com/careers"
+      }
+    ],
+    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+  },
+  {
+    "id": "478081b922b66a",
+    "is_demo": false,
+    "title": {
+      "en": "Vocalists | Princess Cruises Entertainment Musicians Solo Guitar-Vocalist House Band Bass House Band Drums See",
+      "ru": "Vocalists | Princess Cruises Entertainment Musicians Solo Guitar-Vocalist House Band Bass House Band Drums See"
+    },
+    "employer": "Princess Cruises Entertainment",
+    "employer_canonical": "princess_cruises_entertainment",
+    "location": {
+      "country": "",
+      "city": "",
+      "region": "cruise_global"
+    },
+    "genres": [
+      "show"
+    ],
+    "contract_type": "cruise",
+    "couple": null,
+    "compensation": {
+      "amount_min": 2026.0,
+      "amount_max": 2026.0,
+      "currency": "USD",
+      "period": "month",
+      "usd_month_base": 2026.0
+    },
+    "benefits": {
+      "housing": false,
+      "flights": true,
+      "meals": true,
+      "visa_sponsored": false,
+      "visa_type": ""
+    },
+    "total_value_score": 2656.0,
+    "badges": [],
+    "dates": {
+      "start": "",
+      "duration_months": null,
+      "deadline": ""
+    },
+    "requirements": {
+      "height": "",
+      "age": "",
+      "languages": [],
+      "experience": ""
+    },
+    "contacts": {
+      "website": "https://www.princesscruisesentertainment.com/careers/vocalists",
+      "email": "",
+      "phone": "",
+      "social": "",
+      "director": ""
+    },
+    "red_flags": [],
+    "source_language": "en",
+    "sources": [
+      {
+        "name": "Princess Cruises Entertainment",
+        "url": "https://www.princesscruisesentertainment.com/careers/vocalists"
+      }
+    ],
+    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
   },
   {
     "id": "6a8e72e8a21c3b",
@@ -326,7 +451,7 @@
         "url": "https://casting.cirquedusoleil.com/disciplines/athletes/acrobatic-gymnastics"
       }
     ],
-    "scraped_at": "2026-12-25T18:32:17.656541+00:00"
+    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
   },
   {
     "id": "d5c77a59fbda41",
@@ -392,7 +517,71 @@
         "url": "https://casting.cirquedusoleil.com/disciplines/athletes/artistic-gymnastics"
       }
     ],
-    "scraped_at": "2026-12-25T18:32:17.656541+00:00"
+    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+  },
+  {
+    "id": "70fc4a7a0e70a4",
+    "is_demo": false,
+    "title": {
+      "en": "Children’s Ballet Teacher – Tutu Toe Dance Academy, Malaysia Dec 23, 2026 | Dance Jobs Tutu Toe Dance Academy",
+      "ru": "Children’s Ballet Teacher – Tutu Toe Dance Academy, Malaysia Dec 23, 2026 | Dance Jobs Tutu Toe Dance Academy"
+    },
+    "employer": "Dancing Opportunities Web",
+    "employer_canonical": "dancing_opportunities_web",
+    "location": {
+      "country": "",
+      "city": "",
+      "region": "other"
+    },
+    "genres": [
+      "classical",
+      "jazz"
+    ],
+    "contract_type": "season",
+    "couple": null,
+    "compensation": {
+      "amount_min": 2026.0,
+      "amount_max": 2026.0,
+      "currency": "EUR",
+      "period": "month",
+      "usd_month_base": 2202.17
+    },
+    "benefits": {
+      "housing": false,
+      "flights": false,
+      "meals": false,
+      "visa_sponsored": true,
+      "visa_type": ""
+    },
+    "total_value_score": 2352.17,
+    "badges": [],
+    "dates": {
+      "start": "",
+      "duration_months": null,
+      "deadline": ""
+    },
+    "requirements": {
+      "height": "",
+      "age": "",
+      "languages": [],
+      "experience": ""
+    },
+    "contacts": {
+      "website": "https://dancingopportunities.com/childrens-ballet-teacher-tutu-toe-dance-academy-malaysia/",
+      "email": "",
+      "phone": "",
+      "social": "",
+      "director": ""
+    },
+    "red_flags": [],
+    "source_language": "en",
+    "sources": [
+      {
+        "name": "Dancing Opportunities Web",
+        "url": "https://dancingopportunities.com/childrens-ballet-teacher-tutu-toe-dance-academy-malaysia/"
+      }
+    ],
+    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
   },
   {
     "id": "0b01d0d2228146",
@@ -458,7 +647,7 @@
         "url": "https://careers.msccruises.com/gb/en/msccruises"
       }
     ],
-    "scraped_at": "2026-12-25T18:32:17.656541+00:00"
+    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
   },
   {
     "id": "5b33ceaa1a69c4",
@@ -528,7 +717,7 @@
         "url": "https://www.careers.msccruises.com/"
       }
     ],
-    "scraped_at": "2026-12-25T18:32:17.656541+00:00"
+    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
   },
   {
     "id": "bfd53322883832",
@@ -594,7 +783,137 @@
         "url": "https://www.careers.msccruises.com/search-results"
       }
     ],
-    "scraped_at": "2026-12-25T18:32:17.656541+00:00"
+    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+  },
+  {
+    "id": "3e3dbb9ee573cb",
+    "is_demo": false,
+    "title": {
+      "en": "Filter Auditions Select City Select Discipline Musicians Apply filter More Information Select Discipline Music",
+      "ru": "Filter Auditions Select City Select Discipline Musicians Apply filter More Information Select Discipline Music"
+    },
+    "employer": "Princess Cruises Entertainment",
+    "employer_canonical": "princess_cruises_entertainment",
+    "location": {
+      "country": "",
+      "city": "",
+      "region": "cruise_global"
+    },
+    "genres": [
+      "show"
+    ],
+    "contract_type": "cruise",
+    "couple": null,
+    "compensation": {
+      "amount_min": 2026.0,
+      "amount_max": 2027.0,
+      "currency": "USD",
+      "period": "month",
+      "usd_month_base": 2026.5
+    },
+    "benefits": {
+      "housing": false,
+      "flights": true,
+      "meals": false,
+      "visa_sponsored": false,
+      "visa_type": ""
+    },
+    "total_value_score": 2206.5,
+    "badges": [],
+    "dates": {
+      "start": "",
+      "duration_months": null,
+      "deadline": ""
+    },
+    "requirements": {
+      "height": "",
+      "age": "",
+      "languages": [],
+      "experience": ""
+    },
+    "contacts": {
+      "website": "https://www.princesscruisesentertainment.com/auditions/686",
+      "email": "",
+      "phone": "",
+      "social": "",
+      "director": ""
+    },
+    "red_flags": [],
+    "source_language": "en",
+    "sources": [
+      {
+        "name": "Princess Cruises Entertainment",
+        "url": "https://www.princesscruisesentertainment.com/auditions/686"
+      },
+      {
+        "name": "Princess Cruises Entertainment",
+        "url": "https://www.princesscruisesentertainment.com/auditions"
+      }
+    ],
+    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+  },
+  {
+    "id": "9a8614ebe103f3",
+    "is_demo": false,
+    "title": {
+      "en": "Upcoming Cruise Ship Auditions | Lime Entertainment Skip to content Upcoming Auditions Each of these companies",
+      "ru": "Upcoming Cruise Ship Auditions | Lime Entertainment Skip to content Upcoming Auditions Each of these companies"
+    },
+    "employer": "Lime Entertainment Auditions",
+    "employer_canonical": "lime_entertainment_auditions",
+    "location": {
+      "country": "",
+      "city": "",
+      "region": "cruise_global"
+    },
+    "genres": [
+      "show"
+    ],
+    "contract_type": "cruise",
+    "couple": null,
+    "compensation": {
+      "amount_min": 2026.0,
+      "amount_max": 2027.0,
+      "currency": "USD",
+      "period": "month",
+      "usd_month_base": 2026.5
+    },
+    "benefits": {
+      "housing": false,
+      "flights": true,
+      "meals": false,
+      "visa_sponsored": false,
+      "visa_type": ""
+    },
+    "total_value_score": 2206.5,
+    "badges": [],
+    "dates": {
+      "start": "",
+      "duration_months": null,
+      "deadline": ""
+    },
+    "requirements": {
+      "height": "",
+      "age": "",
+      "languages": [],
+      "experience": ""
+    },
+    "contacts": {
+      "website": "https://lime.inc/performers/auditions/#content",
+      "email": "",
+      "phone": "",
+      "social": "",
+      "director": ""
+    },
+    "red_flags": [],
+    "source_language": "en",
+    "sources": [
+      {
+        "name": "Lime Entertainment Auditions",
+        "url": "https://lime.inc/performers/auditions/#content"
+      }
+    ],
+    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
   },
   {
     "id": "52e2203cdb588f",
@@ -657,7 +976,7 @@
         "url": "https://dancingopportunities.com/international-ballet-audition-masterclass-2027-munich/"
       }
     ],
-    "scraped_at": "2026-12-25T18:32:17.656541+00:00"
+    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
   },
   {
     "id": "59ccd48fbc59a9",
@@ -720,7 +1039,7 @@
         "url": "https://dancingopportunities.com/audition-notice-ballet-cymru/"
       }
     ],
-    "scraped_at": "2026-12-25T18:32:17.656541+00:00"
+    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
   },
   {
     "id": "5417d303e0a9dd",
@@ -783,13 +1102,9 @@
       {
         "name": "Disneyland Paris Casting",
         "url": "https://careers.disneylandparis.com/en#content"
-      },
-      {
-        "name": "Disneyland Paris Casting",
-        "url": "https://careers.disneylandparis.com/en/search-jobs?acm=ALL&alrpm=ALL&ascf=[{\"key\":\"custom_fields.IndustryCustomField\",\"value\":\"Disneyland+Paris\"}]"
       }
     ],
-    "scraped_at": "2026-12-25T18:32:17.656541+00:00"
+    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
   },
   {
     "id": "4fe6d0d7ac70ad",
@@ -852,14 +1167,14 @@
         "url": "https://dancingopportunities.com/tanz-company-gervasi-is-looking-for-female-and-male-dancers-2027/"
       }
     ],
-    "scraped_at": "2026-12-25T18:32:17.656541+00:00"
+    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
   },
   {
-    "id": "ce53ec99cbdde4",
+    "id": "594a38bf678795",
     "is_demo": false,
     "title": {
-      "en": "Unusual Symptoms / Theater Bremen Audition 2027/2028 by Dancing Opportunities | Dec 25, 2026 | Auditions | 0 U",
-      "ru": "Unusual Symptoms / Theater Bremen Audition 2027/2028 by Dancing Opportunities | Dec 25, 2026 | Auditions | 0 U"
+      "en": "Auditions | Dancing Opportunities Category: Auditions Unusual Symptoms / Theater Bremen Audition 2027/2028 by",
+      "ru": "Auditions | Dancing Opportunities Category: Auditions Unusual Symptoms / Theater Bremen Audition 2027/2028 by"
     },
     "employer": "Dancing Opportunities Web",
     "employer_canonical": "dancing_opportunities_web",
@@ -869,6 +1184,7 @@
       "region": "other"
     },
     "genres": [
+      "classical",
       "contemporary"
     ],
     "contract_type": "season",
@@ -884,7 +1200,7 @@
       "housing": false,
       "flights": false,
       "meals": false,
-      "visa_sponsored": false,
+      "visa_sponsored": true,
       "visa_type": ""
     },
     "total_value_score": 2177.0,
@@ -901,7 +1217,7 @@
       "experience": ""
     },
     "contacts": {
-      "website": "https://dancingopportunities.com/unusual-symptoms-theater-bremen-audition-2027-2028/",
+      "website": "https://dancingopportunities.com/category/auditions/",
       "email": "",
       "phone": "",
       "social": "",
@@ -912,73 +1228,10 @@
     "sources": [
       {
         "name": "Dancing Opportunities Web",
-        "url": "https://dancingopportunities.com/unusual-symptoms-theater-bremen-audition-2027-2028/"
+        "url": "https://dancingopportunities.com/category/auditions/"
       }
     ],
-    "scraped_at": "2026-12-25T18:32:17.656541+00:00"
-  },
-  {
-    "id": "62f50f2e33f859",
-    "is_demo": false,
-    "title": {
-      "en": "Tanz Company Gervasi is looking for Female and Male Dancers 2027 by Dancing Opportunities | Dec 17, 2026 | Aud",
-      "ru": "Tanz Company Gervasi is looking for Female and Male Dancers 2027 by Dancing Opportunities | Dec 17, 2026 | Aud"
-    },
-    "employer": "Dancing Opportunities Web",
-    "employer_canonical": "dancing_opportunities_web",
-    "location": {
-      "country": "",
-      "city": "",
-      "region": "other"
-    },
-    "genres": [
-      "show"
-    ],
-    "contract_type": "season",
-    "couple": null,
-    "compensation": {
-      "amount_min": 2026.0,
-      "amount_max": 2027.0,
-      "currency": "USD",
-      "period": "month",
-      "usd_month_base": 2026.5
-    },
-    "benefits": {
-      "housing": false,
-      "flights": false,
-      "meals": false,
-      "visa_sponsored": true,
-      "visa_type": ""
-    },
-    "total_value_score": 2176.5,
-    "badges": [],
-    "dates": {
-      "start": "",
-      "duration_months": null,
-      "deadline": ""
-    },
-    "requirements": {
-      "height": "",
-      "age": "",
-      "languages": [],
-      "experience": ""
-    },
-    "contacts": {
-      "website": "https://dancingopportunities.com/tanz-company-gervasi-is-looking-for-female-and-male-dancers-2027/",
-      "email": "",
-      "phone": "",
-      "social": "",
-      "director": ""
-    },
-    "red_flags": [],
-    "source_language": "en",
-    "sources": [
-      {
-        "name": "Dancing Opportunities Web",
-        "url": "https://dancingopportunities.com/tanz-company-gervasi-is-looking-for-female-and-male-dancers-2027/"
-      }
-    ],
-    "scraped_at": "2026-12-25T18:32:17.656541+00:00"
+    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
   },
   {
     "id": "c5b132666f7335",
@@ -1042,7 +1295,7 @@
         "url": "https://dancingopportunities.com/open-call-audition-for-tether-dance-project/"
       }
     ],
-    "scraped_at": "2026-12-25T18:32:17.656541+00:00"
+    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
   },
   {
     "id": "583e9685801ead",
@@ -1105,7 +1358,7 @@
         "url": "https://dancingopportunities.com/unusual-symptoms-theater-bremen-audition-2027-2028/"
       }
     ],
-    "scraped_at": "2026-12-25T18:32:17.656541+00:00"
+    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
   },
   {
     "id": "85fecba59e1702",
@@ -1168,7 +1421,7 @@
         "url": "https://dancingopportunities.com/audition-notice-divadlo-studio-tanca-dst/"
       }
     ],
-    "scraped_at": "2026-12-25T18:32:17.656541+00:00"
+    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
   },
   {
     "id": "4c681bc6586069",
@@ -1231,7 +1484,7 @@
         "url": "https://dancingopportunities.com/audition-notice-state-opera-ruse-ballet-2027-2028-season/"
       }
     ],
-    "scraped_at": "2026-12-25T18:32:17.656541+00:00"
+    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
   },
   {
     "id": "ca7e39a63b6d0a",
@@ -1295,7 +1548,7 @@
         "url": "https://dancingopportunities.com/ballet-djerri-seeks-dancers-for-2027-2028-season/"
       }
     ],
-    "scraped_at": "2026-12-25T18:32:17.656541+00:00"
+    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
   },
   {
     "id": "8710876a1c0041",
@@ -1358,7 +1611,7 @@
         "url": "https://dancingopportunities.com/audition-notice-nova-linea-contemporary-dance/"
       }
     ],
-    "scraped_at": "2026-12-25T18:32:17.656541+00:00"
+    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
   },
   {
     "id": "8d174ab6d6d499",
@@ -1421,7 +1674,7 @@
         "url": "https://dancingopportunities.com/aterballetto-seeks-new-dancers-for-the-2027-2028-season/"
       }
     ],
-    "scraped_at": "2026-12-25T18:32:17.656541+00:00"
+    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
   },
   {
     "id": "b319a6101b4869",
@@ -1485,7 +1738,7 @@
         "url": "https://dancingopportunities.com/audition-notice-alonzo-king-lines-ballet-2027/"
       }
     ],
-    "scraped_at": "2026-12-25T18:32:17.656541+00:00"
+    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
   },
   {
     "id": "3a2e27fbab66fe",
@@ -1548,70 +1801,7 @@
         "url": "https://dancingopportunities.com/of-curious-nature-audition-for-the-2027-2028-season/"
       }
     ],
-    "scraped_at": "2026-12-25T18:32:17.656541+00:00"
-  },
-  {
-    "id": "1d95090c7003f2",
-    "is_demo": false,
-    "title": {
-      "en": "State Opera Ruse Ballet is recruiting ballet dancers for the 2027-2028 season! Where: Bulgaria,",
-      "ru": "State Opera Ruse Ballet is recruiting ballet dancers for the 2027-2028 season! Where: Bulgaria,"
-    },
-    "employer": "Dancing Opportunities Web",
-    "employer_canonical": "dancing_opportunities_web",
-    "location": {
-      "country": "",
-      "city": "",
-      "region": "other"
-    },
-    "genres": [
-      "classical"
-    ],
-    "contract_type": "season",
-    "couple": null,
-    "compensation": {
-      "amount_min": 2027.0,
-      "amount_max": 2028.0,
-      "currency": "USD",
-      "period": "month",
-      "usd_month_base": 2027.5
-    },
-    "benefits": {
-      "housing": false,
-      "flights": false,
-      "meals": false,
-      "visa_sponsored": false,
-      "visa_type": ""
-    },
-    "total_value_score": 2027.5,
-    "badges": [],
-    "dates": {
-      "start": "",
-      "duration_months": null,
-      "deadline": ""
-    },
-    "requirements": {
-      "height": "",
-      "age": "",
-      "languages": [],
-      "experience": ""
-    },
-    "contacts": {
-      "website": "https://dancingopportunities.com/audition-notice-state-opera-ruse-ballet-2027-2028-season/",
-      "email": "",
-      "phone": "",
-      "social": "",
-      "director": ""
-    },
-    "red_flags": [],
-    "source_language": "en",
-    "sources": [
-      {
-        "name": "Dancing Opportunities Web",
-        "url": "https://dancingopportunities.com/audition-notice-state-opera-ruse-ballet-2027-2028-season/"
-      }
-    ],
-    "scraped_at": "2026-12-25T18:32:17.656541+00:00"
+    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
   },
   {
     "id": "35b1710df1ea0c",
@@ -1676,7 +1866,7 @@
         "url": "https://www.rwsglobal.com/auditions-gigs"
       }
     ],
-    "scraped_at": "2026-12-25T18:32:17.656541+00:00"
+    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
   },
   {
     "id": "854d142208d524",
@@ -1739,7 +1929,7 @@
         "url": "https://dancingopportunities.com/open-call-female-global-majority-dancer/"
       }
     ],
-    "scraped_at": "2026-12-25T18:32:17.656541+00:00"
+    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
   },
   {
     "id": "3bb561b7294b6f",
@@ -1803,7 +1993,7 @@
         "url": "https://dancingopportunities.com/the-rosin-box-project-call-for-dancers/"
       }
     ],
-    "scraped_at": "2026-12-25T18:32:17.656541+00:00"
+    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
   },
   {
     "id": "62e1e4531e4217",
@@ -1867,7 +2057,7 @@
         "url": "https://dancingopportunities.com/audition-notice-balletto-di-roma-rome-it/"
       }
     ],
-    "scraped_at": "2026-12-25T18:32:17.656541+00:00"
+    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
   },
   {
     "id": "dd577389ca4506",
@@ -1930,7 +2120,7 @@
         "url": "https://dancingopportunities.com/club-guy-roni-auditions-2027/"
       }
     ],
-    "scraped_at": "2026-12-25T18:32:17.656541+00:00"
+    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
   },
   {
     "id": "2bbe5d18f9b54f",
@@ -1993,7 +2183,7 @@
         "url": "https://dancingopportunities.com/audition-notice-ivona/"
       }
     ],
-    "scraped_at": "2026-12-25T18:32:17.656541+00:00"
+    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
   },
   {
     "id": "e79791cf6fcff3",
@@ -2056,7 +2246,7 @@
         "url": "https://dancingopportunities.com/nuisis-zobop-call-for-dancers/"
       }
     ],
-    "scraped_at": "2026-12-25T18:32:17.656541+00:00"
+    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
   },
   {
     "id": "c52373b47cb9ff",
@@ -2120,7 +2310,7 @@
         "url": "https://dancingopportunities.com/staatsballett-karlsruhe-announces-audition-for-the-2027-28-season/"
       }
     ],
-    "scraped_at": "2026-12-25T18:32:17.656541+00:00"
+    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
   },
   {
     "id": "be0ed4fd8c6365",
@@ -2183,14 +2373,141 @@
         "url": "https://dancingopportunities.com/tanz-linz-audition-2027-28/"
       }
     ],
-    "scraped_at": "2026-12-25T18:32:17.656541+00:00"
+    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+  },
+  {
+    "id": "c87db855b5ae1a",
+    "is_demo": false,
+    "title": {
+      "en": "Unusual Symptoms / Theater Bremen Audition 2027/2028 Dec 25, 2026 | Auditions Unusual Symptoms, the contempora",
+      "ru": "Unusual Symptoms / Theater Bremen Audition 2027/2028 Dec 25, 2026 | Auditions Unusual Symptoms, the contempora"
+    },
+    "employer": "Dancing Opportunities Web",
+    "employer_canonical": "dancing_opportunities_web",
+    "location": {
+      "country": "",
+      "city": "",
+      "region": "other"
+    },
+    "genres": [
+      "classical",
+      "contemporary"
+    ],
+    "contract_type": "season",
+    "couple": null,
+    "compensation": {
+      "amount_min": 2026.0,
+      "amount_max": 2028.0,
+      "currency": "USD",
+      "period": "month",
+      "usd_month_base": 2027.0
+    },
+    "benefits": {
+      "housing": false,
+      "flights": false,
+      "meals": false,
+      "visa_sponsored": false,
+      "visa_type": ""
+    },
+    "total_value_score": 2027.0,
+    "badges": [],
+    "dates": {
+      "start": "",
+      "duration_months": null,
+      "deadline": ""
+    },
+    "requirements": {
+      "height": "",
+      "age": "",
+      "languages": [],
+      "experience": ""
+    },
+    "contacts": {
+      "website": "https://dancingopportunities.com/unusual-symptoms-theater-bremen-audition-2027-2028/",
+      "email": "",
+      "phone": "",
+      "social": "",
+      "director": ""
+    },
+    "red_flags": [],
+    "source_language": "en",
+    "sources": [
+      {
+        "name": "Dancing Opportunities Web",
+        "url": "https://dancingopportunities.com/unusual-symptoms-theater-bremen-audition-2027-2028/"
+      }
+    ],
+    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+  },
+  {
+    "id": "ce53ec99cbdde4",
+    "is_demo": false,
+    "title": {
+      "en": "Unusual Symptoms / Theater Bremen Audition 2027/2028 Dec 25, 2026 | Auditions Unusual Symptoms, the contempora",
+      "ru": "Unusual Symptoms / Theater Bremen Audition 2027/2028 Dec 25, 2026 | Auditions Unusual Symptoms, the contempora"
+    },
+    "employer": "Dancing Opportunities Web",
+    "employer_canonical": "dancing_opportunities_web",
+    "location": {
+      "country": "",
+      "city": "",
+      "region": "other"
+    },
+    "genres": [
+      "contemporary"
+    ],
+    "contract_type": "season",
+    "couple": null,
+    "compensation": {
+      "amount_min": 2026.0,
+      "amount_max": 2028.0,
+      "currency": "USD",
+      "period": "month",
+      "usd_month_base": 2027.0
+    },
+    "benefits": {
+      "housing": false,
+      "flights": false,
+      "meals": false,
+      "visa_sponsored": false,
+      "visa_type": ""
+    },
+    "total_value_score": 2027.0,
+    "badges": [],
+    "dates": {
+      "start": "",
+      "duration_months": null,
+      "deadline": ""
+    },
+    "requirements": {
+      "height": "",
+      "age": "",
+      "languages": [],
+      "experience": ""
+    },
+    "contacts": {
+      "website": "https://dancingopportunities.com/unusual-symptoms-theater-bremen-audition-2027-2028/",
+      "email": "",
+      "phone": "",
+      "social": "",
+      "director": ""
+    },
+    "red_flags": [],
+    "source_language": "en",
+    "sources": [
+      {
+        "name": "Dancing Opportunities Web",
+        "url": "https://dancingopportunities.com/unusual-symptoms-theater-bremen-audition-2027-2028/"
+      }
+    ],
+    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
   },
   {
     "id": "e71801f7605419",
     "is_demo": false,
     "title": {
-      "en": "Audition Notice State Opera Ruse Ballet 2027/2028 Season by Dancing Opportunities | Dec 19, 2026 | Auditions |",
-      "ru": "Audition Notice State Opera Ruse Ballet 2027/2028 Season by Dancing Opportunities | Dec 19, 2026 | Auditions |"
+      "en": "Audition Notice State Opera Ruse Ballet 2027/2028 Season Dec 19, 2026 | Auditions",
+      "ru": "Audition Notice State Opera Ruse Ballet 2027/2028 Season Dec 19, 2026 | Auditions"
     },
     "employer": "Dancing Opportunities Web",
     "employer_canonical": "dancing_opportunities_web",
@@ -2246,14 +2563,14 @@
         "url": "https://dancingopportunities.com/audition-notice-state-opera-ruse-ballet-2027-2028-season/"
       }
     ],
-    "scraped_at": "2026-12-25T18:32:17.656541+00:00"
+    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
   },
   {
     "id": "f1b28b7151c12f",
     "is_demo": false,
     "title": {
-      "en": "Ballet d’Jerri Seeks Dancers For 2027/2028 Season by Dancing Opportunities | Dec 18, 2026 | Auditions | 0 Ball",
-      "ru": "Ballet d’Jerri Seeks Dancers For 2027/2028 Season by Dancing Opportunities | Dec 18, 2026 | Auditions | 0 Ball"
+      "en": "Ballet d’Jerri Seeks Dancers For 2027/2028 Season Dec 18, 2026 | Auditions",
+      "ru": "Ballet d’Jerri Seeks Dancers For 2027/2028 Season Dec 18, 2026 | Auditions"
     },
     "employer": "Dancing Opportunities Web",
     "employer_canonical": "dancing_opportunities_web",
@@ -2309,7 +2626,134 @@
         "url": "https://dancingopportunities.com/ballet-djerri-seeks-dancers-for-2027-2028-season/"
       }
     ],
-    "scraped_at": "2026-12-25T18:32:17.656541+00:00"
+    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+  },
+  {
+    "id": "2d98e05ea9541e",
+    "is_demo": false,
+    "title": {
+      "en": "Home Auditions Contemporary Dance Ballet Just Female Dancers Just Male Dancers Most Popular Programs, Workshop",
+      "ru": "Home Auditions Contemporary Dance Ballet Just Female Dancers Just Male Dancers Most Popular Programs, Workshop"
+    },
+    "employer": "au-di-tions.com Global",
+    "employer_canonical": "au_di_tions_com_global",
+    "location": {
+      "country": "",
+      "city": "",
+      "region": "other"
+    },
+    "genres": [
+      "classical",
+      "contemporary"
+    ],
+    "contract_type": "other",
+    "couple": null,
+    "compensation": {
+      "amount_min": 2027.0,
+      "amount_max": 2027.0,
+      "currency": "USD",
+      "period": "month",
+      "usd_month_base": 2027.0
+    },
+    "benefits": {
+      "housing": false,
+      "flights": false,
+      "meals": false,
+      "visa_sponsored": false,
+      "visa_type": ""
+    },
+    "total_value_score": 2027.0,
+    "badges": [],
+    "dates": {
+      "start": "",
+      "duration_months": null,
+      "deadline": ""
+    },
+    "requirements": {
+      "height": "",
+      "age": "",
+      "languages": [],
+      "experience": ""
+    },
+    "contacts": {
+      "website": "https://au-di-tions.com/",
+      "email": "",
+      "phone": "",
+      "social": "",
+      "director": ""
+    },
+    "red_flags": [],
+    "source_language": "en",
+    "sources": [
+      {
+        "name": "au-di-tions.com Global",
+        "url": "https://au-di-tions.com/"
+      }
+    ],
+    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+  },
+  {
+    "id": "8ce3c2750118a1",
+    "is_demo": false,
+    "title": {
+      "en": "ADDA Summer Dance Intensive 2027 – Barcelona",
+      "ru": "ADDA Summer Dance Intensive 2027 – Barcelona"
+    },
+    "employer": "au-di-tions.com Global",
+    "employer_canonical": "au_di_tions_com_global",
+    "location": {
+      "country": "",
+      "city": "",
+      "region": "other"
+    },
+    "genres": [
+      "show"
+    ],
+    "contract_type": "other",
+    "couple": null,
+    "compensation": {
+      "amount_min": 2027.0,
+      "amount_max": 2027.0,
+      "currency": "USD",
+      "period": "month",
+      "usd_month_base": 2027.0
+    },
+    "benefits": {
+      "housing": false,
+      "flights": false,
+      "meals": false,
+      "visa_sponsored": false,
+      "visa_type": ""
+    },
+    "total_value_score": 2027.0,
+    "badges": [],
+    "dates": {
+      "start": "",
+      "duration_months": null,
+      "deadline": ""
+    },
+    "requirements": {
+      "height": "",
+      "age": "",
+      "languages": [],
+      "experience": ""
+    },
+    "contacts": {
+      "website": "https://au-di-tions.com/adda-summer-dance-intensive-2027-barcelona/",
+      "email": "",
+      "phone": "",
+      "social": "",
+      "director": ""
+    },
+    "red_flags": [],
+    "source_language": "en",
+    "sources": [
+      {
+        "name": "au-di-tions.com Global",
+        "url": "https://au-di-tions.com/adda-summer-dance-intensive-2027-barcelona/"
+      }
+    ],
+    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
   },
   {
     "id": "1f3a1373d45a16",
@@ -2372,7 +2816,7 @@
         "url": "https://dancingopportunities.com/hani-dance-open-call-2027-seeking-dancers-for-replacement-roles/"
       }
     ],
-    "scraped_at": "2026-12-25T18:32:17.656541+00:00"
+    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
   },
   {
     "id": "f1e948f259859c",
@@ -2436,7 +2880,7 @@
         "url": "https://dancingopportunities.com/audition-notice-ballett-hagen/"
       }
     ],
-    "scraped_at": "2026-12-25T18:32:17.656541+00:00"
+    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
   },
   {
     "id": "70bf04404e9378",
@@ -2499,7 +2943,7 @@
         "url": "https://dancingopportunities.com/international-ballet-audition-in-milan-6-7-february-2027-with-multiple-ballet-directors/"
       }
     ],
-    "scraped_at": "2026-12-25T18:32:17.656541+00:00"
+    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
   },
   {
     "id": "49d678fa2e7871",
@@ -2562,7 +3006,259 @@
         "url": "https://dancingopportunities.com/audition-notice-nw-dance-project/"
       }
     ],
-    "scraped_at": "2026-12-25T18:32:17.656541+00:00"
+    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+  },
+  {
+    "id": "a399ccbb1415c7",
+    "is_demo": false,
+    "title": {
+      "en": "Royal Professional Conservatory of Dance “Mariemma” (Madrid) Auditions 2027 Dec 25, 2026 | Dance Programs",
+      "ru": "Royal Professional Conservatory of Dance “Mariemma” (Madrid) Auditions 2027 Dec 25, 2026 | Dance Programs"
+    },
+    "employer": "Dancing Opportunities Web",
+    "employer_canonical": "dancing_opportunities_web",
+    "location": {
+      "country": "",
+      "city": "",
+      "region": "other"
+    },
+    "genres": [
+      "show"
+    ],
+    "contract_type": "other",
+    "couple": null,
+    "compensation": {
+      "amount_min": 2026.0,
+      "amount_max": 2027.0,
+      "currency": "USD",
+      "period": "month",
+      "usd_month_base": 2026.5
+    },
+    "benefits": {
+      "housing": false,
+      "flights": false,
+      "meals": false,
+      "visa_sponsored": false,
+      "visa_type": ""
+    },
+    "total_value_score": 2026.5,
+    "badges": [],
+    "dates": {
+      "start": "",
+      "duration_months": null,
+      "deadline": ""
+    },
+    "requirements": {
+      "height": "",
+      "age": "",
+      "languages": [],
+      "experience": ""
+    },
+    "contacts": {
+      "website": "https://dancingopportunities.com/royal-professional-conservatory-of-dance-mariemma-madrid-auditions-2027/",
+      "email": "",
+      "phone": "",
+      "social": "",
+      "director": ""
+    },
+    "red_flags": [],
+    "source_language": "en",
+    "sources": [
+      {
+        "name": "Dancing Opportunities Web",
+        "url": "https://dancingopportunities.com/royal-professional-conservatory-of-dance-mariemma-madrid-auditions-2027/"
+      }
+    ],
+    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+  },
+  {
+    "id": "4856f0590d9464",
+    "is_demo": false,
+    "title": {
+      "en": "Bluebox GEN4 Auditions | Full Season Dance Programme in Vienna 2027/28 Dec 23, 2026 | Dance Programs",
+      "ru": "Bluebox GEN4 Auditions | Full Season Dance Programme in Vienna 2027/28 Dec 23, 2026 | Dance Programs"
+    },
+    "employer": "Dancing Opportunities Web",
+    "employer_canonical": "dancing_opportunities_web",
+    "location": {
+      "country": "",
+      "city": "",
+      "region": "other"
+    },
+    "genres": [
+      "show"
+    ],
+    "contract_type": "season",
+    "couple": null,
+    "compensation": {
+      "amount_min": 2026.0,
+      "amount_max": 2027.0,
+      "currency": "USD",
+      "period": "month",
+      "usd_month_base": 2026.5
+    },
+    "benefits": {
+      "housing": false,
+      "flights": false,
+      "meals": false,
+      "visa_sponsored": false,
+      "visa_type": ""
+    },
+    "total_value_score": 2026.5,
+    "badges": [],
+    "dates": {
+      "start": "",
+      "duration_months": null,
+      "deadline": ""
+    },
+    "requirements": {
+      "height": "",
+      "age": "",
+      "languages": [],
+      "experience": ""
+    },
+    "contacts": {
+      "website": "https://dancingopportunities.com/bluebox-gen4-auditions-full-season-dance-programme-in-vienna-2027-28/",
+      "email": "",
+      "phone": "",
+      "social": "",
+      "director": ""
+    },
+    "red_flags": [],
+    "source_language": "en",
+    "sources": [
+      {
+        "name": "Dancing Opportunities Web",
+        "url": "https://dancingopportunities.com/bluebox-gen4-auditions-full-season-dance-programme-in-vienna-2027-28/"
+      }
+    ],
+    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+  },
+  {
+    "id": "c7586f7a7b777c",
+    "is_demo": false,
+    "title": {
+      "en": "Equilibrio Dinamico Ensemble – MA in Contemporary Dance Performance | Online & Live Auditions 2027/28 Dec 23,",
+      "ru": "Equilibrio Dinamico Ensemble – MA in Contemporary Dance Performance | Online & Live Auditions 2027/28 Dec 23,"
+    },
+    "employer": "Dancing Opportunities Web",
+    "employer_canonical": "dancing_opportunities_web",
+    "location": {
+      "country": "",
+      "city": "",
+      "region": "other"
+    },
+    "genres": [
+      "contemporary"
+    ],
+    "contract_type": "season",
+    "couple": null,
+    "compensation": {
+      "amount_min": 2026.0,
+      "amount_max": 2027.0,
+      "currency": "USD",
+      "period": "month",
+      "usd_month_base": 2026.5
+    },
+    "benefits": {
+      "housing": false,
+      "flights": false,
+      "meals": false,
+      "visa_sponsored": false,
+      "visa_type": ""
+    },
+    "total_value_score": 2026.5,
+    "badges": [],
+    "dates": {
+      "start": "",
+      "duration_months": null,
+      "deadline": ""
+    },
+    "requirements": {
+      "height": "",
+      "age": "",
+      "languages": [],
+      "experience": ""
+    },
+    "contacts": {
+      "website": "https://dancingopportunities.com/equilibrio-dinamico-ensemble-ma-in-contemporary-dance-performance-online-live-auditions-2027-28/",
+      "email": "",
+      "phone": "",
+      "social": "",
+      "director": ""
+    },
+    "red_flags": [],
+    "source_language": "en",
+    "sources": [
+      {
+        "name": "Dancing Opportunities Web",
+        "url": "https://dancingopportunities.com/equilibrio-dinamico-ensemble-ma-in-contemporary-dance-performance-online-live-auditions-2027-28/"
+      }
+    ],
+    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+  },
+  {
+    "id": "62f50f2e33f859",
+    "is_demo": false,
+    "title": {
+      "en": "Tanz Company Gervasi is looking for Female and Male Dancers 2027 Dec 17, 2026 | Auditions",
+      "ru": "Tanz Company Gervasi is looking for Female and Male Dancers 2027 Dec 17, 2026 | Auditions"
+    },
+    "employer": "Dancing Opportunities Web",
+    "employer_canonical": "dancing_opportunities_web",
+    "location": {
+      "country": "",
+      "city": "",
+      "region": "other"
+    },
+    "genres": [
+      "show"
+    ],
+    "contract_type": "season",
+    "couple": null,
+    "compensation": {
+      "amount_min": 2026.0,
+      "amount_max": 2027.0,
+      "currency": "USD",
+      "period": "month",
+      "usd_month_base": 2026.5
+    },
+    "benefits": {
+      "housing": false,
+      "flights": false,
+      "meals": false,
+      "visa_sponsored": false,
+      "visa_type": ""
+    },
+    "total_value_score": 2026.5,
+    "badges": [],
+    "dates": {
+      "start": "",
+      "duration_months": null,
+      "deadline": ""
+    },
+    "requirements": {
+      "height": "",
+      "age": "",
+      "languages": [],
+      "experience": ""
+    },
+    "contacts": {
+      "website": "https://dancingopportunities.com/tanz-company-gervasi-is-looking-for-female-and-male-dancers-2027/",
+      "email": "",
+      "phone": "",
+      "social": "",
+      "director": ""
+    },
+    "red_flags": [],
+    "source_language": "en",
+    "sources": [
+      {
+        "name": "Dancing Opportunities Web",
+        "url": "https://dancingopportunities.com/tanz-company-gervasi-is-looking-for-female-and-male-dancers-2027/"
+      }
+    ],
+    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
   },
   {
     "id": "c974259296f263",
@@ -2626,7 +3322,7 @@
         "url": "https://dancingopportunities.com/category/dance-programs/"
       }
     ],
-    "scraped_at": "2026-12-25T18:32:17.656541+00:00"
+    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
   },
   {
     "id": "8bc845fbd8f37b",
@@ -2690,7 +3386,7 @@
         "url": "https://dancingopportunities.com/category/dance-intensives/"
       }
     ],
-    "scraped_at": "2026-12-25T18:32:17.656541+00:00"
+    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
   },
   {
     "id": "2a63795015d071",
@@ -2754,7 +3450,135 @@
         "url": "https://dancingopportunities.com/category/screendance/"
       }
     ],
-    "scraped_at": "2026-12-25T18:32:17.656541+00:00"
+    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+  },
+  {
+    "id": "407d1980ddfe23",
+    "is_demo": false,
+    "title": {
+      "en": "Featured posts slider Tanz Company Gervasi is Looking for Female and Male dancers – Workshop Audition 9-Month",
+      "ru": "Featured posts slider Tanz Company Gervasi is Looking for Female and Male dancers – Workshop Audition 9-Month"
+    },
+    "employer": "au-di-tions.com Global",
+    "employer_canonical": "au_di_tions_com_global",
+    "location": {
+      "country": "",
+      "city": "",
+      "region": "cruise_global"
+    },
+    "genres": [
+      "classical",
+      "contemporary"
+    ],
+    "contract_type": "cruise",
+    "couple": null,
+    "compensation": {
+      "amount_min": 2026.0,
+      "amount_max": 2027.0,
+      "currency": "USD",
+      "period": "month",
+      "usd_month_base": 2026.5
+    },
+    "benefits": {
+      "housing": false,
+      "flights": false,
+      "meals": false,
+      "visa_sponsored": false,
+      "visa_type": ""
+    },
+    "total_value_score": 2026.5,
+    "badges": [],
+    "dates": {
+      "start": "",
+      "duration_months": null,
+      "deadline": ""
+    },
+    "requirements": {
+      "height": "",
+      "age": "",
+      "languages": [],
+      "experience": ""
+    },
+    "contacts": {
+      "website": "https://au-di-tions.com/tanz-company-gervasi-is-looking-for-female-and-male-dancers-workshop-audition/",
+      "email": "",
+      "phone": "",
+      "social": "",
+      "director": ""
+    },
+    "red_flags": [],
+    "source_language": "en",
+    "sources": [
+      {
+        "name": "au-di-tions.com Global",
+        "url": "https://au-di-tions.com/tanz-company-gervasi-is-looking-for-female-and-male-dancers-workshop-audition/"
+      }
+    ],
+    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+  },
+  {
+    "id": "7bcc7c6dd07cd0",
+    "is_demo": false,
+    "title": {
+      "en": "Tanz Company Gervasi is Looking for Female and Male dancers – Workshop Audition 9-Month International Dance, C",
+      "ru": "Tanz Company Gervasi is Looking for Female and Male dancers – Workshop Audition 9-Month International Dance, C"
+    },
+    "employer": "au-di-tions.com Global",
+    "employer_canonical": "au_di_tions_com_global",
+    "location": {
+      "country": "",
+      "city": "",
+      "region": "cruise_global"
+    },
+    "genres": [
+      "classical",
+      "contemporary"
+    ],
+    "contract_type": "cruise",
+    "couple": null,
+    "compensation": {
+      "amount_min": 2026.0,
+      "amount_max": 2027.0,
+      "currency": "USD",
+      "period": "month",
+      "usd_month_base": 2026.5
+    },
+    "benefits": {
+      "housing": false,
+      "flights": false,
+      "meals": false,
+      "visa_sponsored": false,
+      "visa_type": ""
+    },
+    "total_value_score": 2026.5,
+    "badges": [],
+    "dates": {
+      "start": "",
+      "duration_months": null,
+      "deadline": ""
+    },
+    "requirements": {
+      "height": "",
+      "age": "",
+      "languages": [],
+      "experience": ""
+    },
+    "contacts": {
+      "website": "https://au-di-tions.com/tanz-company-gervasi-is-looking-for-female-and-male-dancers-workshop-audition/",
+      "email": "",
+      "phone": "",
+      "social": "",
+      "director": ""
+    },
+    "red_flags": [],
+    "source_language": "en",
+    "sources": [
+      {
+        "name": "au-di-tions.com Global",
+        "url": "https://au-di-tions.com/tanz-company-gervasi-is-looking-for-female-and-male-dancers-workshop-audition/"
+      }
+    ],
+    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
   },
   {
     "id": "ab05bea475041a",
@@ -2817,7 +3641,7 @@
         "url": "https://dancingopportunities.com/audition-notice-big-live-dracula/"
       }
     ],
-    "scraped_at": "2026-12-25T18:32:17.656541+00:00"
+    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
   },
   {
     "id": "68db49db9495b9",
@@ -2880,14 +3704,14 @@
         "url": "https://dancingopportunities.com/prague-chamber-ballet-is-looking-for-dancers/"
       }
     ],
-    "scraped_at": "2026-12-25T18:32:17.656541+00:00"
+    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
   },
   {
-    "id": "dfac0cc98c562f",
+    "id": "969f5cee2a2541",
     "is_demo": false,
     "title": {
-      "en": "Audition Notice Divadlo Studio Tanca (DST) by Dancing Opportunities | Dec 23, 2026 | Auditions | 0 Divadlo Štú",
-      "ru": "Audition Notice Divadlo Studio Tanca (DST) by Dancing Opportunities | Dec 23, 2026 | Auditions | 0 Divadlo Štú"
+      "en": "Children’s Ballet Teacher – Tutu Toe Dance Academy, Malaysia Dec 23, 2026 | Dance Jobs",
+      "ru": "Children’s Ballet Teacher – Tutu Toe Dance Academy, Malaysia Dec 23, 2026 | Dance Jobs"
     },
     "employer": "Dancing Opportunities Web",
     "employer_canonical": "dancing_opportunities_web",
@@ -2897,7 +3721,7 @@
       "region": "other"
     },
     "genres": [
-      "contemporary"
+      "classical"
     ],
     "contract_type": "other",
     "couple": null,
@@ -2929,7 +3753,7 @@
       "experience": ""
     },
     "contacts": {
-      "website": "https://dancingopportunities.com/audition-notice-divadlo-studio-tanca-dst/",
+      "website": "https://dancingopportunities.com/childrens-ballet-teacher-tutu-toe-dance-academy-malaysia/",
       "email": "",
       "phone": "",
       "social": "",
@@ -2940,17 +3764,80 @@
     "sources": [
       {
         "name": "Dancing Opportunities Web",
-        "url": "https://dancingopportunities.com/audition-notice-divadlo-studio-tanca-dst/"
+        "url": "https://dancingopportunities.com/childrens-ballet-teacher-tutu-toe-dance-academy-malaysia/"
       }
     ],
-    "scraped_at": "2026-12-25T18:32:17.656541+00:00"
+    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
   },
   {
-    "id": "db4fc8521f124a",
+    "id": "e0462fc70e16af",
     "is_demo": false,
     "title": {
-      "en": "Open Call: Female, Global Majority Dancer by Dancing Opportunities | Dec 23, 2026 | Auditions | 0 Looking for",
-      "ru": "Open Call: Female, Global Majority Dancer by Dancing Opportunities | Dec 23, 2026 | Auditions | 0 Looking for"
+      "en": "The Junior Ballet Project by Opinion Public Cie is Looking for Dancers Aged 17-25 Dec 23, 2026 | Dance Program",
+      "ru": "The Junior Ballet Project by Opinion Public Cie is Looking for Dancers Aged 17-25 Dec 23, 2026 | Dance Program"
+    },
+    "employer": "Dancing Opportunities Web",
+    "employer_canonical": "dancing_opportunities_web",
+    "location": {
+      "country": "",
+      "city": "",
+      "region": "other"
+    },
+    "genres": [
+      "classical"
+    ],
+    "contract_type": "other",
+    "couple": null,
+    "compensation": {
+      "amount_min": 2026.0,
+      "amount_max": 2026.0,
+      "currency": "USD",
+      "period": "month",
+      "usd_month_base": 2026.0
+    },
+    "benefits": {
+      "housing": false,
+      "flights": false,
+      "meals": false,
+      "visa_sponsored": false,
+      "visa_type": ""
+    },
+    "total_value_score": 2026.0,
+    "badges": [],
+    "dates": {
+      "start": "",
+      "duration_months": null,
+      "deadline": ""
+    },
+    "requirements": {
+      "height": "",
+      "age": "",
+      "languages": [],
+      "experience": ""
+    },
+    "contacts": {
+      "website": "https://dancingopportunities.com/the-junior-ballet-project-by-opinion-public-cie-is-looking-for-dancers-aged-17-25/",
+      "email": "",
+      "phone": "",
+      "social": "",
+      "director": ""
+    },
+    "red_flags": [],
+    "source_language": "en",
+    "sources": [
+      {
+        "name": "Dancing Opportunities Web",
+        "url": "https://dancingopportunities.com/the-junior-ballet-project-by-opinion-public-cie-is-looking-for-dancers-aged-17-25/"
+      }
+    ],
+    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+  },
+  {
+    "id": "e39bf8d057d46b",
+    "is_demo": false,
+    "title": {
+      "en": "Open Call: Female, Global Majority Dancer Dec 23, 2026 | Auditions",
+      "ru": "Open Call: Female, Global Majority Dancer Dec 23, 2026 | Auditions"
     },
     "employer": "Dancing Opportunities Web",
     "employer_canonical": "dancing_opportunities_web",
@@ -2962,7 +3849,7 @@
     "genres": [
       "show"
     ],
-    "contract_type": "season",
+    "contract_type": "other",
     "couple": null,
     "compensation": {
       "amount_min": 2026.0,
@@ -3006,14 +3893,14 @@
         "url": "https://dancingopportunities.com/open-call-female-global-majority-dancer/"
       }
     ],
-    "scraped_at": "2026-12-25T18:32:17.656541+00:00"
+    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
   },
   {
     "id": "b6bb7bf74c4719",
     "is_demo": false,
     "title": {
-      "en": "National Choreographic Centre – Ballet Biarritz – Female and Male Dancers by Dancing Opportunities | Dec 22, 2",
-      "ru": "National Choreographic Centre – Ballet Biarritz – Female and Male Dancers by Dancing Opportunities | Dec 22, 2"
+      "en": "National Choreographic Centre – Ballet Biarritz – Female and Male Dancers Dec 22, 2026 | Auditions",
+      "ru": "National Choreographic Centre – Ballet Biarritz – Female and Male Dancers Dec 22, 2026 | Auditions"
     },
     "employer": "Dancing Opportunities Web",
     "employer_canonical": "dancing_opportunities_web",
@@ -3069,14 +3956,14 @@
         "url": "https://dancingopportunities.com/national-choreographic-centre-ballet-biarritz-female-and-male-dancers/"
       }
     ],
-    "scraped_at": "2026-12-25T18:32:17.656541+00:00"
+    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
   },
   {
-    "id": "2f09ac65c32bb7",
+    "id": "944c30035acf0e",
     "is_demo": false,
     "title": {
-      "en": "Open Call Audition for Tether Dance Project by Dancing Opportunities | Dec 19, 2026 | Auditions | 0 Tether Dan",
-      "ru": "Open Call Audition for Tether Dance Project by Dancing Opportunities | Dec 19, 2026 | Auditions | 0 Tether Dan"
+      "en": "Open Call Audition for Tether Dance Project Dec 19, 2026 | Auditions",
+      "ru": "Open Call Audition for Tether Dance Project Dec 19, 2026 | Auditions"
     },
     "employer": "Dancing Opportunities Web",
     "employer_canonical": "dancing_opportunities_web",
@@ -3132,7 +4019,70 @@
         "url": "https://dancingopportunities.com/open-call-audition-for-tether-dance-project/"
       }
     ],
-    "scraped_at": "2026-12-25T18:32:17.656541+00:00"
+    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+  },
+  {
+    "id": "017b457b41e03b",
+    "is_demo": false,
+    "title": {
+      "en": "Vacancy: Rehearsal Director Semperoper Ballett Dec 12, 2026 | Dance Jobs",
+      "ru": "Vacancy: Rehearsal Director Semperoper Ballett Dec 12, 2026 | Dance Jobs"
+    },
+    "employer": "Dancing Opportunities Web",
+    "employer_canonical": "dancing_opportunities_web",
+    "location": {
+      "country": "",
+      "city": "",
+      "region": "other"
+    },
+    "genres": [
+      "classical"
+    ],
+    "contract_type": "other",
+    "couple": null,
+    "compensation": {
+      "amount_min": 2026.0,
+      "amount_max": 2026.0,
+      "currency": "USD",
+      "period": "month",
+      "usd_month_base": 2026.0
+    },
+    "benefits": {
+      "housing": false,
+      "flights": false,
+      "meals": false,
+      "visa_sponsored": false,
+      "visa_type": ""
+    },
+    "total_value_score": 2026.0,
+    "badges": [],
+    "dates": {
+      "start": "",
+      "duration_months": null,
+      "deadline": ""
+    },
+    "requirements": {
+      "height": "",
+      "age": "",
+      "languages": [],
+      "experience": ""
+    },
+    "contacts": {
+      "website": "https://dancingopportunities.com/vacancy-rehearsal-director-semperoper-ballett/",
+      "email": "",
+      "phone": "",
+      "social": "",
+      "director": ""
+    },
+    "red_flags": [],
+    "source_language": "en",
+    "sources": [
+      {
+        "name": "Dancing Opportunities Web",
+        "url": "https://dancingopportunities.com/vacancy-rehearsal-director-semperoper-ballett/"
+      }
+    ],
+    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
   },
   {
     "id": "3734ae367f215e",
@@ -3198,73 +4148,7 @@
         "url": "https://casting.cirquedusoleil.com/life-at-cirque"
       }
     ],
-    "scraped_at": "2026-12-25T18:32:17.656541+00:00"
-  },
-  {
-    "id": "fd087bee1595bd",
-    "is_demo": false,
-    "title": {
-      "en": "Rhythmic Gymnast Jobs Available | Cirque du Soleil Skip to main content Rhythmic gymnastics We're looking for",
-      "ru": "Rhythmic Gymnast Jobs Available | Cirque du Soleil Skip to main content Rhythmic gymnastics We're looking for"
-    },
-    "employer": "Cirque du Soleil",
-    "employer_canonical": "cirque",
-    "location": {
-      "country": "",
-      "city": "",
-      "region": "other"
-    },
-    "genres": [
-      "show",
-      "acro"
-    ],
-    "contract_type": "tour",
-    "couple": null,
-    "compensation": {
-      "amount_min": 2019.0,
-      "amount_max": 2019.0,
-      "currency": "USD",
-      "period": "month",
-      "usd_month_base": 2019.0
-    },
-    "benefits": {
-      "housing": false,
-      "flights": false,
-      "meals": false,
-      "visa_sponsored": false,
-      "visa_type": ""
-    },
-    "total_value_score": 2019.0,
-    "badges": [
-      "Verified"
-    ],
-    "dates": {
-      "start": "",
-      "duration_months": null,
-      "deadline": ""
-    },
-    "requirements": {
-      "height": "",
-      "age": "",
-      "languages": [],
-      "experience": ""
-    },
-    "contacts": {
-      "website": "https://casting.cirquedusoleil.com/disciplines/athletes/rhythmic-gymnastics",
-      "email": "",
-      "phone": "",
-      "social": "",
-      "director": ""
-    },
-    "red_flags": [],
-    "source_language": "en",
-    "sources": [
-      {
-        "name": "Cirque du Soleil Casting",
-        "url": "https://casting.cirquedusoleil.com/disciplines/athletes/rhythmic-gymnastics"
-      }
-    ],
-    "scraped_at": "2026-12-25T18:32:17.656541+00:00"
+    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
   },
   {
     "id": "34aae40d1720ac",
@@ -3327,7 +4211,7 @@
         "url": "https://www.danceplug.com/list/audition"
       }
     ],
-    "scraped_at": "2026-12-25T18:32:17.656541+00:00"
+    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
   },
   {
     "id": "a813fff03c5304",
@@ -3396,7 +4280,197 @@
         "url": "https://www.cirquedusoleil.com/"
       }
     ],
-    "scraped_at": "2026-12-25T18:32:17.656541+00:00"
+    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+  },
+  {
+    "id": "661cb10130e107",
+    "is_demo": false,
+    "title": {
+      "en": "Skip to main content Menu Careers Auditions Life Onboard About Discover Careers Musicians Dancers Vocalists Pr",
+      "ru": "Skip to main content Menu Careers Auditions Life Onboard About Discover Careers Musicians Dancers Vocalists Pr"
+    },
+    "employer": "Princess Cruises Entertainment",
+    "employer_canonical": "princess_cruises_entertainment",
+    "location": {
+      "country": "",
+      "city": "",
+      "region": "cruise_global"
+    },
+    "genres": [
+      "show"
+    ],
+    "contract_type": "cruise",
+    "couple": null,
+    "compensation": {
+      "amount_min": null,
+      "amount_max": null,
+      "currency": "USD",
+      "period": "month",
+      "usd_month_base": 0.0
+    },
+    "benefits": {
+      "housing": false,
+      "flights": true,
+      "meals": true,
+      "visa_sponsored": false,
+      "visa_type": ""
+    },
+    "total_value_score": 630.0,
+    "badges": [],
+    "dates": {
+      "start": "",
+      "duration_months": null,
+      "deadline": ""
+    },
+    "requirements": {
+      "height": "",
+      "age": "",
+      "languages": [],
+      "experience": ""
+    },
+    "contacts": {
+      "website": "https://www.princesscruisesentertainment.com/",
+      "email": "",
+      "phone": "",
+      "social": "",
+      "director": ""
+    },
+    "red_flags": [],
+    "source_language": "en",
+    "sources": [
+      {
+        "name": "Princess Cruises Entertainment",
+        "url": "https://www.princesscruisesentertainment.com/"
+      }
+    ],
+    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+  },
+  {
+    "id": "7ba86e7edf9bda",
+    "is_demo": false,
+    "title": {
+      "en": "Careers Auditions Life Onboard About Discover Careers Musicians Dancers Vocalists Production Staff Cruise & Ac",
+      "ru": "Careers Auditions Life Onboard About Discover Careers Musicians Dancers Vocalists Production Staff Cruise & Ac"
+    },
+    "employer": "Princess Cruises Entertainment",
+    "employer_canonical": "princess_cruises_entertainment",
+    "location": {
+      "country": "",
+      "city": "",
+      "region": "cruise_global"
+    },
+    "genres": [
+      "show"
+    ],
+    "contract_type": "cruise",
+    "couple": null,
+    "compensation": {
+      "amount_min": null,
+      "amount_max": null,
+      "currency": "USD",
+      "period": "month",
+      "usd_month_base": 0.0
+    },
+    "benefits": {
+      "housing": false,
+      "flights": true,
+      "meals": true,
+      "visa_sponsored": false,
+      "visa_type": ""
+    },
+    "total_value_score": 630.0,
+    "badges": [],
+    "dates": {
+      "start": "",
+      "duration_months": null,
+      "deadline": ""
+    },
+    "requirements": {
+      "height": "",
+      "age": "",
+      "languages": [],
+      "experience": ""
+    },
+    "contacts": {
+      "website": "https://www.princesscruisesentertainment.com/careers",
+      "email": "",
+      "phone": "",
+      "social": "",
+      "director": ""
+    },
+    "red_flags": [],
+    "source_language": "en",
+    "sources": [
+      {
+        "name": "Princess Cruises Entertainment",
+        "url": "https://www.princesscruisesentertainment.com/careers"
+      }
+    ],
+    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+  },
+  {
+    "id": "baa03021efaa02",
+    "is_demo": false,
+    "title": {
+      "en": "Production Staff | Princess Cruises Entertainment Musicians Solo Guitar-Vocalist House Band Bass House Band Dr",
+      "ru": "Production Staff | Princess Cruises Entertainment Musicians Solo Guitar-Vocalist House Band Bass House Band Dr"
+    },
+    "employer": "Princess Cruises Entertainment",
+    "employer_canonical": "princess_cruises_entertainment",
+    "location": {
+      "country": "",
+      "city": "",
+      "region": "cruise_global"
+    },
+    "genres": [
+      "modern",
+      "show"
+    ],
+    "contract_type": "cruise",
+    "couple": null,
+    "compensation": {
+      "amount_min": null,
+      "amount_max": null,
+      "currency": "USD",
+      "period": "month",
+      "usd_month_base": 0.0
+    },
+    "benefits": {
+      "housing": false,
+      "flights": true,
+      "meals": true,
+      "visa_sponsored": false,
+      "visa_type": ""
+    },
+    "total_value_score": 630.0,
+    "badges": [],
+    "dates": {
+      "start": "",
+      "duration_months": null,
+      "deadline": ""
+    },
+    "requirements": {
+      "height": "",
+      "age": "",
+      "languages": [],
+      "experience": ""
+    },
+    "contacts": {
+      "website": "https://www.princesscruisesentertainment.com/careers/production-staff",
+      "email": "",
+      "phone": "",
+      "social": "",
+      "director": ""
+    },
+    "red_flags": [],
+    "source_language": "en",
+    "sources": [
+      {
+        "name": "Princess Cruises Entertainment",
+        "url": "https://www.princesscruisesentertainment.com/careers/production-staff"
+      }
+    ],
+    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
   },
   {
     "id": "940734b0ac7425",
@@ -3459,7 +4533,7 @@
         "url": "https://www.aida.de/careers/en"
       }
     ],
-    "scraped_at": "2026-12-25T18:32:17.656541+00:00"
+    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
   },
   {
     "id": "6ea214f560f4df",
@@ -3526,7 +4600,7 @@
         "url": "https://www.virginvoyages.com/careers/shipboard"
       }
     ],
-    "scraped_at": "2026-12-25T18:32:17.656541+00:00"
+    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
   },
   {
     "id": "28e36cbc4cb2b4",
@@ -3594,7 +4668,7 @@
         "url": "https://casting.cirquedusoleil.com/"
       }
     ],
-    "scraped_at": "2026-12-25T18:32:17.656541+00:00"
+    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
   },
   {
     "id": "033c95f9aee201",
@@ -3662,7 +4736,7 @@
         "url": "https://casting.cirquedusoleil.com/disciplines"
       }
     ],
-    "scraped_at": "2026-12-25T18:32:17.656541+00:00"
+    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
   },
   {
     "id": "10788c36e4612c",
@@ -3727,7 +4801,7 @@
         "url": "https://drive.google.com/file/d/1kBcihFmPMHC2R_Vgxi0wAY9GYgVAy9Vc/view?usp=sharing"
       }
     ],
-    "scraped_at": "2026-12-25T18:32:17.656541+00:00"
+    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
   },
   {
     "id": "8ff3e7c4e3b0f8",
@@ -3792,7 +4866,391 @@
         "url": "https://www.merlinentertainments.biz/careers/#main-content"
       }
     ],
-    "scraped_at": "2026-12-25T18:32:17.656541+00:00"
+    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+  },
+  {
+    "id": "a89592cfb57bfb",
+    "is_demo": false,
+    "title": {
+      "en": "Careers Musicians Dancers Vocalists Production Staff Cruise & Activity Staff Enrichment Youth and Teen Staff E",
+      "ru": "Careers Musicians Dancers Vocalists Production Staff Cruise & Activity Staff Enrichment Youth and Teen Staff E"
+    },
+    "employer": "Princess Cruises Entertainment",
+    "employer_canonical": "princess_cruises_entertainment",
+    "location": {
+      "country": "",
+      "city": "",
+      "region": "cruise_global"
+    },
+    "genres": [
+      "show"
+    ],
+    "contract_type": "cruise",
+    "couple": null,
+    "compensation": {
+      "amount_min": null,
+      "amount_max": null,
+      "currency": "USD",
+      "period": "month",
+      "usd_month_base": 0.0
+    },
+    "benefits": {
+      "housing": false,
+      "flights": true,
+      "meals": false,
+      "visa_sponsored": false,
+      "visa_type": ""
+    },
+    "total_value_score": 180.0,
+    "badges": [],
+    "dates": {
+      "start": "",
+      "duration_months": null,
+      "deadline": ""
+    },
+    "requirements": {
+      "height": "",
+      "age": "",
+      "languages": [],
+      "experience": ""
+    },
+    "contacts": {
+      "website": "https://www.princesscruisesentertainment.com/auditions",
+      "email": "",
+      "phone": "",
+      "social": "",
+      "director": ""
+    },
+    "red_flags": [],
+    "source_language": "en",
+    "sources": [
+      {
+        "name": "Princess Cruises Entertainment",
+        "url": "https://www.princesscruisesentertainment.com/auditions"
+      },
+      {
+        "name": "Princess Cruises Entertainment",
+        "url": "https://www.princesscruisesentertainment.com/careers/musicians"
+      }
+    ],
+    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+  },
+  {
+    "id": "e29e624ebfbd1a",
+    "is_demo": false,
+    "title": {
+      "en": "Musicians Solo Guitar-Vocalist House Band Bass House Band Drums See all Dancers Theatrical Cast Dancers See al",
+      "ru": "Musicians Solo Guitar-Vocalist House Band Bass House Band Drums See all Dancers Theatrical Cast Dancers See al"
+    },
+    "employer": "Princess Cruises Entertainment",
+    "employer_canonical": "princess_cruises_entertainment",
+    "location": {
+      "country": "",
+      "city": "",
+      "region": "cruise_global"
+    },
+    "genres": [
+      "show"
+    ],
+    "contract_type": "cruise",
+    "couple": null,
+    "compensation": {
+      "amount_min": null,
+      "amount_max": null,
+      "currency": "USD",
+      "period": "month",
+      "usd_month_base": 0.0
+    },
+    "benefits": {
+      "housing": false,
+      "flights": true,
+      "meals": false,
+      "visa_sponsored": false,
+      "visa_type": ""
+    },
+    "total_value_score": 180.0,
+    "badges": [],
+    "dates": {
+      "start": "",
+      "duration_months": null,
+      "deadline": ""
+    },
+    "requirements": {
+      "height": "",
+      "age": "",
+      "languages": [],
+      "experience": ""
+    },
+    "contacts": {
+      "website": "https://www.princesscruisesentertainment.com/careers/musicians",
+      "email": "",
+      "phone": "",
+      "social": "",
+      "director": ""
+    },
+    "red_flags": [],
+    "source_language": "en",
+    "sources": [
+      {
+        "name": "Princess Cruises Entertainment",
+        "url": "https://www.princesscruisesentertainment.com/careers/musicians"
+      }
+    ],
+    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+  },
+  {
+    "id": "b25637e064c7ca",
+    "is_demo": false,
+    "title": {
+      "en": "More Information Select Discipline Musicians Dancers Vocalists Production Staff Cruise & Activity Staff Enrich",
+      "ru": "More Information Select Discipline Musicians Dancers Vocalists Production Staff Cruise & Activity Staff Enrich"
+    },
+    "employer": "Princess Cruises Entertainment",
+    "employer_canonical": "princess_cruises_entertainment",
+    "location": {
+      "country": "",
+      "city": "",
+      "region": "cruise_global"
+    },
+    "genres": [
+      "show"
+    ],
+    "contract_type": "cruise",
+    "couple": null,
+    "compensation": {
+      "amount_min": null,
+      "amount_max": null,
+      "currency": "USD",
+      "period": "month",
+      "usd_month_base": 0.0
+    },
+    "benefits": {
+      "housing": false,
+      "flights": true,
+      "meals": false,
+      "visa_sponsored": false,
+      "visa_type": ""
+    },
+    "total_value_score": 180.0,
+    "badges": [],
+    "dates": {
+      "start": "",
+      "duration_months": null,
+      "deadline": ""
+    },
+    "requirements": {
+      "height": "",
+      "age": "",
+      "languages": [],
+      "experience": ""
+    },
+    "contacts": {
+      "website": "https://www.princesscruisesentertainment.com/auditions",
+      "email": "",
+      "phone": "",
+      "social": "",
+      "director": ""
+    },
+    "red_flags": [],
+    "source_language": "en",
+    "sources": [
+      {
+        "name": "Princess Cruises Entertainment",
+        "url": "https://www.princesscruisesentertainment.com/auditions"
+      }
+    ],
+    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+  },
+  {
+    "id": "6d61c85d7110c7",
+    "is_demo": false,
+    "title": {
+      "en": "Select Discipline Musicians Dancers Vocalists Production Staff Cruise & Activity Staff Enrichment Youth and Te",
+      "ru": "Select Discipline Musicians Dancers Vocalists Production Staff Cruise & Activity Staff Enrichment Youth and Te"
+    },
+    "employer": "Princess Cruises Entertainment",
+    "employer_canonical": "princess_cruises_entertainment",
+    "location": {
+      "country": "",
+      "city": "",
+      "region": "cruise_global"
+    },
+    "genres": [
+      "show"
+    ],
+    "contract_type": "cruise",
+    "couple": null,
+    "compensation": {
+      "amount_min": null,
+      "amount_max": null,
+      "currency": "USD",
+      "period": "month",
+      "usd_month_base": 0.0
+    },
+    "benefits": {
+      "housing": false,
+      "flights": true,
+      "meals": false,
+      "visa_sponsored": false,
+      "visa_type": ""
+    },
+    "total_value_score": 180.0,
+    "badges": [],
+    "dates": {
+      "start": "",
+      "duration_months": null,
+      "deadline": ""
+    },
+    "requirements": {
+      "height": "",
+      "age": "",
+      "languages": [],
+      "experience": ""
+    },
+    "contacts": {
+      "website": "https://www.princesscruisesentertainment.com/auditions",
+      "email": "",
+      "phone": "",
+      "social": "",
+      "director": ""
+    },
+    "red_flags": [],
+    "source_language": "en",
+    "sources": [
+      {
+        "name": "Princess Cruises Entertainment",
+        "url": "https://www.princesscruisesentertainment.com/auditions"
+      }
+    ],
+    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+  },
+  {
+    "id": "3319541f8679c6",
+    "is_demo": false,
+    "title": {
+      "en": "Quick Search SEARCH Careers Musicians Dancers Vocalists Production Staff Cruise & Activity Staff Enrichment Yo",
+      "ru": "Quick Search SEARCH Careers Musicians Dancers Vocalists Production Staff Cruise & Activity Staff Enrichment Yo"
+    },
+    "employer": "Princess Cruises Entertainment",
+    "employer_canonical": "princess_cruises_entertainment",
+    "location": {
+      "country": "",
+      "city": "",
+      "region": "cruise_global"
+    },
+    "genres": [
+      "show"
+    ],
+    "contract_type": "cruise",
+    "couple": null,
+    "compensation": {
+      "amount_min": null,
+      "amount_max": null,
+      "currency": "USD",
+      "period": "month",
+      "usd_month_base": 0.0
+    },
+    "benefits": {
+      "housing": false,
+      "flights": true,
+      "meals": false,
+      "visa_sponsored": false,
+      "visa_type": ""
+    },
+    "total_value_score": 180.0,
+    "badges": [],
+    "dates": {
+      "start": "",
+      "duration_months": null,
+      "deadline": ""
+    },
+    "requirements": {
+      "height": "",
+      "age": "",
+      "languages": [],
+      "experience": ""
+    },
+    "contacts": {
+      "website": "https://www.princesscruisesentertainment.com/careers/musicians",
+      "email": "",
+      "phone": "",
+      "social": "",
+      "director": ""
+    },
+    "red_flags": [],
+    "source_language": "en",
+    "sources": [
+      {
+        "name": "Princess Cruises Entertainment",
+        "url": "https://www.princesscruisesentertainment.com/careers/musicians"
+      }
+    ],
+    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+  },
+  {
+    "id": "6da68f84fed4d9",
+    "is_demo": false,
+    "title": {
+      "en": "Musicians | Princess Cruises Entertainment Musicians Solo Guitar-Vocalist House Band Bass House Band Drums See",
+      "ru": "Musicians | Princess Cruises Entertainment Musicians Solo Guitar-Vocalist House Band Bass House Band Drums See"
+    },
+    "employer": "Princess Cruises Entertainment",
+    "employer_canonical": "princess_cruises_entertainment",
+    "location": {
+      "country": "",
+      "city": "",
+      "region": "cruise_global"
+    },
+    "genres": [
+      "contemporary",
+      "musical",
+      "acro"
+    ],
+    "contract_type": "cruise",
+    "couple": null,
+    "compensation": {
+      "amount_min": null,
+      "amount_max": null,
+      "currency": "USD",
+      "period": "month",
+      "usd_month_base": 0.0
+    },
+    "benefits": {
+      "housing": false,
+      "flights": true,
+      "meals": false,
+      "visa_sponsored": false,
+      "visa_type": ""
+    },
+    "total_value_score": 180.0,
+    "badges": [],
+    "dates": {
+      "start": "",
+      "duration_months": null,
+      "deadline": ""
+    },
+    "requirements": {
+      "height": "",
+      "age": "",
+      "languages": [],
+      "experience": ""
+    },
+    "contacts": {
+      "website": "https://www.princesscruisesentertainment.com/careers/musicians",
+      "email": "",
+      "phone": "",
+      "social": "",
+      "director": ""
+    },
+    "red_flags": [],
+    "source_language": "en",
+    "sources": [
+      {
+        "name": "Princess Cruises Entertainment",
+        "url": "https://www.princesscruisesentertainment.com/careers/musicians"
+      }
+    ],
+    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
   },
   {
     "id": "901d124f7f1f6b",
@@ -3855,70 +5313,7 @@
         "url": "https://www.seabourn.com/content/sbn/us/en/faq/cruise-fraud-prevention-guidance"
       }
     ],
-    "scraped_at": "2026-12-25T18:32:17.656541+00:00"
-  },
-  {
-    "id": "37433d800ee1bd",
-    "is_demo": false,
-    "title": {
-      "en": "Tanz Company Gervasi is looking for dancers with strong technical and improvisational skills to",
-      "ru": "Tanz Company Gervasi is looking for dancers with strong technical and improvisational skills to"
-    },
-    "employer": "Dancing Opportunities Web",
-    "employer_canonical": "dancing_opportunities_web",
-    "location": {
-      "country": "",
-      "city": "",
-      "region": "other"
-    },
-    "genres": [
-      "show"
-    ],
-    "contract_type": "season",
-    "couple": null,
-    "compensation": {
-      "amount_min": null,
-      "amount_max": null,
-      "currency": "USD",
-      "period": "month",
-      "usd_month_base": 0.0
-    },
-    "benefits": {
-      "housing": false,
-      "flights": false,
-      "meals": false,
-      "visa_sponsored": true,
-      "visa_type": ""
-    },
-    "total_value_score": 150.0,
-    "badges": [],
-    "dates": {
-      "start": "",
-      "duration_months": null,
-      "deadline": ""
-    },
-    "requirements": {
-      "height": "",
-      "age": "",
-      "languages": [],
-      "experience": ""
-    },
-    "contacts": {
-      "website": "https://dancingopportunities.com/tanz-company-gervasi-is-looking-for-female-and-male-dancers-2027/",
-      "email": "",
-      "phone": "",
-      "social": "",
-      "director": ""
-    },
-    "red_flags": [],
-    "source_language": "en",
-    "sources": [
-      {
-        "name": "Dancing Opportunities Web",
-        "url": "https://dancingopportunities.com/tanz-company-gervasi-is-looking-for-female-and-male-dancers-2027/"
-      }
-    ],
-    "scraped_at": "2026-12-25T18:32:17.656541+00:00"
+    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
   },
   {
     "id": "1c441f75e87a0a",
@@ -3984,7 +5379,70 @@
         "url": "https://jobs.disneycareers.com/search-jobs/search-results"
       }
     ],
-    "scraped_at": "2026-12-25T18:32:17.656541+00:00"
+    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+  },
+  {
+    "id": "422ef85f4b8158",
+    "is_demo": false,
+    "title": {
+      "en": "Dancers Theatrical Cast Dancers See all",
+      "ru": "Dancers Theatrical Cast Dancers See all"
+    },
+    "employer": "Princess Cruises Entertainment",
+    "employer_canonical": "princess_cruises_entertainment",
+    "location": {
+      "country": "",
+      "city": "",
+      "region": "other"
+    },
+    "genres": [
+      "show"
+    ],
+    "contract_type": "other",
+    "couple": null,
+    "compensation": {
+      "amount_min": null,
+      "amount_max": null,
+      "currency": "USD",
+      "period": "month",
+      "usd_month_base": 0.0
+    },
+    "benefits": {
+      "housing": false,
+      "flights": false,
+      "meals": false,
+      "visa_sponsored": false,
+      "visa_type": ""
+    },
+    "total_value_score": 0.0,
+    "badges": [],
+    "dates": {
+      "start": "",
+      "duration_months": null,
+      "deadline": ""
+    },
+    "requirements": {
+      "height": "",
+      "age": "",
+      "languages": [],
+      "experience": ""
+    },
+    "contacts": {
+      "website": "https://www.princesscruisesentertainment.com/careers/dancers",
+      "email": "",
+      "phone": "",
+      "social": "",
+      "director": ""
+    },
+    "red_flags": [],
+    "source_language": "en",
+    "sources": [
+      {
+        "name": "Princess Cruises Entertainment",
+        "url": "https://www.princesscruisesentertainment.com/careers/dancers"
+      }
+    ],
+    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
   },
   {
     "id": "1a9707d7e7700b",
@@ -4035,7 +5493,7 @@
       "experience": ""
     },
     "contacts": {
-      "website": "https://www.rwsglobal.com/cdn-cgi/l/email-protection#99e9f1f0eaf1f0f7fed9ebeeeafef5f6fbf8f5b7faf6f4",
+      "website": "https://www.rwsglobal.com/cdn-cgi/l/email-protection#57273f3e243f3e393017252024303b3835363b7934383a",
       "email": "",
       "phone": "",
       "social": "",
@@ -4046,10 +5504,203 @@
     "sources": [
       {
         "name": "RWS Entertainment Group",
-        "url": "https://www.rwsglobal.com/cdn-cgi/l/email-protection#99e9f1f0eaf1f0f7fed9ebeeeafef5f6fbf8f5b7faf6f4"
+        "url": "https://www.rwsglobal.com/cdn-cgi/l/email-protection#57273f3e243f3e393017252024303b3835363b7934383a"
       }
     ],
-    "scraped_at": "2026-12-25T18:32:17.656541+00:00"
+    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+  },
+  {
+    "id": "cf9e66c26fda45",
+    "is_demo": false,
+    "title": {
+      "en": "About Lime Close About Lime Open About Lime About us Our team Testimonials FAQs Blog Info Hub Jobs Close Jobs",
+      "ru": "About Lime Close About Lime Open About Lime About us Our team Testimonials FAQs Blog Info Hub Jobs Close Jobs"
+    },
+    "employer": "Lime Entertainment Auditions",
+    "employer_canonical": "lime_entertainment_auditions",
+    "location": {
+      "country": "",
+      "city": "",
+      "region": "cruise_global"
+    },
+    "genres": [
+      "show"
+    ],
+    "contract_type": "cruise",
+    "couple": null,
+    "compensation": {
+      "amount_min": null,
+      "amount_max": null,
+      "currency": "USD",
+      "period": "month",
+      "usd_month_base": 0.0
+    },
+    "benefits": {
+      "housing": false,
+      "flights": false,
+      "meals": false,
+      "visa_sponsored": false,
+      "visa_type": ""
+    },
+    "total_value_score": 0.0,
+    "badges": [],
+    "dates": {
+      "start": "",
+      "duration_months": null,
+      "deadline": ""
+    },
+    "requirements": {
+      "height": "",
+      "age": "",
+      "languages": [],
+      "experience": ""
+    },
+    "contacts": {
+      "website": "https://lime.inc/",
+      "email": "",
+      "phone": "",
+      "social": "",
+      "director": ""
+    },
+    "red_flags": [],
+    "source_language": "en",
+    "sources": [
+      {
+        "name": "Lime Entertainment Auditions",
+        "url": "https://lime.inc/"
+      },
+      {
+        "name": "Lime Entertainment Auditions",
+        "url": "https://lime.inc/about-us/"
+      }
+    ],
+    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+  },
+  {
+    "id": "60206e29877d55",
+    "is_demo": false,
+    "title": {
+      "en": "Jobs Close Jobs Open Jobs Musicians Dancers Singers Headliners Comics Tech / DJs / Hosts",
+      "ru": "Jobs Close Jobs Open Jobs Musicians Dancers Singers Headliners Comics Tech / DJs / Hosts"
+    },
+    "employer": "Lime Entertainment Auditions",
+    "employer_canonical": "lime_entertainment_auditions",
+    "location": {
+      "country": "",
+      "city": "",
+      "region": "cruise_global"
+    },
+    "genres": [
+      "show"
+    ],
+    "contract_type": "cruise",
+    "couple": null,
+    "compensation": {
+      "amount_min": null,
+      "amount_max": null,
+      "currency": "USD",
+      "period": "month",
+      "usd_month_base": 0.0
+    },
+    "benefits": {
+      "housing": false,
+      "flights": false,
+      "meals": false,
+      "visa_sponsored": false,
+      "visa_type": ""
+    },
+    "total_value_score": 0.0,
+    "badges": [],
+    "dates": {
+      "start": "",
+      "duration_months": null,
+      "deadline": ""
+    },
+    "requirements": {
+      "height": "",
+      "age": "",
+      "languages": [],
+      "experience": ""
+    },
+    "contacts": {
+      "website": "https://lime.inc/performers/cruise-jobs/",
+      "email": "",
+      "phone": "",
+      "social": "",
+      "director": ""
+    },
+    "red_flags": [],
+    "source_language": "en",
+    "sources": [
+      {
+        "name": "Lime Entertainment Auditions",
+        "url": "https://lime.inc/performers/cruise-jobs/"
+      }
+    ],
+    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+  },
+  {
+    "id": "20650db8fe42a7",
+    "is_demo": false,
+    "title": {
+      "en": "Musicians Dancers Singers Headliners Comics Tech / DJs / Hosts",
+      "ru": "Musicians Dancers Singers Headliners Comics Tech / DJs / Hosts"
+    },
+    "employer": "Lime Entertainment Auditions",
+    "employer_canonical": "lime_entertainment_auditions",
+    "location": {
+      "country": "",
+      "city": "",
+      "region": "cruise_global"
+    },
+    "genres": [
+      "show"
+    ],
+    "contract_type": "cruise",
+    "couple": null,
+    "compensation": {
+      "amount_min": null,
+      "amount_max": null,
+      "currency": "USD",
+      "period": "month",
+      "usd_month_base": 0.0
+    },
+    "benefits": {
+      "housing": false,
+      "flights": false,
+      "meals": false,
+      "visa_sponsored": false,
+      "visa_type": ""
+    },
+    "total_value_score": 0.0,
+    "badges": [],
+    "dates": {
+      "start": "",
+      "duration_months": null,
+      "deadline": ""
+    },
+    "requirements": {
+      "height": "",
+      "age": "",
+      "languages": [],
+      "experience": ""
+    },
+    "contacts": {
+      "website": "https://lime.inc/performers/music/",
+      "email": "",
+      "phone": "",
+      "social": "",
+      "director": ""
+    },
+    "red_flags": [],
+    "source_language": "en",
+    "sources": [
+      {
+        "name": "Lime Entertainment Auditions",
+        "url": "https://lime.inc/performers/music/"
+      }
+    ],
+    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
   },
   {
     "id": "c585d72daceabe",
@@ -4114,7 +5765,7 @@
         "url": "https://join.disneycareers.com/global/en/united-states-and-canada"
       }
     ],
-    "scraped_at": "2026-12-25T18:32:17.656541+00:00"
+    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
   },
   {
     "id": "800da765c3297f",
@@ -4179,7 +5830,7 @@
         "url": "https://join.disneycareers.com/global/en/united-states-and-canada"
       }
     ],
-    "scraped_at": "2026-12-25T18:32:17.656541+00:00"
+    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
   },
   {
     "id": "f4301b0581af46",
@@ -4246,7 +5897,7 @@
         "url": "https://casting.cirquedusoleil.com/disciplines/dancers"
       }
     ],
-    "scraped_at": "2026-12-25T18:32:17.656541+00:00"
+    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
   },
   {
     "id": "fed9c19e49a62d",
@@ -4311,7 +5962,7 @@
         "url": "https://casting.cirquedusoleil.com/apply"
       }
     ],
-    "scraped_at": "2026-12-25T18:32:17.656541+00:00"
+    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
   },
   {
     "id": "6365fc89ae0ea5",
@@ -4376,7 +6027,7 @@
         "url": "https://casting.cirquedusoleil.com/apply/video-demo/athletes"
       }
     ],
-    "scraped_at": "2026-12-25T18:32:17.656541+00:00"
+    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
   },
   {
     "id": "c30c47cda0b615",
@@ -4441,7 +6092,7 @@
         "url": "https://casting.cirquedusoleil.com/disciplines/clowns-physical-actors"
       }
     ],
-    "scraped_at": "2026-12-25T18:32:17.656541+00:00"
+    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
   },
   {
     "id": "6403d57eef8595",
@@ -4506,7 +6157,7 @@
         "url": "https://casting.cirquedusoleil.com/disciplines/clowns-physical-actors"
       }
     ],
-    "scraped_at": "2026-12-25T18:32:17.656541+00:00"
+    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
   },
   {
     "id": "151e6bd42cdd2e",
@@ -4571,7 +6222,7 @@
         "url": "https://casting.cirquedusoleil.com/disciplines/clowns-physical-actors"
       }
     ],
-    "scraped_at": "2026-12-25T18:32:17.656541+00:00"
+    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
   },
   {
     "id": "52a18d166b1a93",
@@ -4636,7 +6287,7 @@
         "url": "https://casting.cirquedusoleil.com/#skipNav-main"
       }
     ],
-    "scraped_at": "2026-12-25T18:32:17.656541+00:00"
+    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
   },
   {
     "id": "d7dbb76c611860",
@@ -4699,7 +6350,7 @@
         "url": "https://www.danceplug.com/list/audition"
       }
     ],
-    "scraped_at": "2026-12-25T18:32:17.656541+00:00"
+    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
   },
   {
     "id": "8a9e45d8841b3c",
@@ -4764,7 +6415,7 @@
         "url": "https://www.danceplug.com/audition/counterpointe14-new-york-2026-12-25"
       }
     ],
-    "scraped_at": "2026-12-25T18:32:17.656541+00:00"
+    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
   },
   {
     "id": "3228db30967828",
@@ -4827,7 +6478,7 @@
         "url": "https://www.danceplug.com/auditions"
       }
     ],
-    "scraped_at": "2026-12-25T18:32:17.656541+00:00"
+    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
   },
   {
     "id": "66b818e10c7c4c",
@@ -4890,7 +6541,7 @@
         "url": "https://www.danceplug.com/auditions"
       }
     ],
-    "scraped_at": "2026-12-25T18:32:17.656541+00:00"
+    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
   },
   {
     "id": "dadb066edd78dc",
@@ -4955,7 +6606,7 @@
         "url": "https://www.danceplug.com/audition/counterpointe14-new-york-2026-12-25"
       }
     ],
-    "scraped_at": "2026-12-25T18:32:17.656541+00:00"
+    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
   },
   {
     "id": "3bc3c066148c4f",
@@ -5018,7 +6669,7 @@
         "url": "https://www.danceplug.com/audition/the-junior-ballet-project-brussels"
       }
     ],
-    "scraped_at": "2026-12-25T18:32:17.656541+00:00"
+    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
   },
   {
     "id": "a9bc9750f8701f",
@@ -5081,7 +6732,7 @@
         "url": "https://www.danceplug.com/audition/lewis-bright-new-york"
       }
     ],
-    "scraped_at": "2026-12-25T18:32:17.656541+00:00"
+    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
   },
   {
     "id": "902f59801adf76",
@@ -5144,7 +6795,7 @@
         "url": "https://www.danceplug.com/audition/over-water-choreographer-new-york-2026-12-27"
       }
     ],
-    "scraped_at": "2026-12-25T18:32:17.656541+00:00"
+    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
   },
   {
     "id": "9cb4803ea7d6dd",
@@ -5207,7 +6858,7 @@
         "url": "https://www.danceplug.com/audition/russian-masters-ballet-summer-intensives-madrid-2026-12-27"
       }
     ],
-    "scraped_at": "2026-12-25T18:32:17.656541+00:00"
+    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
   },
   {
     "id": "5d69df1bb7d22b",
@@ -5270,7 +6921,7 @@
         "url": "https://www.danceplug.com/audition/hani-dance-luxembourg-2026-12-28"
       }
     ],
-    "scraped_at": "2026-12-25T18:32:17.656541+00:00"
+    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
   },
   {
     "id": "b3a77bf74906c3",
@@ -5333,7 +6984,7 @@
         "url": "https://www.danceplug.com/audition/nuisis-zobop-porto-2026-12-28"
       }
     ],
-    "scraped_at": "2026-12-25T18:32:17.656541+00:00"
+    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
   },
   {
     "id": "d27391f92b7da1",
@@ -5396,7 +7047,7 @@
         "url": "https://www.danceplug.com/audition/boulder-ballet-council-bluffs-2026-12-28"
       }
     ],
-    "scraped_at": "2026-12-25T18:32:17.656541+00:00"
+    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
   },
   {
     "id": "3427c1971e61dd",
@@ -5461,7 +7112,7 @@
         "url": "https://www.danceplug.com/auditions#main-content"
       }
     ],
-    "scraped_at": "2026-12-25T18:32:17.656541+00:00"
+    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
   },
   {
     "id": "b454416996092e",
@@ -5524,7 +7175,7 @@
         "url": "https://www.danceplug.com/pricing#price-options"
       }
     ],
-    "scraped_at": "2026-12-25T18:32:17.656541+00:00"
+    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
   },
   {
     "id": "ab20a2805c3610",
@@ -5588,27 +7239,27 @@
         "url": "https://www.danceplug.com/auditions/choreography"
       }
     ],
-    "scraped_at": "2026-12-25T18:32:17.656541+00:00"
+    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
   },
   {
-    "id": "38a27b37b39222",
+    "id": "ff771e209d61c6",
     "is_demo": false,
     "title": {
-      "en": "Schools / Programs Dance Auditions & Casting Calls | DancePlug Industry Schools / Programs Dance Auditions & C",
-      "ru": "Schools / Programs Dance Auditions & Casting Calls | DancePlug Industry Schools / Programs Dance Auditions & C"
+      "en": "Sign In Sign Up Entertainment Hire Entertainment Jobs Jobs, Gigs & Auditions Live Bands Tribute Bands Tribute",
+      "ru": "Sign In Sign Up Entertainment Hire Entertainment Jobs Jobs, Gigs & Auditions Live Bands Tribute Bands Tribute"
     },
-    "employer": "DancePlug Auditions",
-    "employer_canonical": "danceplug_auditions",
+    "employer": "Entertainers Worldwide Cruise",
+    "employer_canonical": "entertainers_worldwide_cruise",
     "location": {
       "country": "",
       "city": "",
-      "region": "other"
+      "region": "cruise_global"
     },
     "genres": [
-      "classical",
-      "hiphop"
+      "show",
+      "acro"
     ],
-    "contract_type": "other",
+    "contract_type": "cruise",
     "couple": null,
     "compensation": {
       "amount_min": null,
@@ -5638,7 +7289,7 @@
       "experience": ""
     },
     "contacts": {
-      "website": "https://www.danceplug.com/auditions/schools-programs",
+      "website": "https://www.entertainersworldwidejobs.com/",
       "email": "",
       "phone": "",
       "social": "",
@@ -5648,11 +7299,541 @@
     "source_language": "en",
     "sources": [
       {
-        "name": "DancePlug Auditions",
-        "url": "https://www.danceplug.com/auditions/schools-programs"
+        "name": "Entertainers Worldwide Cruise",
+        "url": "https://www.entertainersworldwidejobs.com/"
       }
     ],
-    "scraped_at": "2026-12-25T18:32:17.656541+00:00"
+    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+  },
+  {
+    "id": "f8e7b5d7d2d61e",
+    "is_demo": false,
+    "title": {
+      "en": "Jobs, Gigs & Auditions Live Bands Tribute Bands Tribute Acts Musicians Singers DJs Music Teachers Childrens En",
+      "ru": "Jobs, Gigs & Auditions Live Bands Tribute Bands Tribute Acts Musicians Singers DJs Music Teachers Childrens En"
+    },
+    "employer": "Entertainers Worldwide Cruise",
+    "employer_canonical": "entertainers_worldwide_cruise",
+    "location": {
+      "country": "",
+      "city": "",
+      "region": "other"
+    },
+    "genres": [
+      "show",
+      "acro"
+    ],
+    "contract_type": "show",
+    "couple": null,
+    "compensation": {
+      "amount_min": null,
+      "amount_max": null,
+      "currency": "USD",
+      "period": "month",
+      "usd_month_base": 0.0
+    },
+    "benefits": {
+      "housing": false,
+      "flights": false,
+      "meals": false,
+      "visa_sponsored": false,
+      "visa_type": ""
+    },
+    "total_value_score": 0.0,
+    "badges": [],
+    "dates": {
+      "start": "",
+      "duration_months": null,
+      "deadline": ""
+    },
+    "requirements": {
+      "height": "",
+      "age": "",
+      "languages": [],
+      "experience": ""
+    },
+    "contacts": {
+      "website": "https://www.entertainersworldwidejobs.com/dancer-jobs/cruise-ship",
+      "email": "",
+      "phone": "",
+      "social": "",
+      "director": ""
+    },
+    "red_flags": [],
+    "source_language": "en",
+    "sources": [
+      {
+        "name": "Entertainers Worldwide Cruise",
+        "url": "https://www.entertainersworldwidejobs.com/dancer-jobs/cruise-ship"
+      }
+    ],
+    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+  },
+  {
+    "id": "abc704c285039a",
+    "is_demo": false,
+    "title": {
+      "en": "Looking to get more gigs, entertainment jobs or auditions? Click on the relevant act type below to begin your",
+      "ru": "Looking to get more gigs, entertainment jobs or auditions? Click on the relevant act type below to begin your"
+    },
+    "employer": "Entertainers Worldwide Cruise",
+    "employer_canonical": "entertainers_worldwide_cruise",
+    "location": {
+      "country": "",
+      "city": "",
+      "region": "other"
+    },
+    "genres": [
+      "show",
+      "acro"
+    ],
+    "contract_type": "show",
+    "couple": null,
+    "compensation": {
+      "amount_min": null,
+      "amount_max": null,
+      "currency": "USD",
+      "period": "month",
+      "usd_month_base": 0.0
+    },
+    "benefits": {
+      "housing": false,
+      "flights": false,
+      "meals": false,
+      "visa_sponsored": false,
+      "visa_type": ""
+    },
+    "total_value_score": 0.0,
+    "badges": [],
+    "dates": {
+      "start": "",
+      "duration_months": null,
+      "deadline": ""
+    },
+    "requirements": {
+      "height": "",
+      "age": "",
+      "languages": [],
+      "experience": ""
+    },
+    "contacts": {
+      "website": "https://www.entertainersworldwidejobs.com/live-band-jobs",
+      "email": "",
+      "phone": "",
+      "social": "",
+      "director": ""
+    },
+    "red_flags": [],
+    "source_language": "en",
+    "sources": [
+      {
+        "name": "Entertainers Worldwide Cruise",
+        "url": "https://www.entertainersworldwidejobs.com/live-band-jobs"
+      }
+    ],
+    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+  },
+  {
+    "id": "b3eeef800e0981",
+    "is_demo": false,
+    "title": {
+      "en": "You Are Here: Auditions, Jobs & Gigs / Dancer Jobs / Cruise Ship 44 Dancer Cruise Ship Jobs, Gigs & Auditions",
+      "ru": "You Are Here: Auditions, Jobs & Gigs / Dancer Jobs / Cruise Ship 44 Dancer Cruise Ship Jobs, Gigs & Auditions"
+    },
+    "employer": "Entertainers Worldwide Cruise",
+    "employer_canonical": "entertainers_worldwide_cruise",
+    "location": {
+      "country": "",
+      "city": "",
+      "region": "cruise_global"
+    },
+    "genres": [
+      "show"
+    ],
+    "contract_type": "cruise",
+    "couple": null,
+    "compensation": {
+      "amount_min": null,
+      "amount_max": null,
+      "currency": "USD",
+      "period": "month",
+      "usd_month_base": 0.0
+    },
+    "benefits": {
+      "housing": false,
+      "flights": false,
+      "meals": false,
+      "visa_sponsored": false,
+      "visa_type": ""
+    },
+    "total_value_score": 0.0,
+    "badges": [],
+    "dates": {
+      "start": "",
+      "duration_months": null,
+      "deadline": ""
+    },
+    "requirements": {
+      "height": "",
+      "age": "",
+      "languages": [],
+      "experience": ""
+    },
+    "contacts": {
+      "website": "https://www.entertainersworldwidejobs.com/",
+      "email": "",
+      "phone": "",
+      "social": "",
+      "director": ""
+    },
+    "red_flags": [],
+    "source_language": "en",
+    "sources": [
+      {
+        "name": "Entertainers Worldwide Cruise",
+        "url": "https://www.entertainersworldwidejobs.com/"
+      }
+    ],
+    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+  },
+  {
+    "id": "8f910835a69ed6",
+    "is_demo": false,
+    "title": {
+      "en": "Live Bands Acoustic Bands African Bands Barn Dance & Ceilidh Bands Big Bands & Orchestras Blues Bands Bollywoo",
+      "ru": "Live Bands Acoustic Bands African Bands Barn Dance & Ceilidh Bands Big Bands & Orchestras Blues Bands Bollywoo"
+    },
+    "employer": "Entertainers Worldwide Cruise",
+    "employer_canonical": "entertainers_worldwide_cruise",
+    "location": {
+      "country": "",
+      "city": "",
+      "region": "other"
+    },
+    "genres": [
+      "latin",
+      "classical",
+      "jazz",
+      "hiphop",
+      "show"
+    ],
+    "contract_type": "show",
+    "couple": null,
+    "compensation": {
+      "amount_min": null,
+      "amount_max": null,
+      "currency": "USD",
+      "period": "month",
+      "usd_month_base": 0.0
+    },
+    "benefits": {
+      "housing": false,
+      "flights": false,
+      "meals": false,
+      "visa_sponsored": false,
+      "visa_type": ""
+    },
+    "total_value_score": 0.0,
+    "badges": [],
+    "dates": {
+      "start": "",
+      "duration_months": null,
+      "deadline": ""
+    },
+    "requirements": {
+      "height": "",
+      "age": "",
+      "languages": [],
+      "experience": ""
+    },
+    "contacts": {
+      "website": "https://www.entertainersworldwidejobs.com/dancer-jobs/cruise-ship",
+      "email": "",
+      "phone": "",
+      "social": "",
+      "director": ""
+    },
+    "red_flags": [],
+    "source_language": "en",
+    "sources": [
+      {
+        "name": "Entertainers Worldwide Cruise",
+        "url": "https://www.entertainersworldwidejobs.com/dancer-jobs/cruise-ship"
+      }
+    ],
+    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+  },
+  {
+    "id": "b1c320acaa4429",
+    "is_demo": false,
+    "title": {
+      "en": "Entertainers Worldwide Jobs | World's #1 Performer Jobs Site 1,120 Performer Jobs, Gigs & Auditions Local | Wo",
+      "ru": "Entertainers Worldwide Jobs | World's #1 Performer Jobs Site 1,120 Performer Jobs, Gigs & Auditions Local | Wo"
+    },
+    "employer": "Entertainers Worldwide Cruise",
+    "employer_canonical": "entertainers_worldwide_cruise",
+    "location": {
+      "country": "",
+      "city": "",
+      "region": "cruise_global"
+    },
+    "genres": [
+      "latin",
+      "classical",
+      "jazz",
+      "hiphop",
+      "musical",
+      "show"
+    ],
+    "contract_type": "cruise",
+    "couple": null,
+    "compensation": {
+      "amount_min": null,
+      "amount_max": null,
+      "currency": "USD",
+      "period": "month",
+      "usd_month_base": 0.0
+    },
+    "benefits": {
+      "housing": false,
+      "flights": false,
+      "meals": false,
+      "visa_sponsored": false,
+      "visa_type": ""
+    },
+    "total_value_score": 0.0,
+    "badges": [],
+    "dates": {
+      "start": "",
+      "duration_months": null,
+      "deadline": ""
+    },
+    "requirements": {
+      "height": "",
+      "age": "",
+      "languages": [],
+      "experience": ""
+    },
+    "contacts": {
+      "website": "https://www.entertainersworldwidejobs.com/",
+      "email": "",
+      "phone": "",
+      "social": "",
+      "director": ""
+    },
+    "red_flags": [],
+    "source_language": "en",
+    "sources": [
+      {
+        "name": "Entertainers Worldwide Cruise",
+        "url": "https://www.entertainersworldwidejobs.com/"
+      }
+    ],
+    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+  },
+  {
+    "id": "8b6970b4770962",
+    "is_demo": false,
+    "title": {
+      "en": "Live Band Jobs, Gigs & Auditions | Entertainers Worldwide Jobs 1,120 Performer Jobs, Gigs & Auditions Local |",
+      "ru": "Live Band Jobs, Gigs & Auditions | Entertainers Worldwide Jobs 1,120 Performer Jobs, Gigs & Auditions Local |"
+    },
+    "employer": "Entertainers Worldwide Cruise",
+    "employer_canonical": "entertainers_worldwide_cruise",
+    "location": {
+      "country": "",
+      "city": "",
+      "region": "cruise_global"
+    },
+    "genres": [
+      "latin",
+      "classical",
+      "jazz",
+      "hiphop",
+      "musical",
+      "show"
+    ],
+    "contract_type": "cruise",
+    "couple": null,
+    "compensation": {
+      "amount_min": null,
+      "amount_max": null,
+      "currency": "USD",
+      "period": "month",
+      "usd_month_base": 0.0
+    },
+    "benefits": {
+      "housing": false,
+      "flights": false,
+      "meals": false,
+      "visa_sponsored": false,
+      "visa_type": ""
+    },
+    "total_value_score": 0.0,
+    "badges": [],
+    "dates": {
+      "start": "",
+      "duration_months": null,
+      "deadline": ""
+    },
+    "requirements": {
+      "height": "",
+      "age": "",
+      "languages": [],
+      "experience": ""
+    },
+    "contacts": {
+      "website": "https://www.entertainersworldwidejobs.com/live-band-jobs",
+      "email": "",
+      "phone": "",
+      "social": "",
+      "director": ""
+    },
+    "red_flags": [],
+    "source_language": "en",
+    "sources": [
+      {
+        "name": "Entertainers Worldwide Cruise",
+        "url": "https://www.entertainersworldwidejobs.com/live-band-jobs"
+      }
+    ],
+    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+  },
+  {
+    "id": "78d8a7419cbad6",
+    "is_demo": false,
+    "title": {
+      "en": "Tribute Band Jobs, Gigs & Auditions | Entertainers Worldwide Jobs 1,120 Performer Jobs, Gigs & Auditions Local",
+      "ru": "Tribute Band Jobs, Gigs & Auditions | Entertainers Worldwide Jobs 1,120 Performer Jobs, Gigs & Auditions Local"
+    },
+    "employer": "Entertainers Worldwide Cruise",
+    "employer_canonical": "entertainers_worldwide_cruise",
+    "location": {
+      "country": "",
+      "city": "",
+      "region": "cruise_global"
+    },
+    "genres": [
+      "latin",
+      "classical",
+      "jazz",
+      "hiphop",
+      "musical",
+      "show"
+    ],
+    "contract_type": "cruise",
+    "couple": null,
+    "compensation": {
+      "amount_min": null,
+      "amount_max": null,
+      "currency": "USD",
+      "period": "month",
+      "usd_month_base": 0.0
+    },
+    "benefits": {
+      "housing": false,
+      "flights": false,
+      "meals": false,
+      "visa_sponsored": false,
+      "visa_type": ""
+    },
+    "total_value_score": 0.0,
+    "badges": [],
+    "dates": {
+      "start": "",
+      "duration_months": null,
+      "deadline": ""
+    },
+    "requirements": {
+      "height": "",
+      "age": "",
+      "languages": [],
+      "experience": ""
+    },
+    "contacts": {
+      "website": "https://www.entertainersworldwidejobs.com/tribute-band-jobs",
+      "email": "",
+      "phone": "",
+      "social": "",
+      "director": ""
+    },
+    "red_flags": [],
+    "source_language": "en",
+    "sources": [
+      {
+        "name": "Entertainers Worldwide Cruise",
+        "url": "https://www.entertainersworldwidejobs.com/tribute-band-jobs"
+      }
+    ],
+    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+  },
+  {
+    "id": "722d3787699e4e",
+    "is_demo": false,
+    "title": {
+      "en": "Tribute Act Jobs, Gigs & Auditions | Entertainers Worldwide Jobs 1,120 Performer Jobs, Gigs & Auditions Local",
+      "ru": "Tribute Act Jobs, Gigs & Auditions | Entertainers Worldwide Jobs 1,120 Performer Jobs, Gigs & Auditions Local"
+    },
+    "employer": "Entertainers Worldwide Cruise",
+    "employer_canonical": "entertainers_worldwide_cruise",
+    "location": {
+      "country": "",
+      "city": "",
+      "region": "cruise_global"
+    },
+    "genres": [
+      "latin",
+      "classical",
+      "jazz",
+      "hiphop",
+      "musical",
+      "show"
+    ],
+    "contract_type": "cruise",
+    "couple": null,
+    "compensation": {
+      "amount_min": null,
+      "amount_max": null,
+      "currency": "USD",
+      "period": "month",
+      "usd_month_base": 0.0
+    },
+    "benefits": {
+      "housing": false,
+      "flights": false,
+      "meals": false,
+      "visa_sponsored": false,
+      "visa_type": ""
+    },
+    "total_value_score": 0.0,
+    "badges": [],
+    "dates": {
+      "start": "",
+      "duration_months": null,
+      "deadline": ""
+    },
+    "requirements": {
+      "height": "",
+      "age": "",
+      "languages": [],
+      "experience": ""
+    },
+    "contacts": {
+      "website": "https://www.entertainersworldwidejobs.com/tribute-act-jobs",
+      "email": "",
+      "phone": "",
+      "social": "",
+      "director": ""
+    },
+    "red_flags": [],
+    "source_language": "en",
+    "sources": [
+      {
+        "name": "Entertainers Worldwide Cruise",
+        "url": "https://www.entertainersworldwidejobs.com/tribute-act-jobs"
+      }
+    ],
+    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
   },
   {
     "id": "fb5adc7ec5d70a",
@@ -5715,7 +7896,7 @@
         "url": "https://dancingopportunities.com/national-choreographic-centre-ballet-biarritz-female-and-male-dancers/"
       }
     ],
-    "scraped_at": "2026-12-25T18:32:17.656541+00:00"
+    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
   },
   {
     "id": "d87dae694fc33e",
@@ -5779,7 +7960,7 @@
         "url": "https://dancingopportunities.com/audition-notice-richmond-ballet/"
       }
     ],
-    "scraped_at": "2026-12-25T18:32:17.656541+00:00"
+    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
   },
   {
     "id": "dca7b294ed1591",
@@ -5844,7 +8025,7 @@
         "url": "https://dancingopportunities.com/workshop-audition-call-out-ulfah-the-performance-of-warmth-rendez-vous-dance-artistic-director-mathieu-geffre/"
       }
     ],
-    "scraped_at": "2026-12-25T18:32:17.656541+00:00"
+    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
   },
   {
     "id": "060e52d8745f0e",
@@ -5907,7 +8088,7 @@
         "url": "https://www.facebook.com/DancingOpportunities/"
       }
     ],
-    "scraped_at": "2026-12-25T18:32:17.656541+00:00"
+    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
   },
   {
     "id": "aaa9a321a81c5e",
@@ -5970,7 +8151,7 @@
         "url": "https://dancingopportunities.com/"
       }
     ],
-    "scraped_at": "2026-12-25T18:32:17.656541+00:00"
+    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
   },
   {
     "id": "687d234d8daa79",
@@ -6033,7 +8214,70 @@
         "url": "https://dancingopportunities.com/opportunities/"
       }
     ],
-    "scraped_at": "2026-12-25T18:32:17.656541+00:00"
+    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+  },
+  {
+    "id": "2df1851184d262",
+    "is_demo": false,
+    "title": {
+      "en": "All Auditions Dance Jobs Open Calls Intensives",
+      "ru": "All Auditions Dance Jobs Open Calls Intensives"
+    },
+    "employer": "Dancing Opportunities Web",
+    "employer_canonical": "dancing_opportunities_web",
+    "location": {
+      "country": "",
+      "city": "",
+      "region": "other"
+    },
+    "genres": [
+      "show"
+    ],
+    "contract_type": "other",
+    "couple": null,
+    "compensation": {
+      "amount_min": null,
+      "amount_max": null,
+      "currency": "USD",
+      "period": "month",
+      "usd_month_base": 0.0
+    },
+    "benefits": {
+      "housing": false,
+      "flights": false,
+      "meals": false,
+      "visa_sponsored": false,
+      "visa_type": ""
+    },
+    "total_value_score": 0.0,
+    "badges": [],
+    "dates": {
+      "start": "",
+      "duration_months": null,
+      "deadline": ""
+    },
+    "requirements": {
+      "height": "",
+      "age": "",
+      "languages": [],
+      "experience": ""
+    },
+    "contacts": {
+      "website": "https://dancingopportunities.com/",
+      "email": "",
+      "phone": "",
+      "social": "",
+      "director": ""
+    },
+    "red_flags": [],
+    "source_language": "en",
+    "sources": [
+      {
+        "name": "Dancing Opportunities Web",
+        "url": "https://dancingopportunities.com/"
+      }
+    ],
+    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
   },
   {
     "id": "108a3008fa5293",
@@ -6082,7 +8326,7 @@
       "experience": ""
     },
     "contacts": {
-      "website": "https://dancingopportunities.com/unusual-symptoms-theater-bremen-audition-2027-2028/",
+      "website": "https://dancingopportunities.com/",
       "email": "",
       "phone": "",
       "social": "",
@@ -6093,20 +8337,336 @@
     "sources": [
       {
         "name": "Dancing Opportunities Web",
-        "url": "https://dancingopportunities.com/unusual-symptoms-theater-bremen-audition-2027-2028/"
+        "url": "https://dancingopportunities.com/"
       }
     ],
-    "scraped_at": "2026-12-25T18:32:17.656541+00:00"
+    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
   },
   {
-    "id": "0bd78c948b255c",
+    "id": "3be805be8cc331",
     "is_demo": false,
     "title": {
-      "en": "Divadlo Štúdio tanca (DŠT) is seeking 3 contemporary dancers (1 Slovak performer and 2",
-      "ru": "Divadlo Štúdio tanca (DŠT) is seeking 3 contemporary dancers (1 Slovak performer and 2"
+      "en": "Tutu Toe Dance Academy is seeking a ballet teacher with experience independently teaching children",
+      "ru": "Tutu Toe Dance Academy is seeking a ballet teacher with experience independently teaching children"
     },
     "employer": "Dancing Opportunities Web",
     "employer_canonical": "dancing_opportunities_web",
+    "location": {
+      "country": "",
+      "city": "",
+      "region": "other"
+    },
+    "genres": [
+      "classical"
+    ],
+    "contract_type": "other",
+    "couple": null,
+    "compensation": {
+      "amount_min": null,
+      "amount_max": null,
+      "currency": "USD",
+      "period": "month",
+      "usd_month_base": 0.0
+    },
+    "benefits": {
+      "housing": false,
+      "flights": false,
+      "meals": false,
+      "visa_sponsored": false,
+      "visa_type": ""
+    },
+    "total_value_score": 0.0,
+    "badges": [],
+    "dates": {
+      "start": "",
+      "duration_months": null,
+      "deadline": ""
+    },
+    "requirements": {
+      "height": "",
+      "age": "",
+      "languages": [],
+      "experience": ""
+    },
+    "contacts": {
+      "website": "https://dancingopportunities.com/",
+      "email": "",
+      "phone": "",
+      "social": "",
+      "director": ""
+    },
+    "red_flags": [],
+    "source_language": "en",
+    "sources": [
+      {
+        "name": "Dancing Opportunities Web",
+        "url": "https://dancingopportunities.com/"
+      }
+    ],
+    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+  },
+  {
+    "id": "7184cf89618315",
+    "is_demo": false,
+    "title": {
+      "en": "Auditions Contemporary Dance Ballet Just Female Dancers Just Male Dancers Most Popular",
+      "ru": "Auditions Contemporary Dance Ballet Just Female Dancers Just Male Dancers Most Popular"
+    },
+    "employer": "au-di-tions.com Global",
+    "employer_canonical": "au_di_tions_com_global",
+    "location": {
+      "country": "",
+      "city": "",
+      "region": "other"
+    },
+    "genres": [
+      "classical",
+      "contemporary"
+    ],
+    "contract_type": "other",
+    "couple": null,
+    "compensation": {
+      "amount_min": null,
+      "amount_max": null,
+      "currency": "USD",
+      "period": "month",
+      "usd_month_base": 0.0
+    },
+    "benefits": {
+      "housing": false,
+      "flights": false,
+      "meals": false,
+      "visa_sponsored": false,
+      "visa_type": ""
+    },
+    "total_value_score": 0.0,
+    "badges": [],
+    "dates": {
+      "start": "",
+      "duration_months": null,
+      "deadline": ""
+    },
+    "requirements": {
+      "height": "",
+      "age": "",
+      "languages": [],
+      "experience": ""
+    },
+    "contacts": {
+      "website": "https://au-di-tions.com/category/contemporary-dance/",
+      "email": "",
+      "phone": "",
+      "social": "",
+      "director": ""
+    },
+    "red_flags": [],
+    "source_language": "en",
+    "sources": [
+      {
+        "name": "au-di-tions.com Global",
+        "url": "https://au-di-tions.com/category/contemporary-dance/"
+      }
+    ],
+    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+  },
+  {
+    "id": "5df23be2084540",
+    "is_demo": false,
+    "title": {
+      "en": "Tanz Company Gervasi is Looking for Female and Male dancers – Workshop Audition",
+      "ru": "Tanz Company Gervasi is Looking for Female and Male dancers – Workshop Audition"
+    },
+    "employer": "au-di-tions.com Global",
+    "employer_canonical": "au_di_tions_com_global",
+    "location": {
+      "country": "",
+      "city": "",
+      "region": "other"
+    },
+    "genres": [
+      "show"
+    ],
+    "contract_type": "season",
+    "couple": null,
+    "compensation": {
+      "amount_min": null,
+      "amount_max": null,
+      "currency": "USD",
+      "period": "month",
+      "usd_month_base": 0.0
+    },
+    "benefits": {
+      "housing": false,
+      "flights": false,
+      "meals": false,
+      "visa_sponsored": false,
+      "visa_type": ""
+    },
+    "total_value_score": 0.0,
+    "badges": [],
+    "dates": {
+      "start": "",
+      "duration_months": null,
+      "deadline": ""
+    },
+    "requirements": {
+      "height": "",
+      "age": "",
+      "languages": [],
+      "experience": ""
+    },
+    "contacts": {
+      "website": "https://au-di-tions.com/tanz-company-gervasi-is-looking-for-female-and-male-dancers-workshop-audition/",
+      "email": "",
+      "phone": "",
+      "social": "",
+      "director": ""
+    },
+    "red_flags": [],
+    "source_language": "en",
+    "sources": [
+      {
+        "name": "au-di-tions.com Global",
+        "url": "https://au-di-tions.com/tanz-company-gervasi-is-looking-for-female-and-male-dancers-workshop-audition/"
+      }
+    ],
+    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+  },
+  {
+    "id": "b38b13e52b3518",
+    "is_demo": false,
+    "title": {
+      "en": "9-Month International Dance, Choreography & Somatic Performance Program",
+      "ru": "9-Month International Dance, Choreography & Somatic Performance Program"
+    },
+    "employer": "au-di-tions.com Global",
+    "employer_canonical": "au_di_tions_com_global",
+    "location": {
+      "country": "",
+      "city": "",
+      "region": "other"
+    },
+    "genres": [
+      "show"
+    ],
+    "contract_type": "other",
+    "couple": null,
+    "compensation": {
+      "amount_min": null,
+      "amount_max": null,
+      "currency": "USD",
+      "period": "month",
+      "usd_month_base": 0.0
+    },
+    "benefits": {
+      "housing": false,
+      "flights": false,
+      "meals": false,
+      "visa_sponsored": false,
+      "visa_type": ""
+    },
+    "total_value_score": 0.0,
+    "badges": [],
+    "dates": {
+      "start": "",
+      "duration_months": null,
+      "deadline": ""
+    },
+    "requirements": {
+      "height": "",
+      "age": "",
+      "languages": [],
+      "experience": ""
+    },
+    "contacts": {
+      "website": "https://au-di-tions.com/9-month-international-dance-choreography-somatic-performance-program/",
+      "email": "",
+      "phone": "",
+      "social": "",
+      "director": ""
+    },
+    "red_flags": [],
+    "source_language": "en",
+    "sources": [
+      {
+        "name": "au-di-tions.com Global",
+        "url": "https://au-di-tions.com/9-month-international-dance-choreography-somatic-performance-program/"
+      }
+    ],
+    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+  },
+  {
+    "id": "27b01bdca62cfe",
+    "is_demo": false,
+    "title": {
+      "en": "DART DSP AUDITION – 10-month professional dance program",
+      "ru": "DART DSP AUDITION – 10-month professional dance program"
+    },
+    "employer": "au-di-tions.com Global",
+    "employer_canonical": "au_di_tions_com_global",
+    "location": {
+      "country": "",
+      "city": "",
+      "region": "other"
+    },
+    "genres": [
+      "show"
+    ],
+    "contract_type": "other",
+    "couple": null,
+    "compensation": {
+      "amount_min": null,
+      "amount_max": null,
+      "currency": "USD",
+      "period": "month",
+      "usd_month_base": 0.0
+    },
+    "benefits": {
+      "housing": false,
+      "flights": false,
+      "meals": false,
+      "visa_sponsored": false,
+      "visa_type": ""
+    },
+    "total_value_score": 0.0,
+    "badges": [],
+    "dates": {
+      "start": "",
+      "duration_months": null,
+      "deadline": ""
+    },
+    "requirements": {
+      "height": "",
+      "age": "",
+      "languages": [],
+      "experience": ""
+    },
+    "contacts": {
+      "website": "https://au-di-tions.com/dart-dsp-audition-10-month-professional-dance-program/",
+      "email": "",
+      "phone": "",
+      "social": "",
+      "director": ""
+    },
+    "red_flags": [],
+    "source_language": "en",
+    "sources": [
+      {
+        "name": "au-di-tions.com Global",
+        "url": "https://au-di-tions.com/dart-dsp-audition-10-month-professional-dance-program/"
+      }
+    ],
+    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+  },
+  {
+    "id": "d26b1b3e4e45d9",
+    "is_demo": false,
+    "title": {
+      "en": "AUDITIONS | SPECIFIC Training Centre for Contemporary Dancers 27/28",
+      "ru": "AUDITIONS | SPECIFIC Training Centre for Contemporary Dancers 27/28"
+    },
+    "employer": "au-di-tions.com Global",
+    "employer_canonical": "au_di_tions_com_global",
     "location": {
       "country": "",
       "city": "",
@@ -6145,7 +8705,7 @@
       "experience": ""
     },
     "contacts": {
-      "website": "https://dancingopportunities.com/audition-notice-divadlo-studio-tanca-dst/",
+      "website": "https://au-di-tions.com/auditions-specific-by-loris-petrillo/",
       "email": "",
       "phone": "",
       "social": "",
@@ -6155,325 +8715,10 @@
     "source_language": "en",
     "sources": [
       {
-        "name": "Dancing Opportunities Web",
-        "url": "https://dancingopportunities.com/audition-notice-divadlo-studio-tanca-dst/"
+        "name": "au-di-tions.com Global",
+        "url": "https://au-di-tions.com/auditions-specific-by-loris-petrillo/"
       }
     ],
-    "scraped_at": "2026-12-25T18:32:17.656541+00:00"
-  },
-  {
-    "id": "7a2ee397a839b8",
-    "is_demo": false,
-    "title": {
-      "en": "Looking for a FEMALE, global majority identifying dance artist to join Company SHE as Company",
-      "ru": "Looking for a FEMALE, global majority identifying dance artist to join Company SHE as Company"
-    },
-    "employer": "Dancing Opportunities Web",
-    "employer_canonical": "dancing_opportunities_web",
-    "location": {
-      "country": "",
-      "city": "",
-      "region": "other"
-    },
-    "genres": [
-      "show"
-    ],
-    "contract_type": "season",
-    "couple": null,
-    "compensation": {
-      "amount_min": null,
-      "amount_max": null,
-      "currency": "USD",
-      "period": "month",
-      "usd_month_base": 0.0
-    },
-    "benefits": {
-      "housing": false,
-      "flights": false,
-      "meals": false,
-      "visa_sponsored": false,
-      "visa_type": ""
-    },
-    "total_value_score": 0.0,
-    "badges": [],
-    "dates": {
-      "start": "",
-      "duration_months": null,
-      "deadline": ""
-    },
-    "requirements": {
-      "height": "",
-      "age": "",
-      "languages": [],
-      "experience": ""
-    },
-    "contacts": {
-      "website": "https://dancingopportunities.com/open-call-female-global-majority-dancer/",
-      "email": "",
-      "phone": "",
-      "social": "",
-      "director": ""
-    },
-    "red_flags": [],
-    "source_language": "en",
-    "sources": [
-      {
-        "name": "Dancing Opportunities Web",
-        "url": "https://dancingopportunities.com/open-call-female-global-majority-dancer/"
-      }
-    ],
-    "scraped_at": "2026-12-25T18:32:17.656541+00:00"
-  },
-  {
-    "id": "8407e8bb43d28b",
-    "is_demo": false,
-    "title": {
-      "en": "CCN – Ballet Biarritz is seeking highly skilled and versatile female and male dance artists with",
-      "ru": "CCN – Ballet Biarritz is seeking highly skilled and versatile female and male dance artists with"
-    },
-    "employer": "Dancing Opportunities Web",
-    "employer_canonical": "dancing_opportunities_web",
-    "location": {
-      "country": "",
-      "city": "",
-      "region": "other"
-    },
-    "genres": [
-      "classical"
-    ],
-    "contract_type": "other",
-    "couple": null,
-    "compensation": {
-      "amount_min": null,
-      "amount_max": null,
-      "currency": "USD",
-      "period": "month",
-      "usd_month_base": 0.0
-    },
-    "benefits": {
-      "housing": false,
-      "flights": false,
-      "meals": false,
-      "visa_sponsored": false,
-      "visa_type": ""
-    },
-    "total_value_score": 0.0,
-    "badges": [],
-    "dates": {
-      "start": "",
-      "duration_months": null,
-      "deadline": ""
-    },
-    "requirements": {
-      "height": "",
-      "age": "",
-      "languages": [],
-      "experience": ""
-    },
-    "contacts": {
-      "website": "https://dancingopportunities.com/national-choreographic-centre-ballet-biarritz-female-and-male-dancers/",
-      "email": "",
-      "phone": "",
-      "social": "",
-      "director": ""
-    },
-    "red_flags": [],
-    "source_language": "en",
-    "sources": [
-      {
-        "name": "Dancing Opportunities Web",
-        "url": "https://dancingopportunities.com/national-choreographic-centre-ballet-biarritz-female-and-male-dancers/"
-      }
-    ],
-    "scraped_at": "2026-12-25T18:32:17.656541+00:00"
-  },
-  {
-    "id": "308509fe839e8d",
-    "is_demo": false,
-    "title": {
-      "en": "Tether Dance Project are looking for dancers",
-      "ru": "Tether Dance Project are looking for dancers"
-    },
-    "employer": "Dancing Opportunities Web",
-    "employer_canonical": "dancing_opportunities_web",
-    "location": {
-      "country": "",
-      "city": "",
-      "region": "other"
-    },
-    "genres": [
-      "show"
-    ],
-    "contract_type": "other",
-    "couple": null,
-    "compensation": {
-      "amount_min": null,
-      "amount_max": null,
-      "currency": "USD",
-      "period": "month",
-      "usd_month_base": 0.0
-    },
-    "benefits": {
-      "housing": false,
-      "flights": false,
-      "meals": false,
-      "visa_sponsored": false,
-      "visa_type": ""
-    },
-    "total_value_score": 0.0,
-    "badges": [],
-    "dates": {
-      "start": "",
-      "duration_months": null,
-      "deadline": ""
-    },
-    "requirements": {
-      "height": "",
-      "age": "",
-      "languages": [],
-      "experience": ""
-    },
-    "contacts": {
-      "website": "https://dancingopportunities.com/open-call-audition-for-tether-dance-project/",
-      "email": "",
-      "phone": "",
-      "social": "",
-      "director": ""
-    },
-    "red_flags": [],
-    "source_language": "en",
-    "sources": [
-      {
-        "name": "Dancing Opportunities Web",
-        "url": "https://dancingopportunities.com/open-call-audition-for-tether-dance-project/"
-      }
-    ],
-    "scraped_at": "2026-12-25T18:32:17.656541+00:00"
-  },
-  {
-    "id": "03af8f09cae581",
-    "is_demo": false,
-    "title": {
-      "en": "Ballet d’Jerri is the national dance company of Jersey, Channel Islands",
-      "ru": "Ballet d’Jerri is the national dance company of Jersey, Channel Islands"
-    },
-    "employer": "Dancing Opportunities Web",
-    "employer_canonical": "dancing_opportunities_web",
-    "location": {
-      "country": "",
-      "city": "",
-      "region": "other"
-    },
-    "genres": [
-      "classical"
-    ],
-    "contract_type": "season",
-    "couple": null,
-    "compensation": {
-      "amount_min": null,
-      "amount_max": null,
-      "currency": "USD",
-      "period": "month",
-      "usd_month_base": 0.0
-    },
-    "benefits": {
-      "housing": false,
-      "flights": false,
-      "meals": false,
-      "visa_sponsored": false,
-      "visa_type": ""
-    },
-    "total_value_score": 0.0,
-    "badges": [],
-    "dates": {
-      "start": "",
-      "duration_months": null,
-      "deadline": ""
-    },
-    "requirements": {
-      "height": "",
-      "age": "",
-      "languages": [],
-      "experience": ""
-    },
-    "contacts": {
-      "website": "https://dancingopportunities.com/ballet-djerri-seeks-dancers-for-2027-2028-season/",
-      "email": "",
-      "phone": "",
-      "social": "",
-      "director": ""
-    },
-    "red_flags": [],
-    "source_language": "en",
-    "sources": [
-      {
-        "name": "Dancing Opportunities Web",
-        "url": "https://dancingopportunities.com/ballet-djerri-seeks-dancers-for-2027-2028-season/"
-      }
-    ],
-    "scraped_at": "2026-12-25T18:32:17.656541+00:00"
-  },
-  {
-    "id": "e554e1a136ccba",
-    "is_demo": false,
-    "title": {
-      "en": "Dance Spirit Dance Teacher Pointe Magazine The Dance Edit Events Calendar College Guide Newsletters News Dance",
-      "ru": "Dance Spirit Dance Teacher Pointe Magazine The Dance Edit Events Calendar College Guide Newsletters News Dance"
-    },
-    "employer": "Dance Magazine Auditions",
-    "employer_canonical": "dance_magazine_auditions",
-    "location": {
-      "country": "",
-      "city": "",
-      "region": "other"
-    },
-    "genres": [
-      "show"
-    ],
-    "contract_type": "other",
-    "couple": null,
-    "compensation": {
-      "amount_min": null,
-      "amount_max": null,
-      "currency": "USD",
-      "period": "month",
-      "usd_month_base": 0.0
-    },
-    "benefits": {
-      "housing": false,
-      "flights": false,
-      "meals": false,
-      "visa_sponsored": false,
-      "visa_type": ""
-    },
-    "total_value_score": 0.0,
-    "badges": [],
-    "dates": {
-      "start": "",
-      "duration_months": null,
-      "deadline": ""
-    },
-    "requirements": {
-      "height": "",
-      "age": "",
-      "languages": [],
-      "experience": ""
-    },
-    "contacts": {
-      "website": "https://dancespirit.com/",
-      "email": "",
-      "phone": "",
-      "social": "",
-      "director": ""
-    },
-    "red_flags": [],
-    "source_language": "en",
-    "sources": [
-      {
-        "name": "Dance Magazine Auditions",
-        "url": "https://dancespirit.com/"
-      }
-    ],
-    "scraped_at": "2026-12-25T18:32:17.656541+00:00"
+    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
   }
 ]
