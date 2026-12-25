@@ -50,7 +50,7 @@
       "experience": ""
     },
     "contacts": {
-      "website": "https://www.rwsglobal.com/cdn-cgi/l/email-protection#57273f3e243f3e393017252024303b3835363b7934383a",
+      "website": "https://www.rwsglobal.com/cdn-cgi/l/email-protection#097961607a6160676e497b7e7a6e65666b6865276a6664",
       "email": "",
       "phone": "",
       "social": "",
@@ -61,10 +61,10 @@
     "sources": [
       {
         "name": "RWS Entertainment Group",
-        "url": "https://www.rwsglobal.com/cdn-cgi/l/email-protection#57273f3e243f3e393017252024303b3835363b7934383a"
+        "url": "https://www.rwsglobal.com/cdn-cgi/l/email-protection#097961607a6160676e497b7e7a6e65666b6865276a6664"
       }
     ],
-    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+    "scraped_at": "2026-12-25T23:37:00.607816+00:00"
   },
   {
     "id": "6635d6fa6cea63",
@@ -131,7 +131,7 @@
         "url": "https://www.rwsglobal.com/careers"
       }
     ],
-    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+    "scraped_at": "2026-12-25T23:37:00.607816+00:00"
   },
   {
     "id": "1211a143519650",
@@ -196,70 +196,7 @@
         "url": "https://dancingopportunities.com/international-casting-call-singers-dancers-summer-2027-greece/"
       }
     ],
-    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
-  },
-  {
-    "id": "4ba18058700eac",
-    "is_demo": false,
-    "title": {
-      "en": "Auditions | Princess Cruises Entertainment Musicians Solo Guitar-Vocalist House Band Bass House Band Drums See",
-      "ru": "Auditions | Princess Cruises Entertainment Musicians Solo Guitar-Vocalist House Band Bass House Band Drums See"
-    },
-    "employer": "Princess Cruises Entertainment",
-    "employer_canonical": "princess_cruises_entertainment",
-    "location": {
-      "country": "",
-      "city": "",
-      "region": "cruise_global"
-    },
-    "genres": [
-      "show"
-    ],
-    "contract_type": "cruise",
-    "couple": null,
-    "compensation": {
-      "amount_min": 2026.0,
-      "amount_max": 2027.0,
-      "currency": "USD",
-      "period": "month",
-      "usd_month_base": 2026.5
-    },
-    "benefits": {
-      "housing": false,
-      "flights": true,
-      "meals": true,
-      "visa_sponsored": false,
-      "visa_type": ""
-    },
-    "total_value_score": 2656.5,
-    "badges": [],
-    "dates": {
-      "start": "",
-      "duration_months": null,
-      "deadline": ""
-    },
-    "requirements": {
-      "height": "",
-      "age": "",
-      "languages": [],
-      "experience": ""
-    },
-    "contacts": {
-      "website": "https://www.princesscruisesentertainment.com/auditions#skip-content-line",
-      "email": "",
-      "phone": "",
-      "social": "",
-      "director": ""
-    },
-    "red_flags": [],
-    "source_language": "en",
-    "sources": [
-      {
-        "name": "Princess Cruises Entertainment",
-        "url": "https://www.princesscruisesentertainment.com/auditions#skip-content-line"
-      }
-    ],
-    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+    "scraped_at": "2026-12-25T23:37:00.607816+00:00"
   },
   {
     "id": "a2ec062adff68b",
@@ -322,7 +259,7 @@
         "url": "https://www.princesscruisesentertainment.com/careers"
       }
     ],
-    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+    "scraped_at": "2026-12-25T23:37:00.607816+00:00"
   },
   {
     "id": "478081b922b66a",
@@ -385,7 +322,7 @@
         "url": "https://www.princesscruisesentertainment.com/careers/vocalists"
       }
     ],
-    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+    "scraped_at": "2026-12-25T23:37:00.607816+00:00"
   },
   {
     "id": "6a8e72e8a21c3b",
@@ -451,7 +388,7 @@
         "url": "https://casting.cirquedusoleil.com/disciplines/athletes/acrobatic-gymnastics"
       }
     ],
-    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+    "scraped_at": "2026-12-25T23:37:00.607816+00:00"
   },
   {
     "id": "d5c77a59fbda41",
@@ -517,7 +454,7 @@
         "url": "https://casting.cirquedusoleil.com/disciplines/athletes/artistic-gymnastics"
       }
     ],
-    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+    "scraped_at": "2026-12-25T23:37:00.607816+00:00"
   },
   {
     "id": "70fc4a7a0e70a4",
@@ -581,7 +518,7 @@
         "url": "https://dancingopportunities.com/childrens-ballet-teacher-tutu-toe-dance-academy-malaysia/"
       }
     ],
-    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+    "scraped_at": "2026-12-25T23:37:00.607816+00:00"
   },
   {
     "id": "0b01d0d2228146",
@@ -647,7 +584,7 @@
         "url": "https://careers.msccruises.com/gb/en/msccruises"
       }
     ],
-    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+    "scraped_at": "2026-12-25T23:37:00.607816+00:00"
   },
   {
     "id": "5b33ceaa1a69c4",
@@ -717,7 +654,7 @@
         "url": "https://www.careers.msccruises.com/"
       }
     ],
-    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+    "scraped_at": "2026-12-25T23:37:00.607816+00:00"
   },
   {
     "id": "bfd53322883832",
@@ -783,7 +720,7 @@
         "url": "https://www.careers.msccruises.com/search-results"
       }
     ],
-    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+    "scraped_at": "2026-12-25T23:37:00.607816+00:00"
   },
   {
     "id": "3e3dbb9ee573cb",
@@ -850,7 +787,7 @@
         "url": "https://www.princesscruisesentertainment.com/auditions"
       }
     ],
-    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+    "scraped_at": "2026-12-25T23:37:00.607816+00:00"
   },
   {
     "id": "9a8614ebe103f3",
@@ -913,7 +850,7 @@
         "url": "https://lime.inc/performers/auditions/#content"
       }
     ],
-    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+    "scraped_at": "2026-12-25T23:37:00.607816+00:00"
   },
   {
     "id": "52e2203cdb588f",
@@ -976,7 +913,7 @@
         "url": "https://dancingopportunities.com/international-ballet-audition-masterclass-2027-munich/"
       }
     ],
-    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+    "scraped_at": "2026-12-25T23:37:00.607816+00:00"
   },
   {
     "id": "59ccd48fbc59a9",
@@ -1039,7 +976,7 @@
         "url": "https://dancingopportunities.com/audition-notice-ballet-cymru/"
       }
     ],
-    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+    "scraped_at": "2026-12-25T23:37:00.607816+00:00"
   },
   {
     "id": "5417d303e0a9dd",
@@ -1104,7 +1041,7 @@
         "url": "https://careers.disneylandparis.com/en#content"
       }
     ],
-    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+    "scraped_at": "2026-12-25T23:37:00.607816+00:00"
   },
   {
     "id": "4fe6d0d7ac70ad",
@@ -1167,7 +1104,7 @@
         "url": "https://dancingopportunities.com/tanz-company-gervasi-is-looking-for-female-and-male-dancers-2027/"
       }
     ],
-    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+    "scraped_at": "2026-12-25T23:37:00.607816+00:00"
   },
   {
     "id": "594a38bf678795",
@@ -1231,7 +1168,7 @@
         "url": "https://dancingopportunities.com/category/auditions/"
       }
     ],
-    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+    "scraped_at": "2026-12-25T23:37:00.607816+00:00"
   },
   {
     "id": "c5b132666f7335",
@@ -1295,7 +1232,7 @@
         "url": "https://dancingopportunities.com/open-call-audition-for-tether-dance-project/"
       }
     ],
-    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+    "scraped_at": "2026-12-25T23:37:00.607816+00:00"
   },
   {
     "id": "583e9685801ead",
@@ -1358,7 +1295,7 @@
         "url": "https://dancingopportunities.com/unusual-symptoms-theater-bremen-audition-2027-2028/"
       }
     ],
-    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+    "scraped_at": "2026-12-25T23:37:00.607816+00:00"
   },
   {
     "id": "85fecba59e1702",
@@ -1421,7 +1358,7 @@
         "url": "https://dancingopportunities.com/audition-notice-divadlo-studio-tanca-dst/"
       }
     ],
-    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+    "scraped_at": "2026-12-25T23:37:00.607816+00:00"
   },
   {
     "id": "4c681bc6586069",
@@ -1484,7 +1421,7 @@
         "url": "https://dancingopportunities.com/audition-notice-state-opera-ruse-ballet-2027-2028-season/"
       }
     ],
-    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+    "scraped_at": "2026-12-25T23:37:00.607816+00:00"
   },
   {
     "id": "ca7e39a63b6d0a",
@@ -1548,7 +1485,7 @@
         "url": "https://dancingopportunities.com/ballet-djerri-seeks-dancers-for-2027-2028-season/"
       }
     ],
-    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+    "scraped_at": "2026-12-25T23:37:00.607816+00:00"
   },
   {
     "id": "8710876a1c0041",
@@ -1611,7 +1548,7 @@
         "url": "https://dancingopportunities.com/audition-notice-nova-linea-contemporary-dance/"
       }
     ],
-    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+    "scraped_at": "2026-12-25T23:37:00.607816+00:00"
   },
   {
     "id": "8d174ab6d6d499",
@@ -1674,7 +1611,7 @@
         "url": "https://dancingopportunities.com/aterballetto-seeks-new-dancers-for-the-2027-2028-season/"
       }
     ],
-    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+    "scraped_at": "2026-12-25T23:37:00.607816+00:00"
   },
   {
     "id": "b319a6101b4869",
@@ -1738,7 +1675,7 @@
         "url": "https://dancingopportunities.com/audition-notice-alonzo-king-lines-ballet-2027/"
       }
     ],
-    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+    "scraped_at": "2026-12-25T23:37:00.607816+00:00"
   },
   {
     "id": "3a2e27fbab66fe",
@@ -1801,7 +1738,7 @@
         "url": "https://dancingopportunities.com/of-curious-nature-audition-for-the-2027-2028-season/"
       }
     ],
-    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+    "scraped_at": "2026-12-25T23:37:00.607816+00:00"
   },
   {
     "id": "35b1710df1ea0c",
@@ -1866,7 +1803,7 @@
         "url": "https://www.rwsglobal.com/auditions-gigs"
       }
     ],
-    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+    "scraped_at": "2026-12-25T23:37:00.607816+00:00"
   },
   {
     "id": "854d142208d524",
@@ -1929,7 +1866,7 @@
         "url": "https://dancingopportunities.com/open-call-female-global-majority-dancer/"
       }
     ],
-    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+    "scraped_at": "2026-12-25T23:37:00.607816+00:00"
   },
   {
     "id": "3bb561b7294b6f",
@@ -1993,7 +1930,7 @@
         "url": "https://dancingopportunities.com/the-rosin-box-project-call-for-dancers/"
       }
     ],
-    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+    "scraped_at": "2026-12-25T23:37:00.607816+00:00"
   },
   {
     "id": "62e1e4531e4217",
@@ -2057,7 +1994,7 @@
         "url": "https://dancingopportunities.com/audition-notice-balletto-di-roma-rome-it/"
       }
     ],
-    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+    "scraped_at": "2026-12-25T23:37:00.607816+00:00"
   },
   {
     "id": "dd577389ca4506",
@@ -2120,7 +2057,7 @@
         "url": "https://dancingopportunities.com/club-guy-roni-auditions-2027/"
       }
     ],
-    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+    "scraped_at": "2026-12-25T23:37:00.607816+00:00"
   },
   {
     "id": "2bbe5d18f9b54f",
@@ -2183,7 +2120,7 @@
         "url": "https://dancingopportunities.com/audition-notice-ivona/"
       }
     ],
-    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+    "scraped_at": "2026-12-25T23:37:00.607816+00:00"
   },
   {
     "id": "e79791cf6fcff3",
@@ -2246,7 +2183,7 @@
         "url": "https://dancingopportunities.com/nuisis-zobop-call-for-dancers/"
       }
     ],
-    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+    "scraped_at": "2026-12-25T23:37:00.607816+00:00"
   },
   {
     "id": "c52373b47cb9ff",
@@ -2310,7 +2247,7 @@
         "url": "https://dancingopportunities.com/staatsballett-karlsruhe-announces-audition-for-the-2027-28-season/"
       }
     ],
-    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+    "scraped_at": "2026-12-25T23:37:00.607816+00:00"
   },
   {
     "id": "be0ed4fd8c6365",
@@ -2373,7 +2310,7 @@
         "url": "https://dancingopportunities.com/tanz-linz-audition-2027-28/"
       }
     ],
-    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+    "scraped_at": "2026-12-25T23:37:00.607816+00:00"
   },
   {
     "id": "c87db855b5ae1a",
@@ -2437,7 +2374,7 @@
         "url": "https://dancingopportunities.com/unusual-symptoms-theater-bremen-audition-2027-2028/"
       }
     ],
-    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+    "scraped_at": "2026-12-25T23:37:00.607816+00:00"
   },
   {
     "id": "ce53ec99cbdde4",
@@ -2500,7 +2437,7 @@
         "url": "https://dancingopportunities.com/unusual-symptoms-theater-bremen-audition-2027-2028/"
       }
     ],
-    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+    "scraped_at": "2026-12-25T23:37:00.607816+00:00"
   },
   {
     "id": "e71801f7605419",
@@ -2563,7 +2500,7 @@
         "url": "https://dancingopportunities.com/audition-notice-state-opera-ruse-ballet-2027-2028-season/"
       }
     ],
-    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+    "scraped_at": "2026-12-25T23:37:00.607816+00:00"
   },
   {
     "id": "f1b28b7151c12f",
@@ -2626,7 +2563,7 @@
         "url": "https://dancingopportunities.com/ballet-djerri-seeks-dancers-for-2027-2028-season/"
       }
     ],
-    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+    "scraped_at": "2026-12-25T23:37:00.607816+00:00"
   },
   {
     "id": "2d98e05ea9541e",
@@ -2690,7 +2627,7 @@
         "url": "https://au-di-tions.com/"
       }
     ],
-    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+    "scraped_at": "2026-12-25T23:37:00.607816+00:00"
   },
   {
     "id": "8ce3c2750118a1",
@@ -2753,7 +2690,7 @@
         "url": "https://au-di-tions.com/adda-summer-dance-intensive-2027-barcelona/"
       }
     ],
-    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+    "scraped_at": "2026-12-25T23:37:00.607816+00:00"
   },
   {
     "id": "1f3a1373d45a16",
@@ -2816,7 +2753,7 @@
         "url": "https://dancingopportunities.com/hani-dance-open-call-2027-seeking-dancers-for-replacement-roles/"
       }
     ],
-    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+    "scraped_at": "2026-12-25T23:37:00.607816+00:00"
   },
   {
     "id": "f1e948f259859c",
@@ -2880,7 +2817,7 @@
         "url": "https://dancingopportunities.com/audition-notice-ballett-hagen/"
       }
     ],
-    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+    "scraped_at": "2026-12-25T23:37:00.607816+00:00"
   },
   {
     "id": "70bf04404e9378",
@@ -2943,7 +2880,7 @@
         "url": "https://dancingopportunities.com/international-ballet-audition-in-milan-6-7-february-2027-with-multiple-ballet-directors/"
       }
     ],
-    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+    "scraped_at": "2026-12-25T23:37:00.607816+00:00"
   },
   {
     "id": "49d678fa2e7871",
@@ -3006,7 +2943,7 @@
         "url": "https://dancingopportunities.com/audition-notice-nw-dance-project/"
       }
     ],
-    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+    "scraped_at": "2026-12-25T23:37:00.607816+00:00"
   },
   {
     "id": "a399ccbb1415c7",
@@ -3069,7 +3006,7 @@
         "url": "https://dancingopportunities.com/royal-professional-conservatory-of-dance-mariemma-madrid-auditions-2027/"
       }
     ],
-    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+    "scraped_at": "2026-12-25T23:37:00.607816+00:00"
   },
   {
     "id": "4856f0590d9464",
@@ -3132,7 +3069,7 @@
         "url": "https://dancingopportunities.com/bluebox-gen4-auditions-full-season-dance-programme-in-vienna-2027-28/"
       }
     ],
-    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+    "scraped_at": "2026-12-25T23:37:00.607816+00:00"
   },
   {
     "id": "c7586f7a7b777c",
@@ -3195,7 +3132,7 @@
         "url": "https://dancingopportunities.com/equilibrio-dinamico-ensemble-ma-in-contemporary-dance-performance-online-live-auditions-2027-28/"
       }
     ],
-    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+    "scraped_at": "2026-12-25T23:37:00.607816+00:00"
   },
   {
     "id": "62f50f2e33f859",
@@ -3258,7 +3195,7 @@
         "url": "https://dancingopportunities.com/tanz-company-gervasi-is-looking-for-female-and-male-dancers-2027/"
       }
     ],
-    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+    "scraped_at": "2026-12-25T23:37:00.607816+00:00"
   },
   {
     "id": "c974259296f263",
@@ -3322,7 +3259,7 @@
         "url": "https://dancingopportunities.com/category/dance-programs/"
       }
     ],
-    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+    "scraped_at": "2026-12-25T23:37:00.607816+00:00"
   },
   {
     "id": "8bc845fbd8f37b",
@@ -3386,7 +3323,7 @@
         "url": "https://dancingopportunities.com/category/dance-intensives/"
       }
     ],
-    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+    "scraped_at": "2026-12-25T23:37:00.607816+00:00"
   },
   {
     "id": "2a63795015d071",
@@ -3450,7 +3387,7 @@
         "url": "https://dancingopportunities.com/category/screendance/"
       }
     ],
-    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+    "scraped_at": "2026-12-25T23:37:00.607816+00:00"
   },
   {
     "id": "407d1980ddfe23",
@@ -3514,7 +3451,7 @@
         "url": "https://au-di-tions.com/tanz-company-gervasi-is-looking-for-female-and-male-dancers-workshop-audition/"
       }
     ],
-    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+    "scraped_at": "2026-12-25T23:37:00.607816+00:00"
   },
   {
     "id": "7bcc7c6dd07cd0",
@@ -3578,7 +3515,7 @@
         "url": "https://au-di-tions.com/tanz-company-gervasi-is-looking-for-female-and-male-dancers-workshop-audition/"
       }
     ],
-    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+    "scraped_at": "2026-12-25T23:37:00.607816+00:00"
   },
   {
     "id": "ab05bea475041a",
@@ -3641,7 +3578,7 @@
         "url": "https://dancingopportunities.com/audition-notice-big-live-dracula/"
       }
     ],
-    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+    "scraped_at": "2026-12-25T23:37:00.607816+00:00"
   },
   {
     "id": "68db49db9495b9",
@@ -3704,7 +3641,7 @@
         "url": "https://dancingopportunities.com/prague-chamber-ballet-is-looking-for-dancers/"
       }
     ],
-    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+    "scraped_at": "2026-12-25T23:37:00.607816+00:00"
   },
   {
     "id": "969f5cee2a2541",
@@ -3767,7 +3704,7 @@
         "url": "https://dancingopportunities.com/childrens-ballet-teacher-tutu-toe-dance-academy-malaysia/"
       }
     ],
-    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+    "scraped_at": "2026-12-25T23:37:00.607816+00:00"
   },
   {
     "id": "e0462fc70e16af",
@@ -3830,7 +3767,7 @@
         "url": "https://dancingopportunities.com/the-junior-ballet-project-by-opinion-public-cie-is-looking-for-dancers-aged-17-25/"
       }
     ],
-    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+    "scraped_at": "2026-12-25T23:37:00.607816+00:00"
   },
   {
     "id": "e39bf8d057d46b",
@@ -3893,7 +3830,7 @@
         "url": "https://dancingopportunities.com/open-call-female-global-majority-dancer/"
       }
     ],
-    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+    "scraped_at": "2026-12-25T23:37:00.607816+00:00"
   },
   {
     "id": "b6bb7bf74c4719",
@@ -3956,7 +3893,7 @@
         "url": "https://dancingopportunities.com/national-choreographic-centre-ballet-biarritz-female-and-male-dancers/"
       }
     ],
-    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+    "scraped_at": "2026-12-25T23:37:00.607816+00:00"
   },
   {
     "id": "944c30035acf0e",
@@ -4019,7 +3956,7 @@
         "url": "https://dancingopportunities.com/open-call-audition-for-tether-dance-project/"
       }
     ],
-    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+    "scraped_at": "2026-12-25T23:37:00.607816+00:00"
   },
   {
     "id": "017b457b41e03b",
@@ -4082,7 +4019,7 @@
         "url": "https://dancingopportunities.com/vacancy-rehearsal-director-semperoper-ballett/"
       }
     ],
-    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+    "scraped_at": "2026-12-25T23:37:00.607816+00:00"
   },
   {
     "id": "3734ae367f215e",
@@ -4148,7 +4085,7 @@
         "url": "https://casting.cirquedusoleil.com/life-at-cirque"
       }
     ],
-    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+    "scraped_at": "2026-12-25T23:37:00.607816+00:00"
   },
   {
     "id": "34aae40d1720ac",
@@ -4211,7 +4148,7 @@
         "url": "https://www.danceplug.com/list/audition"
       }
     ],
-    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+    "scraped_at": "2026-12-25T23:37:00.607816+00:00"
   },
   {
     "id": "a813fff03c5304",
@@ -4280,7 +4217,7 @@
         "url": "https://www.cirquedusoleil.com/"
       }
     ],
-    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+    "scraped_at": "2026-12-25T23:37:00.607816+00:00"
   },
   {
     "id": "661cb10130e107",
@@ -4343,7 +4280,7 @@
         "url": "https://www.princesscruisesentertainment.com/"
       }
     ],
-    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+    "scraped_at": "2026-12-25T23:37:00.607816+00:00"
   },
   {
     "id": "7ba86e7edf9bda",
@@ -4406,7 +4343,7 @@
         "url": "https://www.princesscruisesentertainment.com/careers"
       }
     ],
-    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+    "scraped_at": "2026-12-25T23:37:00.607816+00:00"
   },
   {
     "id": "baa03021efaa02",
@@ -4470,7 +4407,7 @@
         "url": "https://www.princesscruisesentertainment.com/careers/production-staff"
       }
     ],
-    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+    "scraped_at": "2026-12-25T23:37:00.607816+00:00"
   },
   {
     "id": "940734b0ac7425",
@@ -4533,7 +4470,7 @@
         "url": "https://www.aida.de/careers/en"
       }
     ],
-    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+    "scraped_at": "2026-12-25T23:37:00.607816+00:00"
   },
   {
     "id": "6ea214f560f4df",
@@ -4600,7 +4537,7 @@
         "url": "https://www.virginvoyages.com/careers/shipboard"
       }
     ],
-    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+    "scraped_at": "2026-12-25T23:37:00.607816+00:00"
   },
   {
     "id": "28e36cbc4cb2b4",
@@ -4668,7 +4605,7 @@
         "url": "https://casting.cirquedusoleil.com/"
       }
     ],
-    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+    "scraped_at": "2026-12-25T23:37:00.607816+00:00"
   },
   {
     "id": "033c95f9aee201",
@@ -4736,7 +4673,7 @@
         "url": "https://casting.cirquedusoleil.com/disciplines"
       }
     ],
-    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+    "scraped_at": "2026-12-25T23:37:00.607816+00:00"
   },
   {
     "id": "10788c36e4612c",
@@ -4801,7 +4738,7 @@
         "url": "https://drive.google.com/file/d/1kBcihFmPMHC2R_Vgxi0wAY9GYgVAy9Vc/view?usp=sharing"
       }
     ],
-    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+    "scraped_at": "2026-12-25T23:37:00.607816+00:00"
   },
   {
     "id": "8ff3e7c4e3b0f8",
@@ -4866,7 +4803,7 @@
         "url": "https://www.merlinentertainments.biz/careers/#main-content"
       }
     ],
-    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+    "scraped_at": "2026-12-25T23:37:00.607816+00:00"
   },
   {
     "id": "a89592cfb57bfb",
@@ -4933,7 +4870,7 @@
         "url": "https://www.princesscruisesentertainment.com/careers/musicians"
       }
     ],
-    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+    "scraped_at": "2026-12-25T23:37:00.607816+00:00"
   },
   {
     "id": "e29e624ebfbd1a",
@@ -4996,7 +4933,7 @@
         "url": "https://www.princesscruisesentertainment.com/careers/musicians"
       }
     ],
-    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+    "scraped_at": "2026-12-25T23:37:00.607816+00:00"
   },
   {
     "id": "b25637e064c7ca",
@@ -5059,7 +4996,7 @@
         "url": "https://www.princesscruisesentertainment.com/auditions"
       }
     ],
-    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+    "scraped_at": "2026-12-25T23:37:00.607816+00:00"
   },
   {
     "id": "6d61c85d7110c7",
@@ -5122,7 +5059,7 @@
         "url": "https://www.princesscruisesentertainment.com/auditions"
       }
     ],
-    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+    "scraped_at": "2026-12-25T23:37:00.607816+00:00"
   },
   {
     "id": "3319541f8679c6",
@@ -5185,7 +5122,7 @@
         "url": "https://www.princesscruisesentertainment.com/careers/musicians"
       }
     ],
-    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+    "scraped_at": "2026-12-25T23:37:00.607816+00:00"
   },
   {
     "id": "6da68f84fed4d9",
@@ -5250,7 +5187,7 @@
         "url": "https://www.princesscruisesentertainment.com/careers/musicians"
       }
     ],
-    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+    "scraped_at": "2026-12-25T23:37:00.607816+00:00"
   },
   {
     "id": "901d124f7f1f6b",
@@ -5313,7 +5250,7 @@
         "url": "https://www.seabourn.com/content/sbn/us/en/faq/cruise-fraud-prevention-guidance"
       }
     ],
-    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+    "scraped_at": "2026-12-25T23:37:00.607816+00:00"
   },
   {
     "id": "1c441f75e87a0a",
@@ -5379,7 +5316,7 @@
         "url": "https://jobs.disneycareers.com/search-jobs/search-results"
       }
     ],
-    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+    "scraped_at": "2026-12-25T23:37:00.607816+00:00"
   },
   {
     "id": "422ef85f4b8158",
@@ -5442,7 +5379,7 @@
         "url": "https://www.princesscruisesentertainment.com/careers/dancers"
       }
     ],
-    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+    "scraped_at": "2026-12-25T23:37:00.607816+00:00"
   },
   {
     "id": "1a9707d7e7700b",
@@ -5493,7 +5430,7 @@
       "experience": ""
     },
     "contacts": {
-      "website": "https://www.rwsglobal.com/cdn-cgi/l/email-protection#57273f3e243f3e393017252024303b3835363b7934383a",
+      "website": "https://www.rwsglobal.com/cdn-cgi/l/email-protection#097961607a6160676e497b7e7a6e65666b6865276a6664",
       "email": "",
       "phone": "",
       "social": "",
@@ -5504,10 +5441,10 @@
     "sources": [
       {
         "name": "RWS Entertainment Group",
-        "url": "https://www.rwsglobal.com/cdn-cgi/l/email-protection#57273f3e243f3e393017252024303b3835363b7934383a"
+        "url": "https://www.rwsglobal.com/cdn-cgi/l/email-protection#097961607a6160676e497b7e7a6e65666b6865276a6664"
       }
     ],
-    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+    "scraped_at": "2026-12-25T23:37:00.607816+00:00"
   },
   {
     "id": "cf9e66c26fda45",
@@ -5574,7 +5511,7 @@
         "url": "https://lime.inc/about-us/"
       }
     ],
-    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+    "scraped_at": "2026-12-25T23:37:00.607816+00:00"
   },
   {
     "id": "60206e29877d55",
@@ -5637,7 +5574,7 @@
         "url": "https://lime.inc/performers/cruise-jobs/"
       }
     ],
-    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+    "scraped_at": "2026-12-25T23:37:00.607816+00:00"
   },
   {
     "id": "20650db8fe42a7",
@@ -5700,7 +5637,7 @@
         "url": "https://lime.inc/performers/music/"
       }
     ],
-    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+    "scraped_at": "2026-12-25T23:37:00.607816+00:00"
   },
   {
     "id": "c585d72daceabe",
@@ -5765,7 +5702,7 @@
         "url": "https://join.disneycareers.com/global/en/united-states-and-canada"
       }
     ],
-    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+    "scraped_at": "2026-12-25T23:37:00.607816+00:00"
   },
   {
     "id": "800da765c3297f",
@@ -5830,7 +5767,7 @@
         "url": "https://join.disneycareers.com/global/en/united-states-and-canada"
       }
     ],
-    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+    "scraped_at": "2026-12-25T23:37:00.607816+00:00"
   },
   {
     "id": "f4301b0581af46",
@@ -5897,7 +5834,7 @@
         "url": "https://casting.cirquedusoleil.com/disciplines/dancers"
       }
     ],
-    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+    "scraped_at": "2026-12-25T23:37:00.607816+00:00"
   },
   {
     "id": "fed9c19e49a62d",
@@ -5962,7 +5899,7 @@
         "url": "https://casting.cirquedusoleil.com/apply"
       }
     ],
-    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+    "scraped_at": "2026-12-25T23:37:00.607816+00:00"
   },
   {
     "id": "6365fc89ae0ea5",
@@ -6027,7 +5964,7 @@
         "url": "https://casting.cirquedusoleil.com/apply/video-demo/athletes"
       }
     ],
-    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+    "scraped_at": "2026-12-25T23:37:00.607816+00:00"
   },
   {
     "id": "c30c47cda0b615",
@@ -6092,7 +6029,7 @@
         "url": "https://casting.cirquedusoleil.com/disciplines/clowns-physical-actors"
       }
     ],
-    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+    "scraped_at": "2026-12-25T23:37:00.607816+00:00"
   },
   {
     "id": "6403d57eef8595",
@@ -6157,7 +6094,7 @@
         "url": "https://casting.cirquedusoleil.com/disciplines/clowns-physical-actors"
       }
     ],
-    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+    "scraped_at": "2026-12-25T23:37:00.607816+00:00"
   },
   {
     "id": "151e6bd42cdd2e",
@@ -6222,7 +6159,7 @@
         "url": "https://casting.cirquedusoleil.com/disciplines/clowns-physical-actors"
       }
     ],
-    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+    "scraped_at": "2026-12-25T23:37:00.607816+00:00"
   },
   {
     "id": "52a18d166b1a93",
@@ -6287,7 +6224,7 @@
         "url": "https://casting.cirquedusoleil.com/#skipNav-main"
       }
     ],
-    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+    "scraped_at": "2026-12-25T23:37:00.607816+00:00"
   },
   {
     "id": "d7dbb76c611860",
@@ -6350,14 +6287,14 @@
         "url": "https://www.danceplug.com/list/audition"
       }
     ],
-    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+    "scraped_at": "2026-12-25T23:37:00.607816+00:00"
   },
   {
-    "id": "8a9e45d8841b3c",
+    "id": "14f2d942fdaf16",
     "is_demo": false,
     "title": {
-      "en": "Filters No filters applied 304 auditions Industry Industry Opportunity type Opportunity type Date range Pay Pa",
-      "ru": "Filters No filters applied 304 auditions Industry Industry Opportunity type Opportunity type Date range Pay Pa"
+      "en": "Filters No filters applied 309 auditions Industry Industry Opportunity type Opportunity type Date range Pay Pa",
+      "ru": "Filters No filters applied 309 auditions Industry Industry Opportunity type Opportunity type Date range Pay Pa"
     },
     "employer": "DancePlug Auditions",
     "employer_canonical": "danceplug_auditions",
@@ -6415,14 +6352,14 @@
         "url": "https://www.danceplug.com/audition/counterpointe14-new-york-2026-12-25"
       }
     ],
-    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+    "scraped_at": "2026-12-25T23:37:00.607816+00:00"
   },
   {
-    "id": "3228db30967828",
+    "id": "ffffedc8d2cd3f",
     "is_demo": false,
     "title": {
-      "en": "Filters No filters applied 304 auditions Industry Industry Opportunity type Opportunity type Date range Pay Pa",
-      "ru": "Filters No filters applied 304 auditions Industry Industry Opportunity type Opportunity type Date range Pay Pa"
+      "en": "Filters No filters applied 309 auditions Industry Industry Opportunity type Opportunity type Date range Pay Pa",
+      "ru": "Filters No filters applied 309 auditions Industry Industry Opportunity type Opportunity type Date range Pay Pa"
     },
     "employer": "DancePlug Auditions",
     "employer_canonical": "danceplug_auditions",
@@ -6478,7 +6415,7 @@
         "url": "https://www.danceplug.com/auditions"
       }
     ],
-    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+    "scraped_at": "2026-12-25T23:37:00.607816+00:00"
   },
   {
     "id": "66b818e10c7c4c",
@@ -6541,7 +6478,7 @@
         "url": "https://www.danceplug.com/auditions"
       }
     ],
-    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+    "scraped_at": "2026-12-25T23:37:00.607816+00:00"
   },
   {
     "id": "dadb066edd78dc",
@@ -6606,7 +6543,7 @@
         "url": "https://www.danceplug.com/audition/counterpointe14-new-york-2026-12-25"
       }
     ],
-    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+    "scraped_at": "2026-12-25T23:37:00.607816+00:00"
   },
   {
     "id": "3bc3c066148c4f",
@@ -6669,7 +6606,7 @@
         "url": "https://www.danceplug.com/audition/the-junior-ballet-project-brussels"
       }
     ],
-    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+    "scraped_at": "2026-12-25T23:37:00.607816+00:00"
   },
   {
     "id": "a9bc9750f8701f",
@@ -6732,7 +6669,7 @@
         "url": "https://www.danceplug.com/audition/lewis-bright-new-york"
       }
     ],
-    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+    "scraped_at": "2026-12-25T23:37:00.607816+00:00"
   },
   {
     "id": "902f59801adf76",
@@ -6795,7 +6732,7 @@
         "url": "https://www.danceplug.com/audition/over-water-choreographer-new-york-2026-12-27"
       }
     ],
-    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+    "scraped_at": "2026-12-25T23:37:00.607816+00:00"
   },
   {
     "id": "9cb4803ea7d6dd",
@@ -6858,7 +6795,7 @@
         "url": "https://www.danceplug.com/audition/russian-masters-ballet-summer-intensives-madrid-2026-12-27"
       }
     ],
-    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+    "scraped_at": "2026-12-25T23:37:00.607816+00:00"
   },
   {
     "id": "5d69df1bb7d22b",
@@ -6921,7 +6858,7 @@
         "url": "https://www.danceplug.com/audition/hani-dance-luxembourg-2026-12-28"
       }
     ],
-    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+    "scraped_at": "2026-12-25T23:37:00.607816+00:00"
   },
   {
     "id": "b3a77bf74906c3",
@@ -6984,7 +6921,7 @@
         "url": "https://www.danceplug.com/audition/nuisis-zobop-porto-2026-12-28"
       }
     ],
-    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+    "scraped_at": "2026-12-25T23:37:00.607816+00:00"
   },
   {
     "id": "d27391f92b7da1",
@@ -7047,7 +6984,7 @@
         "url": "https://www.danceplug.com/audition/boulder-ballet-council-bluffs-2026-12-28"
       }
     ],
-    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+    "scraped_at": "2026-12-25T23:37:00.607816+00:00"
   },
   {
     "id": "3427c1971e61dd",
@@ -7112,7 +7049,7 @@
         "url": "https://www.danceplug.com/auditions#main-content"
       }
     ],
-    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+    "scraped_at": "2026-12-25T23:37:00.607816+00:00"
   },
   {
     "id": "b454416996092e",
@@ -7175,7 +7112,7 @@
         "url": "https://www.danceplug.com/pricing#price-options"
       }
     ],
-    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+    "scraped_at": "2026-12-25T23:37:00.607816+00:00"
   },
   {
     "id": "ab20a2805c3610",
@@ -7239,7 +7176,7 @@
         "url": "https://www.danceplug.com/auditions/choreography"
       }
     ],
-    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+    "scraped_at": "2026-12-25T23:37:00.607816+00:00"
   },
   {
     "id": "ff771e209d61c6",
@@ -7303,7 +7240,7 @@
         "url": "https://www.entertainersworldwidejobs.com/"
       }
     ],
-    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+    "scraped_at": "2026-12-25T23:37:00.607816+00:00"
   },
   {
     "id": "f8e7b5d7d2d61e",
@@ -7367,7 +7304,7 @@
         "url": "https://www.entertainersworldwidejobs.com/dancer-jobs/cruise-ship"
       }
     ],
-    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+    "scraped_at": "2026-12-25T23:37:00.607816+00:00"
   },
   {
     "id": "abc704c285039a",
@@ -7431,7 +7368,7 @@
         "url": "https://www.entertainersworldwidejobs.com/live-band-jobs"
       }
     ],
-    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+    "scraped_at": "2026-12-25T23:37:00.607816+00:00"
   },
   {
     "id": "b3eeef800e0981",
@@ -7494,7 +7431,7 @@
         "url": "https://www.entertainersworldwidejobs.com/"
       }
     ],
-    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+    "scraped_at": "2026-12-25T23:37:00.607816+00:00"
   },
   {
     "id": "8f910835a69ed6",
@@ -7561,7 +7498,7 @@
         "url": "https://www.entertainersworldwidejobs.com/dancer-jobs/cruise-ship"
       }
     ],
-    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+    "scraped_at": "2026-12-25T23:37:00.607816+00:00"
   },
   {
     "id": "b1c320acaa4429",
@@ -7629,7 +7566,7 @@
         "url": "https://www.entertainersworldwidejobs.com/"
       }
     ],
-    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+    "scraped_at": "2026-12-25T23:37:00.607816+00:00"
   },
   {
     "id": "8b6970b4770962",
@@ -7697,7 +7634,7 @@
         "url": "https://www.entertainersworldwidejobs.com/live-band-jobs"
       }
     ],
-    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+    "scraped_at": "2026-12-25T23:37:00.607816+00:00"
   },
   {
     "id": "78d8a7419cbad6",
@@ -7765,7 +7702,7 @@
         "url": "https://www.entertainersworldwidejobs.com/tribute-band-jobs"
       }
     ],
-    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+    "scraped_at": "2026-12-25T23:37:00.607816+00:00"
   },
   {
     "id": "722d3787699e4e",
@@ -7833,7 +7770,7 @@
         "url": "https://www.entertainersworldwidejobs.com/tribute-act-jobs"
       }
     ],
-    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+    "scraped_at": "2026-12-25T23:37:00.607816+00:00"
   },
   {
     "id": "fb5adc7ec5d70a",
@@ -7896,7 +7833,7 @@
         "url": "https://dancingopportunities.com/national-choreographic-centre-ballet-biarritz-female-and-male-dancers/"
       }
     ],
-    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+    "scraped_at": "2026-12-25T23:37:00.607816+00:00"
   },
   {
     "id": "d87dae694fc33e",
@@ -7960,7 +7897,7 @@
         "url": "https://dancingopportunities.com/audition-notice-richmond-ballet/"
       }
     ],
-    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+    "scraped_at": "2026-12-25T23:37:00.607816+00:00"
   },
   {
     "id": "dca7b294ed1591",
@@ -8025,7 +7962,7 @@
         "url": "https://dancingopportunities.com/workshop-audition-call-out-ulfah-the-performance-of-warmth-rendez-vous-dance-artistic-director-mathieu-geffre/"
       }
     ],
-    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+    "scraped_at": "2026-12-25T23:37:00.607816+00:00"
   },
   {
     "id": "060e52d8745f0e",
@@ -8088,7 +8025,7 @@
         "url": "https://www.facebook.com/DancingOpportunities/"
       }
     ],
-    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+    "scraped_at": "2026-12-25T23:37:00.607816+00:00"
   },
   {
     "id": "aaa9a321a81c5e",
@@ -8151,7 +8088,7 @@
         "url": "https://dancingopportunities.com/"
       }
     ],
-    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+    "scraped_at": "2026-12-25T23:37:00.607816+00:00"
   },
   {
     "id": "687d234d8daa79",
@@ -8214,7 +8151,7 @@
         "url": "https://dancingopportunities.com/opportunities/"
       }
     ],
-    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+    "scraped_at": "2026-12-25T23:37:00.607816+00:00"
   },
   {
     "id": "2df1851184d262",
@@ -8277,7 +8214,7 @@
         "url": "https://dancingopportunities.com/"
       }
     ],
-    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+    "scraped_at": "2026-12-25T23:37:00.607816+00:00"
   },
   {
     "id": "108a3008fa5293",
@@ -8340,7 +8277,7 @@
         "url": "https://dancingopportunities.com/"
       }
     ],
-    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+    "scraped_at": "2026-12-25T23:37:00.607816+00:00"
   },
   {
     "id": "3be805be8cc331",
@@ -8403,7 +8340,7 @@
         "url": "https://dancingopportunities.com/"
       }
     ],
-    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+    "scraped_at": "2026-12-25T23:37:00.607816+00:00"
   },
   {
     "id": "7184cf89618315",
@@ -8467,7 +8404,7 @@
         "url": "https://au-di-tions.com/category/contemporary-dance/"
       }
     ],
-    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+    "scraped_at": "2026-12-25T23:37:00.607816+00:00"
   },
   {
     "id": "5df23be2084540",
@@ -8530,7 +8467,7 @@
         "url": "https://au-di-tions.com/tanz-company-gervasi-is-looking-for-female-and-male-dancers-workshop-audition/"
       }
     ],
-    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+    "scraped_at": "2026-12-25T23:37:00.607816+00:00"
   },
   {
     "id": "b38b13e52b3518",
@@ -8593,7 +8530,7 @@
         "url": "https://au-di-tions.com/9-month-international-dance-choreography-somatic-performance-program/"
       }
     ],
-    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+    "scraped_at": "2026-12-25T23:37:00.607816+00:00"
   },
   {
     "id": "27b01bdca62cfe",
@@ -8656,7 +8593,7 @@
         "url": "https://au-di-tions.com/dart-dsp-audition-10-month-professional-dance-program/"
       }
     ],
-    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+    "scraped_at": "2026-12-25T23:37:00.607816+00:00"
   },
   {
     "id": "d26b1b3e4e45d9",
@@ -8719,6 +8656,6 @@
         "url": "https://au-di-tions.com/auditions-specific-by-loris-petrillo/"
       }
     ],
-    "scraped_at": "2026-12-25T18:55:33.130996+00:00"
+    "scraped_at": "2026-12-25T23:37:00.607816+00:00"
   }
 ]
