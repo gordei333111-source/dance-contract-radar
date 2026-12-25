@@ -1397,12 +1397,13 @@ async def main():
     save_json(DATA_DIR / "employers.json", employers)
     save_json(DATA_DIR / "sources_health.json", health)
     save_json(CACHE_DIR / "seen_hashes.json", seen)
-    save_json(DATA_DIR / "meta.json", {"last_updated": now_iso, "is_demo_mode": is_demo_mode, "total": len(final_contracts)}) 
+    save_json(DATA_DIR / "meta.json", {"last_updated": now_iso, "is_demo_mode": is_demo_mode, "total": len(final_contracts)})
+
     for fname in ("contracts.json", "employers.json", "sources_health.json", "meta.json"):
-    src = DATA_DIR / fname
-    if src.exists():
-        (DOCS_DIR / "data").mkdir(parents=True, exist_ok=True)
-        (DOCS_DIR / "data" / fname).write_text(src.read_text(encoding="utf-8"), encoding="utf-8")
+        src_file = DATA_DIR / fname
+        if src_file.exists():
+            (DOCS_DIR / "data").mkdir(parents=True, exist_ok=True)
+            (DOCS_DIR / "data" / fname).write_text(src_file.read_text(encoding="utf-8"), encoding="utf-8")
 
     bot_tok = os.getenv("TELEGRAM_BOT_TOKEN", "").strip()
     chat_id = os.getenv("TELEGRAM_CHAT_ID", "").strip()
