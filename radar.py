@@ -4,6 +4,7 @@ import hashlib
 import json
 import os
 from pathlib import Path
+import re
 from urllib.parse import urljoin, urlparse
 from bs4 import BeautifulSoup
 import feedparser
@@ -894,7 +895,7 @@ PWA_HTML = """<!DOCTYPE html>
       const rows = state.health.map(h => {
         const cls = h.status === "online" ? "st-online" : (h.status === "requires-setup" ? "st-requires-setup" : "st-error");
         const hrs = h.updated_at ? Math.max(0, Math.round((Date.now() - new Date(h.updated_at)) / 3600000)) : "—";
-        return `<tr><td>${h.name}</td><td>${h.lang || ""}</td><td class="${cls}"><b>${h.status}</b></td><td>${hrs === "—" ? "—" : hrs + " ч"}</td><td><a href="${h.url}" target="_blank" style="color:var(--gold)">URL</a></td></tr>`;
+        return `<tr><td>${h.name}</td><td>${h.lang || ""}</td><td class="${cls}"><b>${h.status}</b> (${h.count ?? 0})</td><td>${hrs === "—" ? "—" : hrs + " ч"}</td><td><a href="${h.url}" target="_blank" style="color:var(--gold)">URL</a></td></tr>`;
       }).join("");
       wrap.innerHTML = `<div class="card" style="overflow-x:auto"><table class="health-table"><thead><tr><th>Источник</th><th>Яз.</th><th>Статус</th><th>Обновлено</th><th>Ссылка</th></tr></thead><tbody>${rows}</tbody></table></div>`;
     }
@@ -1124,7 +1125,7 @@ async def fetch_source(client: httpx.AsyncClient, src: tuple) -> list[dict]:
     except Exception:
         pass
 
-    await asyncio.sleep(0.4)
+    await asyncio.sleep(0.25)
     resp = await client.get(url, follow_redirects=True)
     resp.raise_for_status()
     raw = resp.text
@@ -1132,7 +1133,7 @@ async def fetch_source(client: httpx.AsyncClient, src: tuple) -> list[dict]:
     if kind == "rss":
         feed = feedparser.parse(raw)
         out = []
-        for e in feed.entries[:20]:
+        for e in feed.entries[:30]:
             txt = f"{e.get('title','')}\n{BeautifulSoup(e.get('summary',''), 'html.parser').get_text(' ', strip=True)}"
             if len(txt.strip()) > 25:
                 out.append({"text": txt[:3000], "link": e.get("link") or url, "hash": sha(txt), "src_id": sid, "src_name": name, "src_url": url})
@@ -1153,24 +1154,146 @@ async def fetch_source(client: httpx.AsyncClient, src: tuple) -> list[dict]:
                 lnk_el = wrap.select_one(".tgme_widget_message_date")
                 lnk = lnk_el["href"] if lnk_el and lnk_el.has_attr("href") else url
                 out.append({"text": txt[:3000], "link": lnk, "hash": sha(txt), "src_id": sid, "src_name": name, "src_url": url})
-            if len(out) >= 20:
+            if len(out) >= 30:
                 break
         return out
 
-    keys = ("dance", "dancer", "ballroom", "latin", "ballet", "contemporary", "audition", "casting", "cruise", "танец", "танцор", "бальн", "кастинг", "danse", "tanz", "danza")
+    keys = (
+        "dance", "dancer", "ballroom", "latin", "ballet", "contemporary", "audition",
+        "casting", "cruise", "choreographer", "performer", "танец", "танцор", "бальн",
+        "кастинг", "danse", "tanz", "danza", "job", "career", "vacancy", "auditions"
+    )
     out = []
     seen_h = set()
-    for card in soup.select("article, .job, .audition, .casting, .card, li")[:60]:
-        txt = " ".join(card.get_text(" ", strip=True).split())
-        if 40 <= len(txt) <= 2200 and any(k in txt.lower() for k in keys):
-            h = sha(txt)
+
+    def add_candidate(txt: str, link: str):
+        clean = " ".join(txt.split())
+        if 35 <= len(clean) <= 2400 and any(k in clean.lower() for k in keys):
+            h = sha(clean)
             if h not in seen_h:
                 seen_h.add(h)
-                a = card.find("a", href=True)
-                out.append({"text": txt, "link": urljoin(url, a["href"]) if a else url, "hash": h, "src_id": sid, "src_name": name, "src_url": url})
-                if len(out) >= 20:
-                    break
+                out.append({"text": clean, "link": link, "hash": h, "src_id": sid, "src_name": name, "src_url": url})
+
+    for card in soup.select("article, .job, .audition, .casting, .card, .post, .listing, li, section, div")[:160]:
+        txt = card.get_text(" ", strip=True)
+        if 35 <= len(txt) <= 2200:
+            a = card.find("a", href=True)
+            add_candidate(txt, urljoin(url, a["href"]) if a else url)
+        if len(out) >= 25:
+            break
+
+    # Подтягиваем ссылки на конкретные объявления с каталога (1 уровень вглубь, до 5 ссылок на источник)
+    sub_links = []
+    for a in soup.find_all("a", href=True):
+        href = urljoin(url, a["href"])
+        atext = " ".join(a.get_text(" ", strip=True).split())
+        if urlparse(href).netloc == parsed.netloc and href != url and len(atext) >= 8:
+            if any(w in (href + " " + atext).lower() for w in ("audition", "casting", "job", "career", "dancer", "dance", "vacancy")):
+                if href not in sub_links:
+                    sub_links.append(href)
+        if len(sub_links) >= 5:
+            break
+
+    for sub_url in sub_links:
+        if len(out) >= 30:
+            break
+        try:
+            r2 = await client.get(sub_url, follow_redirects=True, timeout=10.0)
+            if r2.status_code == 200:
+                s2 = BeautifulSoup(r2.text, "html.parser")
+                for bad in s2(["script", "style", "noscript", "svg", "nav", "footer", "header"]):
+                    bad.decompose()
+                main_txt = s2.get_text(" ", strip=True)
+                add_candidate(main_txt[:2200], sub_url)
+        except Exception:
+            continue
+
     return out
+
+
+def heuristic_extract(raw_item: dict) -> dict | None:
+    txt = raw_item["text"]
+    low = txt.lower()
+    dance_markers = (
+        "dance", "dancer", "ballroom", "latin", "standard", "ballet", "contemporary",
+        "hip-hop", "hiphop", "jazz", "musical", "show", "acro", "k-pop", "folk",
+        "танец", "танцор", "бальн", "хореограф", "danse", "tanz", "danza"
+    )
+    if not any(m in low for m in dance_markers):
+        return None
+
+    genres = []
+    for g, kws in {
+        "ballroom": ["ballroom", "бальн"],
+        "latin": ["latin", "латин", "salsa", "bachata"],
+        "standard": ["standard", "стандарт", "waltz", "tango"],
+        "classical": ["classical", "ballet", "классик", "балет"],
+        "neoclassical": ["neoclassical", "неоклассик"],
+        "contemporary": ["contemporary", "контемп", "современн"],
+        "modern": ["modern", "модерн"],
+        "jazz": ["jazz", "джаз"],
+        "hiphop": ["hip-hop", "hiphop", "street", "хип-хоп", "стрит"],
+        "musical": ["musical", "мюзикл"],
+        "show": ["show", "шоу", "cabaret"],
+        "acro": ["acro", "circus", "акро", "цирк"],
+        "kpop": ["k-pop", "kpop"],
+        "folk": ["folk", "народн"],
+    }.items():
+        if any(k in low for k in kws):
+            genres.append(g)
+
+    ctype = "other"
+    region = "other"
+    if any(k in low for k in ("cruise", "ship", "liner", "круиз", "лайнер")):
+        ctype = "cruise"
+        region = "cruise_global"
+    elif any(k in low for k in ("theme park", "park", "resort", "парк", "курорт")):
+        ctype = "park"
+    elif any(k in low for k in ("tour", "тур")):
+        ctype = "tour"
+    elif any(k in low for k in ("season", "сезон", "ensemble", "company", "theatre", "theater", "театр")):
+        ctype = "season"
+    elif any(k in low for k in ("show", "шоу")):
+        ctype = "show"
+
+    couple = True if any(k in low for k in ("couple", "pair", "пара", "дуэт")) else None
+
+    curr = "USD"
+    if "€" in txt or "eur" in low:
+        curr = "EUR"
+    elif "£" in txt or "gbp" in low:
+        curr = "GBP"
+
+    amounts = [float(x.replace(",", "")) for x in re.findall(r"(?:\$|€|£)?\s*(\d{3,5}(?:,\d{3})?)(?:\s*(?:usd|eur|gbp|/mo|/month|per month|мес))?", low)]
+    plausible = [a for a in amounts if 400 <= a <= 15000]
+    amt_min = min(plausible) if plausible else None
+    amt_max = max(plausible) if plausible else None
+
+    title_line = txt.split(".")[0][:110].strip() or raw_item["src_name"]
+    return {
+        "is_dance_contract": True,
+        "source_language": "ru" if re.search(r"[а-яА-ЯёЁ]", txt) else "en",
+        "title_en": title_line,
+        "title_ru": title_line,
+        "employer": raw_item["src_name"],
+        "country": "",
+        "city": "",
+        "region": region,
+        "genres": genres or ["show"],
+        "contract_type": ctype,
+        "couple": couple,
+        "compensation": {"amount_min": amt_min, "amount_max": amt_max, "currency": curr, "period": "month"},
+        "benefits": {
+            "housing": any(k in low for k in ("housing", "accommodation", "cabin", "жиль", "проживан")),
+            "flights": any(k in low for k in ("flight", "airfare", "travel", "перел", "билет")),
+            "meals": any(k in low for k in ("meals", "board", "food", "питан")),
+            "visa_sponsored": any(k in low for k in ("visa", "work permit", "виз")),
+            "visa_type": "",
+        },
+        "dates": {"start": "", "duration_months": None, "deadline": ""},
+        "requirements": {"height": "", "age": "", "languages": [], "experience": ""},
+        "contacts": {"website": raw_item["link"], "email": "", "phone": "", "social": "", "director": ""},
+    }
 
 
 async def gemini_extract_batches(new_items: list[dict], usage_path: Path) -> dict[str, dict]:
@@ -1183,7 +1306,7 @@ async def gemini_extract_batches(new_items: list[dict], usage_path: Path) -> dic
     if usage.get("date") != today:
         usage = {"date": today, "count": 0}
 
-    max_per_run = int(os.getenv("MAX_GEMINI_CALLS_PER_RUN", "30"))
+    max_per_run = int(os.getenv("MAX_GEMINI_CALLS_PER_RUN", "60"))
     daily_cap = int(os.getenv("DAILY_GEMINI_LIMIT", "750"))
     model = os.getenv("GEMINI_MODEL", "gemini-2.0-flash")
 
@@ -1200,7 +1323,7 @@ async def gemini_extract_batches(new_items: list[dict], usage_path: Path) -> dic
 
     out_map: dict[str, dict] = {}
     calls = 0
-    batch_size = 6
+    batch_size = 8
     endpoint = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={key}"
 
     async with httpx.AsyncClient(timeout=30.0) as client:
@@ -1208,18 +1331,18 @@ async def gemini_extract_batches(new_items: list[dict], usage_path: Path) -> dic
             if calls >= max_per_run or usage["count"] >= daily_cap:
                 break
             chunk = new_items[i : i + batch_size]
-            payload = [{"index": idx, "url": it["link"], "text": it["text"][:1800]} for idx, it in enumerate(chunk)]
+            payload = [{"index": idx, "url": it["link"], "text": it["text"][:1600]} for idx, it in enumerate(chunk)]
             body = {
                 "systemInstruction": {"parts": [{"text": prompt}]},
                 "contents": [{"parts": [{"text": json.dumps(payload, ensure_ascii=False)}]}],
                 "generationConfig": {"responseMimeType": "application/json", "temperature": 0.1},
             }
-            for attempt in range(4):
+            for attempt in range(3):
                 calls += 1
                 usage["count"] += 1
                 r = await client.post(endpoint, json=body)
                 if r.status_code == 429:
-                    await asyncio.sleep(4.0 * (2 ** attempt))
+                    await asyncio.sleep(3.0 * (2 ** attempt))
                     continue
                 if r.status_code >= 400:
                     break
@@ -1379,7 +1502,7 @@ async def main():
 
     health = []
     collected = []
-    headers = {"User-Agent": "DanceContractRadar/1.0 (+public-auditions)"}
+    headers = {"User-Agent": "Mozilla/5.0 (compatible; DanceContractRadar/1.2)"}
     async with httpx.AsyncClient(headers=headers, timeout=14.0) as client:
         for src in SOURCES:
             sid, name, url, kind, lang, req_setup = src
@@ -1393,13 +1516,15 @@ async def main():
 
     raw_by_hash = {item["hash"]: item for item in collected}
     new_items = [item for h, item in raw_by_hash.items() if h not in seen]
-    extracted = await gemini_extract_batches(new_items, CACHE_DIR / "gemini_usage.json")
+    extracted = await gemini_extract_batches(new_items[:300], CACHE_DIR / "gemini_usage.json")
 
     parsed_records = []
-    for h, ext in extracted.items():
-        rec = normalize_record(h, ext, raw_by_hash[h], fx, now_iso)
-        if rec:
-            parsed_records.append(rec)
+    for h, item in list(raw_by_hash.items())[:300]:
+        ext = extracted.get(h) or heuristic_extract(item)
+        if ext:
+            rec = normalize_record(h, ext, item, fx, now_iso)
+            if rec:
+                parsed_records.append(rec)
         seen[h] = now_iso
 
     deduped = dedup_and_sort(parsed_records)
