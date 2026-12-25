@@ -249,7 +249,6 @@ PWA_HTML = """<!DOCTYPE html>
       --surface-2: #18181D;
       --border: rgba(212, 175, 55, 0.22);
       --gold: #E5C158;
-      --gold-dim: #B8922E;
       --gold-grad: linear-gradient(135deg, #F6E27A 0%, #D4AF37 52%, #9A7418 100%);
       --text: #F5F3EE;
       --muted: #A7A298;
@@ -881,19 +880,34 @@ PWA_HTML = """<!DOCTYPE html>
       renderHealth();
     }
 
+    async function fetchJsonSmart(relPath) {
+      const candidates = [
+        "./" + relPath,
+        "../" + relPath,
+        "/dance-contract-radar/" + relPath,
+        "/dance-contract-radar/docs/" + relPath
+      ];
+      for (const url of candidates) {
+        try {
+          const res = await fetch(url + "?t=" + Date.now());
+          if (res.ok) return await res.json();
+        } catch (_) {}
+      }
+      throw new Error("no json");
+    }
+
     async function loadData() {
       try {
-        const [cRes, eRes, hRes, mRes] = await Promise.all([
-          fetch("../data/contracts.json?t=" + Date.now()),
-          fetch("../data/employers.json?t=" + Date.now()),
-          fetch("../data/sources_health.json?t=" + Date.now()),
-          fetch("../data/meta.json?t=" + Date.now()),
+        const [cData, eData, hData, mData] = await Promise.all([
+          fetchJsonSmart("data/contracts.json"),
+          fetchJsonSmart("data/employers.json").catch(() => ({})),
+          fetchJsonSmart("data/sources_health.json").catch(() => []),
+          fetchJsonSmart("data/meta.json").catch(() => ({})),
         ]);
-        if (!cRes.ok) throw new Error("network");
-        state.contracts = await cRes.json();
-        state.employers = eRes.ok ? await eRes.json() : {};
-        state.health = hRes.ok ? await hRes.json() : [];
-        state.meta = mRes.ok ? await mRes.json() : {};
+        state.contracts = Array.isArray(cData) ? cData : [];
+        state.employers = eData || {};
+        state.health = Array.isArray(hData) ? hData : [];
+        state.meta = mData || {};
         document.getElementById("t-offline-pill").style.display = "none";
       } catch (e) {
         document.getElementById("t-offline-pill").style.display = "inline-block";
@@ -901,7 +915,6 @@ PWA_HTML = """<!DOCTYPE html>
       renderAll();
     }
 
-    // Привязка контролов
     document.getElementById("btn-lang").onclick = () => {
       state.lang = state.lang === "ru" ? "en" : "ru";
       saveLocal();
@@ -979,7 +992,6 @@ PWA_HTML = """<!DOCTYPE html>
       navigator.serviceWorker.register("sw.js").catch(() => {});
     }
 
-    // Стартовый пресет «Бальная пара — Latin + Standard, couple=true»
     document.getElementById("f-genre").value = "latin";
     document.getElementById("f-couple").value = "true";
     loadData();
@@ -1016,15 +1028,9 @@ self.addEventListener('fetch', e => {
 
 def ensure_pwa_files():
     DOCS_DIR.mkdir(parents=True, exist_ok=True)
-    index_p = DOCS_DIR / "index.html"
-    man_p = DOCS_DIR / "manifest.json"
-    sw_p = DOCS_DIR / "sw.js"
-    if not index_p.exists():
-        index_p.write_text(PWA_HTML, encoding="utf-8")
-    if not man_p.exists():
-        man_p.write_text(PWA_MANIFEST, encoding="utf-8")
-    if not sw_p.exists():
-        sw_p.write_text(PWA_SW, encoding="utf-8")
+    (DOCS_DIR / "index.html").write_text(PWA_HTML, encoding="utf-8")
+    (DOCS_DIR / "manifest.json").write_text(PWA_MANIFEST, encoding="utf-8")
+    (DOCS_DIR / "sw.js").write_text(PWA_SW, encoding="utf-8")
 
 
 def sha(txt: str) -> str:
