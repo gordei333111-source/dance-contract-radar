@@ -29,5 +29,103 @@
     "negative_reviews": [],
     "reviews_status": "OK",
     "red_flags": []
+  },
+  "rws": {
+    "name": "RWS Entertainment Group",
+    "website": "https://www.rwsglobal.com/cdn-cgi/l/email-protection#99e9f1f0eaf1f0f7fed9ebeeeafef5f6fbf8f5b7faf6f4",
+    "positive_reviews": [],
+    "negative_reviews": [],
+    "reviews_status": "— (источники не найдены)",
+    "red_flags": []
+  },
+  "dancing_opportunities_rss": {
+    "name": "Dancing Opportunities RSS",
+    "website": "https://dancingopportunities.com/international-casting-call-singers-dancers-summer-2027-greece/",
+    "positive_reviews": [],
+    "negative_reviews": [],
+    "reviews_status": "— (источники не найдены)",
+    "red_flags": []
+  },
+  "dancing_opportunities_web": {
+    "name": "Dancing Opportunities Web",
+    "website": "https://dancingopportunities.com/category/dance-jobs/",
+    "positive_reviews": [],
+    "negative_reviews": [],
+    "reviews_status": "— (источники не найдены)",
+    "red_flags": []
+  },
+  "cirque": {
+    "name": "Cirque du Soleil",
+    "website": "https://casting.cirquedusoleil.com/disciplines/athletes/acrobatic-gymnastics",
+    "positive_reviews": [],
+    "negative_reviews": [],
+    "reviews_status": "— (источники не найдены)",
+    "red_flags": []
+  },
+  "msc_cruises": {
+    "name": "MSC Cruises",
+    "website": "https://careers.msccruises.com/gb/en/msccruises",
+    "positive_reviews": [],
+    "negative_reviews": [],
+    "reviews_status": "— (источники не найдены)",
+    "red_flags": []
+  },
+  "disney": {
+    "name": "Disney Live Entertainment",
+    "website": "https://careers.disneylandparis.com/en#content",
+    "positive_reviews": [],
+    "negative_reviews": [],
+    "reviews_status": "— (источники не найдены)",
+    "red_flags": []
+  },
+  "danceplug_auditions": {
+    "name": "DancePlug Auditions",
+    "website": "https://www.danceplug.com/list/audition",
+    "positive_reviews": [],
+    "negative_reviews": [],
+    "reviews_status": "— (источники не найдены)",
+    "red_flags": []
+  },
+  "aida_cruises_careers": {
+    "name": "AIDA Cruises Careers",
+    "website": "https://www.aida.de/careers/en",
+    "positive_reviews": [],
+    "negative_reviews": [],
+    "reviews_status": "— (источники не найдены)",
+    "red_flags": []
+  },
+  "virgin_voyages_careers": {
+    "name": "Virgin Voyages Careers",
+    "website": "https://www.virginvoyages.com/careers/shipboard",
+    "positive_reviews": [],
+    "negative_reviews": [],
+    "reviews_status": "— (источники не найдены)",
+    "red_flags": [
+      "upfront_payment_mention"
+    ]
+  },
+  "merlin_entertainments": {
+    "name": "Merlin Entertainments",
+    "website": "https://drive.google.com/file/d/1kBcihFmPMHC2R_Vgxi0wAY9GYgVAy9Vc/view?usp=sharing",
+    "positive_reviews": [],
+    "negative_reviews": [],
+    "reviews_status": "— (источники не найдены)",
+    "red_flags": []
+  },
+  "seabourn_careers": {
+    "name": "Seabourn Careers",
+    "website": "https://www.seabourn.com/content/sbn/us/en/faq/cruise-fraud-prevention-guidance",
+    "positive_reviews": [],
+    "negative_reviews": [],
+    "reviews_status": "— (источники не найдены)",
+    "red_flags": []
+  },
+  "dance_magazine_auditions": {
+    "name": "Dance Magazine Auditions",
+    "website": "https://dancespirit.com/",
+    "positive_reviews": [],
+    "negative_reviews": [],
+    "reviews_status": "— (источники не найдены)",
+    "red_flags": []
   }
 }
