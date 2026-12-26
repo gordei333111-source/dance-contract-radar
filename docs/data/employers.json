@@ -142,7 +142,7 @@
   },
   "princess_cruises_entertainment": {
     "name": "Princess Cruises Entertainment",
-    "website": "https://www.princesscruisesentertainment.com/careers/production-staff",
+    "website": "https://www.princesscruisesentertainment.com/careers/musicians",
     "positive_reviews": [],
     "negative_reviews": [],
     "pos_count": 0,
@@ -779,7 +779,9 @@
     "website": "https://t.me/s/commercial_dance_jobs",
     "positive_reviews": [],
     "negative_reviews": [],
-    "reviews_status": "— (источники не найдены)",
+    "pos_count": 0,
+    "neg_count": 0,
+    "reviews_status": "No public web reviews found",
     "red_flags": []
   },
   "tg__urgent_dancer_casting": {
