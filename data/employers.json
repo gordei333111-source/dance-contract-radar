@@ -767,5 +767,69 @@
     "negative_reviews": [],
     "reviews_status": "— (источники не найдены)",
     "red_flags": []
+  },
+  "ncl": {
+    "name": "Norwegian Cruise Line",
+    "website": "https://www.ncl.com/about/careers/corporate-employment",
+    "positive_reviews": [],
+    "negative_reviews": [],
+    "reviews_status": "— (источники не найдены)",
+    "red_flags": []
+  },
+  "fred__olsen_cruise_lines": {
+    "name": "Fred. Olsen Cruise Lines",
+    "website": "https://www.fredolsencruises.com/about-us/careers",
+    "positive_reviews": [],
+    "negative_reviews": [],
+    "reviews_status": "— (источники не найдены)",
+    "red_flags": []
+  },
+  "dance_informa_auditions": {
+    "name": "Dance Informa Auditions",
+    "website": "https://danceinforma.com/category/auditions/",
+    "positive_reviews": [],
+    "negative_reviews": [],
+    "reviews_status": "— (источники не найдены)",
+    "red_flags": []
+  },
+  "broadwayworld_auditions": {
+    "name": "BroadwayWorld Auditions",
+    "website": "https://www.broadwayworld.com/",
+    "positive_reviews": [],
+    "negative_reviews": [],
+    "reviews_status": "— (источники не найдены)",
+    "red_flags": []
+  },
+  "playbill_jobs___auditions": {
+    "name": "Playbill Jobs & Auditions",
+    "website": "https://www.playbill.com/jobs",
+    "positive_reviews": [],
+    "negative_reviews": [],
+    "reviews_status": "— (источники не найдены)",
+    "red_flags": []
+  },
+  "tanznetz_jobs__rss": {
+    "name": "Tanznetz Jobs (RSS)",
+    "website": "https://www.tanznetz.de/jobs",
+    "positive_reviews": [],
+    "negative_reviews": [],
+    "reviews_status": "— (источники не найдены)",
+    "red_flags": []
+  },
+  "cnd_france_auditions": {
+    "name": "CND France Auditions",
+    "website": "https://www.cnd.fr/fr/page/103-auditions",
+    "positive_reviews": [],
+    "negative_reviews": [],
+    "reviews_status": "— (источники не найдены)",
+    "red_flags": []
+  },
+  "dança_em_pauta__rss": {
+    "name": "Dança em Pauta (RSS)",
+    "website": "https://www.dancaempauta.com.br/category/artigo/",
+    "positive_reviews": [],
+    "negative_reviews": [],
+    "reviews_status": "— (источники не найдены)",
+    "red_flags": []
   }
 }
