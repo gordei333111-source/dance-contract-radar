@@ -15,6 +15,7 @@ DATA_DIR = ROOT / "data"
 CACHE_DIR = DATA_DIR / "cache"
 DOCS_DIR = ROOT / "docs"
 
+# (id, name, url, kind, lang, req_setup)
 BASE_SOURCES = [
     ("primeline_urgent", "Prime Line Agency — Urgent Ballroom & Latin Couples", "https://www.primelineagency.com/jobs/urgent/ballroom-latin-couples-worldwide-2027", "web", "EN", False),
     ("primeline_jobs", "Prime Line Agency — Jobs", "https://www.primelineagency.com/jobs", "web", "EN", False),
@@ -27,20 +28,20 @@ BASE_SOURCES = [
     ("ew_cruise_dancers", "Entertainers Worldwide — Cruise Dancers", "https://www.entertainersworldwidejobs.com/dancer-jobs/cruise-ship", "web", "EN", False),
     ("ew_ballroom_cruise", "Entertainers Worldwide — Ballroom Cruise", "https://www.entertainersworldwidejobs.com/ballroom-dancer-jobs/cruise-ship", "web", "EN", False),
     ("ew_dancer_jobs", "Entertainers Worldwide — Dancer Jobs", "https://www.entertainersworldwidejobs.com/dancer-jobs", "web", "EN", False),
-    ("backstage_dance", "Backstage — Dance Auditions", "https://www.backstage.com/casting/open-casting-calls/dance-auditions/", "web", "EN", False),
+    ("backstage_dance", "Backstage — Dance Auditions", "https://www.backstage.com/casting/open-casting-calls/dance-auditions/", "web", "EN", True),
     ("dance_opps_rss", "Dancing Opportunities (RSS)", "https://dancingopportunities.com/category/auditions/feed/", "rss", "EN", False),
     ("dance_opps_web", "Dancing Opportunities", "https://dancingopportunities.com/category/auditions/", "web", "EN", False),
-    ("rccl_auditions", "Royal Caribbean Productions", "https://www.royalcaribbeanproductions.com/auditions", "web", "EN", False),
-    ("rccl_careers", "Royal Caribbean Careers", "https://www.royalcaribbean.com/careers", "web", "EN", False),
+    ("rccl_auditions", "Royal Caribbean Productions", "https://www.royalcaribbeanproductions.com/auditions/", "web", "EN", False),
+    ("rccl_careers", "Royal Caribbean Careers", "https://www.royalcaribbean.com/careers/", "web", "EN", False),
     ("celebrity_ent", "Celebrity Cruises Entertainment", "https://www.celebritycruises.com/things-to-do-onboard/entertainment", "web", "EN", False),
-    ("ncl_casting", "Norwegian Cruise Line Casting", "https://www.ncl.com/about/careers/entertainment", "web", "EN", False),
-    ("msc_careers", "MSC Cruises Careers", "https://www.careers.msccruises.com/", "web", "EN/IT", False),
-    ("disney_cruise", "Disney Cruise Line Auditions", "https://jobs.disneycareers.com/auditions", "web", "EN", False),
+    ("ncl_casting", "Norwegian Cruise Line Casting", "https://www.ncl.com/about/careers", "web", "EN", False),
+    ("msc_careers", "MSC Cruises Careers", "https://www.careers.msccruises.com/go/Entertainment-Jobs/4462501/", "web", "EN/IT", False),
+    ("disney_cruise", "Disney Cruise Line Auditions", "https://www.disneyauditions.com/", "web", "EN", False),
     ("princess_ent", "Princess Cruises Entertainment", "https://www.princesscruisesentertainment.com/auditions", "web", "EN", False),
     ("princess_careers", "Princess Cruises Careers", "https://www.princess.com/careers/", "web", "EN", False),
     ("hal_careers", "Holland America Line Careers", "https://www.hollandamerica.com/en/careers", "web", "EN", False),
     ("cunard_careers", "Cunard Careers", "https://www.cunard.com/en-gb/about-us/careers", "web", "EN", False),
-    ("costa_careers", "Costa Crociere Careers", "https://www.costacruises.com/about-us/careers.html", "web", "IT/EN", False),
+    ("costa_careers", "Costa Crociere Careers", "https://www.costacrociere.it/lavora-con-noi.html", "web", "IT/EN", False),
     ("aida_careers", "AIDA Cruises Karriere", "https://www.aida.de/karriere", "web", "DE", False),
     ("tui_cruises", "TUI Cruises Karriere", "https://www.tuicruises.com/karriere", "web", "DE", False),
     ("virgin_voyages", "Virgin Voyages Careers", "https://www.virginvoyages.com/careers", "web", "EN", False),
@@ -62,10 +63,10 @@ BASE_SOURCES = [
     ("usj_recruit", "Universal Studios Japan", "https://www.usj.co.jp/recruit/", "web", "JA", False),
     ("ubr_careers", "Universal Beijing Resort", "https://www.universalbeijingresort.com/en/careers", "web", "ZH/EN", False),
     ("cirque_casting", "Cirque du Soleil Casting", "https://casting.cirquedusoleil.com/", "web", "EN/FR", False),
-    ("stage_dance", "The Stage Jobs — Dance", "https://jobs.thestage.co.uk/jobs/dance/", "web", "EN", False),
+    ("stage_dance", "The Stage Jobs — Dance", "https://www.thestage.co.uk/jobs/dance/", "web", "EN", False),
     ("danceplug", "DancePlug Auditions", "https://www.danceplug.com/auditions", "web", "EN", False),
-    ("mandy_dance", "Mandy — Dance Jobs", "https://www.mandy.com/aa/jobs/dance", "web", "EN", False),
-    ("starnow_dance", "StarNow — Dancers", "https://www.starnow.com/casting-calls/dancers/", "web", "EN", False),
+    ("mandy_dance", "Mandy — Dance Jobs", "https://www.mandy.com/aa/jobs/dance", "web", "EN", True),
+    ("starnow_dance", "StarNow — Dancers", "https://www.starnow.com/casting-calls/dancers/", "web", "EN", True),
     ("casting_networks", "Casting Networks", "https://www.castingnetworks.com/casting-calls/", "web", "EN", True),
     ("au_ditions_web", "au-di-tions.com", "https://au-di-tions.com/", "web", "EN", False),
     ("dance_mag", "Dance Magazine Auditions", "https://www.dancemagazine.com/auditions/", "web", "EN", False),
@@ -75,7 +76,7 @@ BASE_SOURCES = [
     ("mta_auditions", "MusicalTheatreAudition", "https://www.musicaltheatreaudition.com/", "web", "EN", False),
     ("broadwayworld", "BroadwayWorld Auditions", "https://www.broadwayworld.com/auditions/", "web", "EN", False),
     ("playbill_jobs", "Playbill Jobs & Auditions", "https://www.playbill.com/jobs", "web", "EN", False),
-    ("spotlight_uk", "Spotlight UK", "https://www.spotlight.com/", "web", "EN", False),
+    ("spotlight_uk", "Spotlight UK", "https://www.spotlight.com/", "web", "EN", True),
     ("actors_access", "Actors Access", "https://actorsaccess.com/", "web", "EN", True),
     ("artshub_jobs", "ArtsHub Jobs", "https://www.artshub.co.uk/jobs/", "web", "EN", False),
     ("ausdance_jobs", "Ausdance Auditions", "https://ausdance.org.au/", "web", "EN", False),
@@ -350,21 +351,21 @@ TELEGRAM_CHANNELS = [
 ]
 
 REAL_COMPANIES_AND_VENUES = [
-    ("staatsballett_berlin", "Staatsballett Berlin", "https://www.staatsballett-berlin.de/", "web", "DE/EN"),
-    ("bayerisches_ballett", "Bayerisches Staatsballett", "https://www.staatsoper.de/bayerisches-staatsballett", "web", "DE/EN"),
-    ("wiener_ballett", "Wiener Staatsballett", "https://www.wiener-staatsballett.at/", "web", "DE/EN"),
+    ("staatsballett_berlin", "Staatsballett Berlin", "https://www.staatsballett-berlin.de/en/ensemble/auditions", "web", "DE/EN"),
+    ("bayerisches_ballett", "Bayerisches Staatsballett", "https://www.staatsoper.de/bayerisches-staatsballett/ensemble/vorsprechen", "web", "DE/EN"),
+    ("wiener_ballett", "Wiener Staatsballett", "https://www.wiener-staatsballett.at/en/", "web", "DE/EN"),
     ("teatro_real_es", "Teatro Real Madrid", "https://www.teatroreal.es/", "web", "ES"),
-    ("liceu_bcn", "Gran Teatre del Liceu", "https://www.liceubarcelona.cat/", "web", "ES/CA/EN"),
-    ("funarte_br", "Funarte Brasil", "https://www.gov.br/funarte/", "web", "PT"),
-    ("la_scala_it", "Teatro alla Scala", "https://www.teatroallascala.org/", "web", "IT/EN"),
+    ("liceu_bcn", "Gran Teatre del Liceu", "https://www.liceubarcelona.cat/en", "web", "ES/CA/EN"),
+    ("funarte_br", "Funarte Brasil", "https://www.gov.br/funarte/pt-br", "web", "PT"),
+    ("la_scala_it", "Teatro alla Scala", "https://www.teatroallascala.org/en/", "web", "IT/EN"),
     ("ballet_jp", "Ballet JP Auditions", "https://www.ballet-jp.com/", "web", "JA"),
-    ("nntt_tokyo", "New National Theatre Tokyo", "https://www.nntt.jac.go.jp/", "web", "JA/EN"),
+    ("nntt_tokyo", "New National Theatre Tokyo", "https://www.nntt.jac.go.jp/english/", "web", "JA/EN"),
     ("arko_kr", "Arts Council Korea", "https://www.arko.or.kr/", "web", "KO"),
     ("spac_kr", "Seoul Performing Arts", "https://www.spac.or.kr/", "web", "KO"),
     ("chinadance_zh", "China Dance", "https://www.chinadance.cn/", "web", "ZH"),
     ("hkapa_edu", "HKAPA Performing Arts", "https://www.hkapa.edu/", "web", "ZH/EN"),
     ("dubai_opera", "Dubai Opera", "https://www.dubaiopera.com/", "web", "EN/AR"),
-    ("bolshoi_ru", "Большой театр", "https://bolshoi.ru/", "web", "RU"),
+    ("bolshoi_ru", "Большой театр", "https://bolshoi.ru/about/job/", "web", "RU"),
     ("mariinsky_ru", "Мариинский театр", "https://www.mariinsky.ru/", "web", "RU"),
     ("musicaltheatre_ru", "Театр мюзикла", "https://www.musicaltheatre.ru/", "web", "RU"),
     ("yubi_ru", "ДС Юбилейный Шоу", "https://yubi.ru/", "web", "RU"),
@@ -516,10 +517,10 @@ def build_sources() -> list[tuple]:
             items.append((sid, name, url, kind, lang, req_setup))
 
     for handle, title in TELEGRAM_CHANNELS:
-        add_src(f"tg_{handle}", title, f"https://t.me/s/{handle}", "telegram", "RU/EN")
+        add_src(f"tg_{handle}", title, f"https://t.me/s/{handle}", "telegram", "RU/EN", False)
 
     for sid, name, url, kind, lang in REAL_COMPANIES_AND_VENUES:
-        add_src(sid, name, url, kind, lang)
+        add_src(sid, name, url, kind, lang, False)
 
     return items
 
@@ -602,1398 +603,6 @@ DEMO_EMPLOYERS = {
     },
 }
 
-PWA_HTML = """<!DOCTYPE html>
-<html lang="ru" data-theme="dark">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="theme-color" content="#000000" />
-  <link rel="manifest" href="manifest.json" />
-  <title>Dance Contract Radar</title>
-  <style>
-    :root, [data-theme="dark"] {
-      --bg: #000000;
-      --elevated: #1C1C1E;
-      --elevated-2: #2C2C2E;
-      --glass: rgba(28, 28, 30, 0.78);
-      --glass-border: rgba(255, 255, 255, 0.12);
-      --hairline: rgba(255, 255, 255, 0.09);
-      --label: #FFFFFF;
-      --secondary: rgba(235, 235, 245, 0.62);
-      --tertiary: rgba(235, 235, 245, 0.38);
-      --accent: #0A84FF;
-      --accent-soft: rgba(10, 132, 255, 0.16);
-      --green: #30D158;
-      --green-soft: rgba(48, 209, 88, 0.16);
-      --amber: #FF9F0A;
-      --amber-soft: rgba(255, 159, 10, 0.16);
-      --red: #FF453A;
-      --red-soft: rgba(255, 69, 58, 0.16);
-      --shadow: 0 10px 30px rgba(0, 0, 0, 0.45);
-    }
-
-    [data-theme="light"] {
-      --bg: #F2F2F7;
-      --elevated: #FFFFFF;
-      --elevated-2: #F2F2F7;
-      --glass: rgba(255, 255, 255, 0.84);
-      --glass-border: rgba(60, 60, 67, 0.14);
-      --hairline: rgba(60, 60, 67, 0.12);
-      --label: #000000;
-      --secondary: rgba(60, 60, 67, 0.68);
-      --tertiary: rgba(60, 60, 67, 0.44);
-      --accent: #007AFF;
-      --accent-soft: rgba(0, 122, 255, 0.12);
-      --green: #248A3D;
-      --green-soft: rgba(36, 138, 61, 0.12);
-      --amber: #C93400;
-      --amber-soft: rgba(255, 149, 0, 0.14);
-      --red: #D70015;
-      --red-soft: rgba(255, 59, 48, 0.12);
-      --shadow: 0 8px 24px rgba(0, 0, 0, 0.06);
-    }
-
-    * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
-    html { scroll-behavior: smooth; }
-    body {
-      margin: 0;
-      background: var(--bg);
-      color: var(--label);
-      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Inter", system-ui, sans-serif;
-      line-height: 1.45;
-      -webkit-font-smoothing: antialiased;
-      transition: background-color 0.2s ease, color 0.2s ease;
-    }
-
-    .num { font-variant-numeric: tabular-nums; }
-
-    header {
-      position: sticky;
-      top: 0;
-      z-index: 30;
-      background: var(--glass);
-      backdrop-filter: saturate(180%) blur(24px);
-      -webkit-backdrop-filter: saturate(180%) blur(24px);
-      border-bottom: 1px solid var(--hairline);
-      padding: 12px 20px;
-      display: flex;
-      flex-wrap: wrap;
-      gap: 12px;
-      align-items: center;
-      justify-content: space-between;
-    }
-
-    .brand-title {
-      font-size: 1.25rem;
-      font-weight: 700;
-      letter-spacing: -0.022em;
-      margin: 0;
-      color: var(--label);
-    }
-
-    .meta-bar {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-      align-items: center;
-      font-size: 0.8rem;
-      color: var(--secondary);
-    }
-
-    button, select, input {
-      min-height: 36px;
-      border-radius: 10px;
-      border: 1px solid var(--glass-border);
-      background: var(--elevated-2);
-      color: var(--label);
-      padding: 0 12px;
-      font-size: 0.84rem;
-      font-family: inherit;
-      transition: background-color 0.16s ease, border-color 0.16s ease, transform 0.12s ease;
-    }
-
-    button {
-      font-weight: 590;
-      cursor: pointer;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 6px;
-    }
-
-    button:active { transform: scale(0.98); }
-    button:hover, select:hover, input:focus { border-color: var(--accent); outline: none; }
-
-    .btn-primary {
-      background: var(--accent);
-      color: #FFFFFF;
-      border-color: var(--accent);
-    }
-
-    .btn-agency {
-      background: var(--accent-soft);
-      color: var(--accent);
-      border-color: transparent;
-      font-size: 0.78rem;
-      min-height: 30px;
-      padding: 0 10px;
-      border-radius: 999px;
-    }
-
-    .btn-live.on {
-      background: var(--green-soft);
-      border-color: var(--green);
-      color: var(--green);
-    }
-
-    .container {
-      max-width: 1380px;
-      margin: 0 auto;
-      padding: 16px 20px 92px;
-    }
-
-    .presets {
-      display: flex;
-      gap: 8px;
-      overflow-x: auto;
-      padding-bottom: 10px;
-      margin-bottom: 12px;
-      scrollbar-width: none;
-    }
-    .presets::-webkit-scrollbar { display: none; }
-
-    .preset-chip {
-      white-space: nowrap;
-      flex-shrink: 0;
-      border-radius: 999px;
-      min-height: 32px;
-      padding: 0 14px;
-      font-size: 0.8rem;
-      background: var(--elevated);
-    }
-
-    .preset-chip.active {
-      background: var(--accent);
-      color: #FFFFFF;
-      border-color: var(--accent);
-    }
-
-    .nav-strip {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
-      margin-bottom: 14px;
-      align-items: center;
-      justify-content: space-between;
-      background: var(--elevated);
-      border: 1px solid var(--hairline);
-      border-radius: 14px;
-      padding: 8px 10px;
-      box-shadow: var(--shadow);
-    }
-
-    .nav-group { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
-
-    .nav-btn {
-      background: transparent;
-      border-color: transparent;
-      color: var(--secondary);
-      border-radius: 9px;
-    }
-
-    .nav-btn.active {
-      background: var(--accent-soft);
-      color: var(--accent);
-      border-color: transparent;
-    }
-
-    .filters-panel {
-      background: var(--elevated);
-      border: 1px solid var(--hairline);
-      border-radius: 18px;
-      padding: 16px;
-      margin-bottom: 12px;
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(195px, 1fr));
-      gap: 12px;
-      box-shadow: var(--shadow);
-    }
-
-    .field {
-      display: flex;
-      flex-direction: column;
-      gap: 5px;
-      font-size: 0.74rem;
-      font-weight: 500;
-      color: var(--secondary);
-    }
-
-    .field input[type="range"] {
-      padding: 0;
-      min-height: 32px;
-      background: transparent;
-      border: none;
-      accent-color: var(--accent);
-    }
-
-    .multi-genres {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 5px;
-      max-height: 78px;
-      overflow-y: auto;
-      background: var(--elevated-2);
-      border: 1px solid var(--glass-border);
-      border-radius: 10px;
-      padding: 6px;
-    }
-
-    .genre-pill {
-      display: inline-flex;
-      align-items: center;
-      gap: 5px;
-      font-size: 0.74rem;
-      color: var(--label);
-      padding: 3px 8px;
-      border-radius: 7px;
-      background: var(--elevated);
-      cursor: pointer;
-    }
-
-    .genre-pill input { min-height: auto; width: auto; margin: 0; padding: 0; accent-color: var(--accent); }
-
-    .active-filters-bar {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 6px;
-      margin-bottom: 14px;
-      align-items: center;
-    }
-
-    .active-chip {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      font-size: 0.75rem;
-      min-height: 28px;
-      padding: 0 11px;
-      background: var(--accent-soft);
-      border: 1px solid transparent;
-      color: var(--accent);
-      border-radius: 999px;
-      cursor: pointer;
-    }
-
-    .kpi-strip {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
-      gap: 12px;
-      margin-bottom: 14px;
-    }
-
-    .kpi-box {
-      background: var(--elevated);
-      border: 1px solid var(--hairline);
-      border-radius: 16px;
-      padding: 14px 16px;
-      box-shadow: var(--shadow);
-    }
-
-    .kpi-label { font-size: 0.74rem; color: var(--secondary); font-weight: 500; }
-    .kpi-num { font-size: 1.35rem; font-weight: 700; letter-spacing: -0.02em; color: var(--label); margin-top: 4px; }
-
-    .summary-line {
-      font-size: 0.84rem;
-      color: var(--secondary);
-      margin-bottom: 12px;
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
-      align-items: center;
-    }
-
-    .grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(345px, 1fr));
-      gap: 16px;
-    }
-
-    .card {
-      background: var(--elevated);
-      border: 1px solid var(--hairline);
-      border-radius: 20px;
-      padding: 18px;
-      display: flex;
-      flex-direction: column;
-      gap: 12px;
-      box-shadow: var(--shadow);
-      cursor: pointer;
-      transition: transform 0.18s ease, border-color 0.18s ease;
-    }
-
-    .card:hover { transform: translateY(-2px); border-color: var(--accent); }
-    .card.is-new { border-color: var(--accent); }
-
-    .badges { display: flex; flex-wrap: wrap; gap: 6px; }
-
-    .badge {
-      font-size: 0.7rem;
-      font-weight: 600;
-      padding: 3px 9px;
-      border-radius: 999px;
-      background: var(--elevated-2);
-      color: var(--secondary);
-      border: 1px solid var(--hairline);
-    }
-
-    .badge.accent { background: var(--accent-soft); color: var(--accent); border-color: transparent; }
-    .badge.ok { background: var(--green-soft); color: var(--green); border-color: transparent; }
-    .badge.warn { background: var(--amber-soft); color: var(--amber); border-color: transparent; }
-    .badge.err { background: var(--red-soft); color: var(--red); border-color: transparent; }
-
-    .info-grid {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 8px;
-      background: var(--elevated-2);
-      border-radius: 14px;
-      padding: 10px 12px;
-      font-size: 0.8rem;
-    }
-
-    .info-cell span { color: var(--tertiary); display: block; font-size: 0.69rem; margin-bottom: 2px; }
-
-    .score-box {
-      display: flex;
-      justify-content: space-between;
-      align-items: baseline;
-      border-top: 1px solid var(--hairline);
-      padding-top: 10px;
-      gap: 10px;
-    }
-
-    .score-val { font-size: 1.2rem; font-weight: 700; letter-spacing: -0.02em; color: var(--green); }
-
-    .dossier {
-      background: var(--elevated-2);
-      border-radius: 14px;
-      padding: 12px;
-      font-size: 0.78rem;
-    }
-
-    .dossier-cols { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 6px; color: var(--secondary); }
-
-    .actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto; padding-top: 4px; }
-    .actions button, .actions a, .actions select {
-      min-height: 34px;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      text-decoration: none;
-      border-radius: 10px;
-      padding: 0 10px;
-      font-size: 0.8rem;
-      border: 1px solid var(--glass-border);
-      background: var(--elevated-2);
-      color: var(--label);
-    }
-
-    .mobile-bottom-nav { display: none; }
-
-    .undo-bar {
-      position: fixed;
-      bottom: 72px;
-      left: 50%;
-      transform: translateX(-50%);
-      z-index: 50;
-      background: var(--glass);
-      backdrop-filter: saturate(180%) blur(20px);
-      border: 1px solid var(--glass-border);
-      border-radius: 14px;
-      padding: 10px 16px;
-      display: none;
-      gap: 12px;
-      align-items: center;
-      box-shadow: var(--shadow);
-    }
-
-    .modal-backdrop {
-      position: fixed;
-      inset: 0;
-      background: rgba(0, 0, 0, 0.52);
-      backdrop-filter: blur(10px);
-      -webkit-backdrop-filter: blur(10px);
-      z-index: 60;
-      display: none;
-      align-items: center;
-      justify-content: center;
-      padding: 16px;
-    }
-
-    .sheet {
-      background: var(--elevated);
-      border: 1px solid var(--glass-border);
-      border-radius: 22px;
-      max-width: 680px;
-      width: 100%;
-      max-height: 90vh;
-      overflow-y: auto;
-      padding: 22px;
-      display: flex;
-      flex-direction: column;
-      gap: 14px;
-      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.5);
-    }
-
-    .sheet-header {
-      display: flex;
-      justify-content: space-between;
-      align-items: flex-start;
-      gap: 12px;
-      border-bottom: 1px solid var(--hairline);
-      padding-bottom: 12px;
-    }
-
-    .sheet-close {
-      min-height: 32px;
-      width: 32px;
-      padding: 0;
-      border-radius: 999px;
-      flex-shrink: 0;
-    }
-
-    .sheet-section {
-      background: var(--elevated-2);
-      border-radius: 14px;
-      padding: 12px 14px;
-      font-size: 0.84rem;
-      display: flex;
-      flex-direction: column;
-      gap: 6px;
-    }
-
-    .sheet-section h4 {
-      margin: 0 0 2px;
-      font-size: 0.78rem;
-      text-transform: uppercase;
-      letter-spacing: 0.04em;
-      color: var(--tertiary);
-    }
-
-    .agency-offer-item {
-      border: 1px solid var(--hairline);
-      background: var(--elevated);
-      border-radius: 14px;
-      padding: 12px;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 10px;
-      cursor: pointer;
-    }
-    .agency-offer-item:hover { border-color: var(--accent); }
-
-    .health-table { width: 100%; border-collapse: collapse; font-size: 0.82rem; }
-    .health-table th, .health-table td { border-bottom: 1px solid var(--hairline); padding: 9px 8px; text-align: left; }
-    .health-table th { color: var(--secondary); font-weight: 600; font-size: 0.75rem; }
-    .st-online { color: var(--green); }
-    .st-error { color: var(--red); }
-    .st-requires-setup { color: var(--amber); }
-
-    @media (max-width: 768px) {
-      header { padding: 10px 14px; }
-      .container { padding: 12px 14px 96px; }
-      .grid { grid-template-columns: 1fr; }
-      .filters-panel { display: none; }
-      .filters-panel.open { display: grid; }
-      .modal-backdrop { align-items: flex-end; padding: 0; }
-      .sheet { border-radius: 22px 22px 0 0; max-height: 88vh; }
-      .mobile-bottom-nav {
-        display: grid;
-        grid-template-columns: repeat(4, 1fr);
-        gap: 6px;
-        position: fixed;
-        left: 0;
-        right: 0;
-        bottom: 0;
-        z-index: 45;
-        background: var(--glass);
-        backdrop-filter: saturate(180%) blur(24px);
-        -webkit-backdrop-filter: saturate(180%) blur(24px);
-        border-top: 1px solid var(--hairline);
-        padding: 8px 10px;
-      }
-      .mobile-bottom-nav button { min-height: 40px; font-size: 0.78rem; padding: 0 6px; border-radius: 10px; }
-    }
-  </style>
-</head>
-<body id="top">
-  <header>
-    <div>
-      <h1 class="brand-title">Dance Contract Radar</h1>
-      <div class="meta-bar num">
-        <span id="t-freshness"></span>
-        <span id="t-new-count" class="badge accent"></span>
-        <span id="t-live-status" class="badge"></span>
-        <span id="t-offline-pill" class="badge warn" style="display:none">OFFLINE</span>
-      </div>
-    </div>
-    <div class="meta-bar">
-      <button id="btn-theme" title="Переключить тему">🌙</button>
-      <button class="btn-live" id="btn-auto5">Auto 5s</button>
-      <button id="btn-lang">EN / RU</button>
-      <button id="btn-reload"></button>
-      <button id="btn-profile"></button>
-      <button id="btn-export-csv">CSV</button>
-      <button id="btn-export-json">JSON</button>
-    </div>
-  </header>
-
-  <main class="container">
-    <div class="presets" id="presets-bar"></div>
-
-    <div class="nav-strip" id="nav-strip">
-      <div class="nav-group">
-        <button class="nav-btn active" data-view="contracts" id="nav-contracts"></button>
-        <button class="nav-btn" data-view="tracker" id="nav-tracker"></button>
-        <button class="nav-btn" data-view="health" id="nav-health"></button>
-      </div>
-      <div class="nav-group">
-        <button id="btn-toggle-filters"></button>
-        <button id="btn-reset-filters"></button>
-        <button id="btn-save-preset"></button>
-        <a href="#top" id="btn-up" style="text-decoration:none;border:1px solid var(--glass-border);background:var(--elevated-2);color:var(--label);border-radius:10px;padding:8px 12px;font-size:0.82rem;font-weight:590;"></a>
-      </div>
-    </div>
-
-    <section class="filters-panel open" id="filters-panel">
-      <div class="field"><label id="lbl-search"></label><input id="f-search" type="search" /></div>
-      <div class="field"><label id="lbl-source"></label><select id="f-source"></select></div>
-      <div class="field"><label id="lbl-genres"></label><div class="multi-genres" id="f-genres-multi"></div></div>
-      <div class="field"><label id="lbl-region"></label><select id="f-region"></select></div>
-      <div class="field"><label><span id="lbl-minpay"></span>: <span id="v-minpay" class="num">0</span></label><input id="f-minpay" type="range" min="0" max="10000" step="100" value="0" /></div>
-      <div class="field"><label id="lbl-type"></label><select id="f-type"></select></div>
-      <div class="field"><label id="lbl-couple"></label><select id="f-couple"></select></div>
-      <div class="field"><label id="lbl-visa"></label><select id="f-visa"></select></div>
-      <div class="field"><label id="lbl-housing"></label><select id="f-housing"></select></div>
-      <div class="field"><label id="lbl-flights"></label><select id="f-flights"></select></div>
-      <div class="field"><label id="lbl-deadline"></label><select id="f-deadline"></select></div>
-      <div class="field"><label id="lbl-neg"></label><select id="f-neg"></select></div>
-      <div class="field"><label id="lbl-sort"></label><select id="f-sort"></select></div>
-    </section>
-
-    <div class="active-filters-bar" id="active-filters-bar"></div>
-    <div class="kpi-strip num" id="kpi-strip"></div>
-    <div class="summary-line" id="contracts-summary"></div>
-    <section id="view-contracts" class="grid"></section>
-    <section id="view-tracker" style="display:none"></section>
-    <section id="view-health" style="display:none"></section>
-  </main>
-
-  <nav class="mobile-bottom-nav" id="mob-nav" aria-label="Navigation"></nav>
-
-  <div class="undo-bar" id="undo-bar">
-    <span id="undo-text"></span>
-    <button class="btn-primary" id="btn-undo">Undo</button>
-  </div>
-
-  <!-- iOS Contract Detail Sheet Modal -->
-  <div class="modal-backdrop" id="detail-modal">
-    <div class="sheet" id="detail-sheet"></div>
-  </div>
-
-  <!-- Agency Offers Sheet Modal -->
-  <div class="modal-backdrop" id="agency-modal">
-    <div class="sheet" id="agency-sheet"></div>
-  </div>
-
-  <!-- Profile Modal -->
-  <div class="modal-backdrop" id="profile-modal">
-    <div class="sheet" style="max-width:480px;">
-      <h3 id="pm-title" style="margin:0;font-size:1.05rem;font-weight:700;"></h3>
-      <label class="field"><span id="pm-genres-lbl"></span><input id="p-genres" placeholder="latin, standard, ballroom" /></label>
-      <label class="field"><span id="pm-height-lbl"></span><input id="p-height" type="number" placeholder="170" /></label>
-      <label class="field"><span id="pm-age-lbl"></span><input id="p-age" type="number" placeholder="24" /></label>
-      <label class="field"><span id="pm-pass-lbl"></span><input id="p-passports" placeholder="RU, EU, UA" /></label>
-      <div style="display:flex;gap:8px;justify-content:flex-end;margin-top:4px;">
-        <button id="p-close"></button><button class="btn-primary" id="p-save"></button>
-      </div>
-    </div>
-  </div>
-
-  <script>
-    const I18N = {
-      ru: {
-        docTitle: "Dance Contract Radar",
-        loading: "Загрузка...", updatedAgo: (h) => `обновлено ${h} ч назад`, noData: "нет данных",
-        newSinceVisit: (n) => `Новых: ${n}`,
-        reload: "Обновить", profile: "Профиль %",
-        contracts: "Контракты", tracker: "Трекер заявок", sourcesTab: (n) => `Источники (${n})`,
-        filtersBtn: "Фильтры", resetAll: "Сбросить", savePreset: "+ Пресет", upBtn: "↑ Вверх",
-        searchLbl: "Поиск", searchPh: "круиз, latin, Berlin...",
-        sourceLbl: "Источник (предложений в скобках)", allSources: (n) => `Все источники (${n})`,
-        genresLbl: "Жанры (можно выбрать несколько)", regionLbl: "Регион",
-        regions: [["", "Все регионы"], ["cruise_global", "Круизы / Worldwide"], ["europe", "Европа"], ["north_america", "Северная Америка"], ["asia", "Азия"], ["middle_east", "Ближний Восток"], ["latin_america", "Латинская Америка"], ["other", "Другое"]],
-        minPayLbl: "Мин. Value/мес", typeLbl: "Тип контракта",
-        types: [["", "Любой тип"], ["cruise", "Круиз"], ["park", "Парк"], ["tour", "Тур"], ["show", "Шоу"], ["season", "Сезон"], ["gig", "Разовый"], ["other", "Другое"]],
-        coupleLbl: "Пара (Couple)", coupleOpts: [["", "Не важно"], ["true", "Да (Couple)"], ["false", "Соло / Нет"]],
-        visaLbl: "Виза спонсируется", housingLbl: "Жильё", flightsLbl: "Перелёт",
-        anyYes: [["", "Не важно"], ["true", "Да"]],
-        deadlineLbl: "Дедлайн до (дней)", deadlineOpts: [["", "Любой"], ["7", "7 дней"], ["14", "14 дней"], ["30", "30 дней"]],
-        negLbl: "Антискам / Негатив", negOpts: [["", "Все"], ["no_caution", "Без Caution"], ["only_verified", "Только Verified"]],
-        sortLbl: "Сортировка", sortOpts: [["score", "Total Value Score (USD/мес)"], ["pay", "Базовый гонорар USD/мес"], ["deadline", "Ближайший дедлайн"]],
-        activeFilters: (n) => `Активные фильтры (${n}):`,
-        kpiTotal: "Всего контрактов", kpiPay: "Со ставкой / оплатой", kpiCouple: "Для пар (Couple)", kpiLive: "Живых источников",
-        shownSummary: (a, b) => `Показано: <b class="num">${a}</b> из <b class="num">${b}</b>`, showHidden: (n) => `Показать скрытые (${n})`,
-        emptyContracts: "Нет контрактов по текущим фильтрам. Нажмите «Все контракты» или «Сбросить».",
-        genresCard: "Жанры", locCard: "Локация / Регион", basePayCard: "Базовая ставка", notSpecified: "Не указана",
-        condCard: "Условия", housingShort: "Жильё", visaShort: "Виза", flightsShort: "Перелёт",
-        tvsLabel: "Total Value Score", dossierTitle: "Досье работодателя", noReviews: "— (источники не найдены)",
-        posReviews: "Положительные", negReviews: "Отрицательные",
-        trackerSelect: "Трекер статуса...", hideBtn: "Скрыть", statusUpdated: "Статус обновлён", hiddenMsg: "Скрыто",
-        agencyOffersBtn: (n) => `Все предложения агентства (${n})`,
-        detailReq: "Требования", detailDates: "Даты и дедлайн", detailContacts: "Контакты и ссылки", detailBenefits: "Компенсация и бонусы",
-        trackerEmpty: "В трекере пока нет записей.",
-        thSource: "Источник", thLang: "Яз.", thStatus: "Статус", thOffers: "Предложений", thUpdated: "Обновлено", thLink: "Ссылка", findings: "находок", hoursShort: "ч",
-        mobContracts: "Контракты", mobFilters: "Фильтры", mobTracker: "Трекер",
-        pmTitle: "Локальный профиль артиста", pmGenres: "Жанры:", pmHeight: "Рост (см):", pmAge: "Возраст:", pmPass: "Паспорта:", pmClose: "Закрыть", pmSave: "Сохранить",
-        presetPrompt: "Название своего пресета:",
-        presets: {
-          all_contracts: "Все контракты", ballroom_couple: "Бальная пара — Latin + Standard, couple=true",
-          classical: "Классика", neoclassical: "Неоклассика", contemporary: "Контемп", modern: "Модерн",
-          jazz: "Джаз", hiphop: "Хип-хоп/стрит", ballroom: "Бальные", musical: "Мюзикл/шоу",
-          acro: "Акро", kpop: "K-pop", folk: "Народные"
-        },
-        genreNames: {
-          ballroom: "Бальные", latin: "Латина", standard: "Стандарт", classical: "Классика",
-          neoclassical: "Неоклассика", contemporary: "Контемп", modern: "Модерн", jazz: "Джаз",
-          hiphop: "Хип-хоп/стрит", musical: "Мюзикл", show: "Шоу", acro: "Акро", kpop: "K-pop", folk: "Народные"
-        },
-        statuses: { saved: "Сохранено", applied: "Отправлено", audition: "Прослушивание", offer: "Оффер", rejected: "Отказ" }
-      },
-      en: {
-        docTitle: "Dance Contract Radar",
-        loading: "Loading...", updatedAgo: (h) => `updated ${h}h ago`, noData: "no data",
-        newSinceVisit: (n) => `New: ${n}`,
-        reload: "Reload", profile: "Profile %",
-        contracts: "Contracts", tracker: "Tracker", sourcesTab: (n) => `Sources (${n})`,
-        filtersBtn: "Filters", resetAll: "Reset", savePreset: "+ Preset", upBtn: "↑ Top",
-        searchLbl: "Search", searchPh: "cruise, latin, Berlin...",
-        sourceLbl: "Source (offers count in brackets)", allSources: (n) => `All sources (${n})`,
-        genresLbl: "Genres (multi-select)", regionLbl: "Region",
-        regions: [["", "All regions"], ["cruise_global", "Cruises / Worldwide"], ["europe", "Europe"], ["north_america", "North America"], ["asia", "Asia"], ["middle_east", "Middle East"], ["latin_america", "Latin America"], ["other", "Other"]],
-        minPayLbl: "Min. Value/mo", typeLbl: "Contract type",
-        types: [["", "Any type"], ["cruise", "Cruise"], ["park", "Theme Park"], ["tour", "Tour"], ["show", "Show"], ["season", "Season"], ["gig", "Gig"], ["other", "Other"]],
-        coupleLbl: "Couple", coupleOpts: [["", "Any"], ["true", "Yes (Couple)"], ["false", "Solo / No"]],
-        visaLbl: "Visa sponsored", housingLbl: "Housing", flightsLbl: "Flights",
-        anyYes: [["", "Any"], ["true", "Yes"]],
-        deadlineLbl: "Deadline within (days)", deadlineOpts: [["", "Any"], ["7", "7 days"], ["14", "14 days"], ["30", "30 days"]],
-        negLbl: "Anti-scam / Flags", negOpts: [["", "All"], ["no_caution", "No Caution"], ["only_verified", "Verified only"]],
-        sortLbl: "Sort by", sortOpts: [["score", "Total Value Score (USD/mo)"], ["pay", "Base pay USD/mo"], ["deadline", "Nearest deadline"]],
-        activeFilters: (n) => `Active filters (${n}):`,
-        kpiTotal: "Total contracts", kpiPay: "With salary / pay", kpiCouple: "Couples", kpiLive: "Online sources",
-        shownSummary: (a, b) => `Showing: <b class="num">${a}</b> of <b class="num">${b}</b>`, showHidden: (n) => `Show hidden (${n})`,
-        emptyContracts: "No contracts match current filters. Click 'All contracts' or 'Reset'.",
-        genresCard: "Genres", locCard: "Location / Region", basePayCard: "Base pay", notSpecified: "Not specified",
-        condCard: "Benefits", housingShort: "Housing", visaShort: "Visa", flightsShort: "Flights",
-        tvsLabel: "Total Value Score", dossierTitle: "Employer dossier", noReviews: "— (no sources found)",
-        posReviews: "Positive", negReviews: "Negative",
-        trackerSelect: "Tracker status...", hideBtn: "Hide", statusUpdated: "Status updated", hiddenMsg: "Hidden",
-        agencyOffersBtn: (n) => `All agency offers (${n})`,
-        detailReq: "Requirements", detailDates: "Dates & Deadline", detailContacts: "Contacts & Links", detailBenefits: "Compensation & Benefits",
-        trackerEmpty: "No tracked contracts yet.",
-        thSource: "Source", thLang: "Lang", thStatus: "Status", thOffers: "Offers", thUpdated: "Updated", thLink: "Link", findings: "found", hoursShort: "h",
-        mobContracts: "Contracts", mobFilters: "Filters", mobTracker: "Tracker",
-        pmTitle: "Local Performer Profile", pmGenres: "Genres:", pmHeight: "Height (cm):", pmAge: "Age:", pmPass: "Passports:", pmClose: "Close", pmSave: "Save",
-        presetPrompt: "Custom preset name:",
-        presets: {
-          all_contracts: "All contracts", ballroom_couple: "Ballroom Couple — Latin + Standard, couple=true",
-          classical: "Classical", neoclassical: "Neoclassical", contemporary: "Contemporary", modern: "Modern",
-          jazz: "Jazz", hiphop: "Hip-hop / Street", ballroom: "Ballroom", musical: "Musical / Show",
-          acro: "Acro / Circus", kpop: "K-pop", folk: "Folk"
-        },
-        genreNames: {
-          ballroom: "Ballroom", latin: "Latin", standard: "Standard", classical: "Ballet",
-          neoclassical: "Neoclassical", contemporary: "Contemporary", modern: "Modern", jazz: "Jazz",
-          hiphop: "Hip-hop/Street", musical: "Musical", show: "Show", acro: "Acro", kpop: "K-pop", folk: "Folk"
-        },
-        statuses: { saved: "Saved", applied: "Applied", audition: "Audition", offer: "Offer", rejected: "Rejected" }
-      }
-    };
-
-    const GENRES_LIST = Object.keys(I18N.ru.genreNames);
-    const BUILTIN_PRESETS = [
-      { id: "all_contracts", genres: [], couple: "" },
-      { id: "ballroom_couple", genres: ["latin", "standard", "ballroom"], couple: "true" },
-      { id: "classical", genres: ["classical"], couple: "" },
-      { id: "neoclassical", genres: ["neoclassical"], couple: "" },
-      { id: "contemporary", genres: ["contemporary"], couple: "" },
-      { id: "modern", genres: ["modern"], couple: "" },
-      { id: "jazz", genres: ["jazz"], couple: "" },
-      { id: "hiphop", genres: ["hiphop"], couple: "" },
-      { id: "ballroom", genres: ["ballroom"], couple: "" },
-      { id: "musical", genres: ["musical", "show"], couple: "" },
-      { id: "acro", genres: ["acro"], couple: "" },
-      { id: "kpop", genres: ["kpop"], couple: "" },
-      { id: "folk", genres: ["folk"], couple: "" },
-    ];
-    const SYNONYMS = {
-      ballroom: ["ballroom", "бальн", "standard", "latin"], latin: ["latin", "латин", "salsa", "bachata", "cha"],
-      standard: ["standard", "стандарт", "waltz", "tango", "foxtrot"], contemporary: ["contemporary", "контемп", "современн"],
-      classical: ["classical", "ballet", "классик", "балет"], musical: ["musical", "мюзикл", "show", "шоу"],
-      hiphop: ["hiphop", "hip-hop", "хип-хоп", "street", "стрит"],
-    };
-    const STATUSES = ["saved", "applied", "audition", "offer", "rejected"];
-
-    let state = {
-      theme: localStorage.getItem("dcr_theme") || (window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark"),
-      lang: localStorage.getItem("dcr_lang") || "ru", contracts: [], employers: {}, health: [], meta: {},
-      tracker: JSON.parse(localStorage.getItem("dcr_tracker") || "{}"),
-      hidden: JSON.parse(localStorage.getItem("dcr_hidden") || "[]"),
-      customPresets: JSON.parse(localStorage.getItem("dcr_presets") || "[]"),
-      profile: JSON.parse(localStorage.getItem("dcr_profile") || "{}"),
-      seenIds: new Set(JSON.parse(localStorage.getItem("dcr_seen_ids") || "[]")),
-      selectedGenres: new Set(),
-      activePreset: "all_contracts", lastAction: null, auto5Timer: null, auto5On: false,
-    };
-
-    const applyTheme = () => {
-      document.documentElement.setAttribute("data-theme", state.theme);
-      document.getElementById("btn-theme").textContent = state.theme === "dark" ? "☀️" : "🌙";
-      localStorage.setItem("dcr_theme", state.theme);
-    };
-
-    const L = () => I18N[state.lang] || I18N.ru;
-
-    const saveLocal = () => {
-      localStorage.setItem("dcr_lang", state.lang);
-      localStorage.setItem("dcr_tracker", JSON.stringify(state.tracker));
-      localStorage.setItem("dcr_hidden", JSON.stringify(state.hidden));
-      localStorage.setItem("dcr_presets", JSON.stringify(state.customPresets));
-      localStorage.setItem("dcr_profile", JSON.stringify(state.profile));
-      localStorage.setItem("dcr_seen_ids", JSON.stringify([...state.seenIds]));
-    };
-
-    const fillSelect = (id, pairs) => {
-      const el = document.getElementById(id);
-      const prev = el.value;
-      el.innerHTML = pairs.map(([v, txt]) => `<option value="${v}">${txt}</option>`).join("");
-      if ([...el.options].some(o => o.value === prev)) el.value = prev;
-    };
-
-    const applyStaticTranslations = () => {
-      const d = L();
-      document.documentElement.lang = state.lang;
-      document.title = d.docTitle;
-      document.getElementById("btn-reload").textContent = d.reload;
-      document.getElementById("btn-profile").textContent = d.profile;
-      document.getElementById("nav-contracts").textContent = d.contracts;
-      document.getElementById("nav-tracker").textContent = d.tracker;
-      document.getElementById("btn-toggle-filters").textContent = d.filtersBtn;
-      document.getElementById("btn-reset-filters").textContent = d.resetAll;
-      document.getElementById("btn-save-preset").textContent = d.savePreset;
-      document.getElementById("btn-up").textContent = d.upBtn;
-
-      document.getElementById("lbl-search").textContent = d.searchLbl;
-      document.getElementById("f-search").placeholder = d.searchPh;
-      document.getElementById("lbl-source").textContent = d.sourceLbl;
-      document.getElementById("lbl-genres").textContent = d.genresLbl;
-      document.getElementById("lbl-region").textContent = d.regionLbl;
-      document.getElementById("lbl-minpay").textContent = d.minPayLbl;
-      document.getElementById("lbl-type").textContent = d.typeLbl;
-      document.getElementById("lbl-couple").textContent = d.coupleLbl;
-      document.getElementById("lbl-visa").textContent = d.visaLbl;
-      document.getElementById("lbl-housing").textContent = d.housingLbl;
-      document.getElementById("lbl-flights").textContent = d.flightsLbl;
-      document.getElementById("lbl-deadline").textContent = d.deadlineLbl;
-      document.getElementById("lbl-neg").textContent = d.negLbl;
-      document.getElementById("lbl-sort").textContent = d.sortLbl;
-
-      fillSelect("f-region", d.regions);
-      fillSelect("f-type", d.types);
-      fillSelect("f-couple", d.coupleOpts);
-      fillSelect("f-visa", d.anyYes);
-      fillSelect("f-housing", d.anyYes);
-      fillSelect("f-flights", d.anyYes);
-      fillSelect("f-deadline", d.deadlineOpts);
-      fillSelect("f-neg", d.negOpts);
-      fillSelect("f-sort", d.sortOpts);
-
-      document.getElementById("pm-title").textContent = d.pmTitle;
-      document.getElementById("pm-genres-lbl").textContent = d.pmGenres;
-      document.getElementById("pm-height-lbl").textContent = d.pmHeight;
-      document.getElementById("pm-age-lbl").textContent = d.pmAge;
-      document.getElementById("pm-pass-lbl").textContent = d.pmPass;
-      document.getElementById("p-close").textContent = d.pmClose;
-      document.getElementById("p-save").textContent = d.pmSave;
-
-      document.getElementById("mob-nav").innerHTML = `
-        <button onclick="switchView('contracts')">${d.mobContracts}</button>
-        <button onclick="toggleFiltersMobile()">${d.mobFilters}</button>
-        <button onclick="toggleAuto5()">Auto 5s</button>
-        <button onclick="switchView('tracker')">${d.mobTracker}</button>`;
-    };
-
-    const initGenreCheckboxes = () => {
-      const gNames = L().genreNames;
-      const box = document.getElementById("f-genres-multi");
-      box.innerHTML = GENRES_LIST.map(val => `
-        <label class="genre-pill">
-          <input type="checkbox" value="${val}" ${state.selectedGenres.has(val) ? "checked" : ""} onchange="toggleGenre('${val}', this.checked)" />
-          <span>${gNames[val] || val}</span>
-        </label>`).join("");
-    };
-
-    window.toggleGenre = (g, checked) => {
-      if (checked) state.selectedGenres.add(g); else state.selectedGenres.delete(g);
-      renderAll();
-    };
-
-    const getEmployerCounts = () => {
-      const counts = new Map();
-      for (const c of state.contracts) {
-        if (state.hidden.includes(c.id)) continue;
-        const eid = c.employer_canonical || c.employer;
-        counts.set(eid, (counts.get(eid) || 0) + 1);
-      }
-      return counts;
-    };
-
-    const getSourceOfferCounts = () => {
-      const counts = new Map();
-      for (const c of state.contracts) {
-        if (state.hidden.includes(c.id)) continue;
-        for (const s of (c.sources || [])) {
-          const key = s.name || s.url;
-          if (key) counts.set(key, (counts.get(key) || 0) + 1);
-        }
-      }
-      for (const h of state.health) {
-        if (!counts.has(h.name)) counts.set(h.name, h.count || 0);
-      }
-      return counts;
-    };
-
-    const rebuildSourceSelect = () => {
-      const d = L();
-      const sel = document.getElementById("f-source");
-      const prev = sel.value;
-      const counts = getSourceOfferCounts();
-      const sorted = [...counts.entries()].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]));
-      const totalOffers = state.contracts.filter(c => !state.hidden.includes(c.id)).length;
-      sel.innerHTML = `<option value="">${d.allSources(totalOffers)}</option>` + sorted.map(([name, cnt]) =>
-        `<option value="${name.replace(/"/g, "&quot;")}" ${prev === name ? "selected" : ""}>${name} (${cnt})</option>`
-      ).join("");
-    };
-
-    window.openDetailSheet = (id) => {
-      const c = state.contracts.find(x => x.id === id);
-      if (!c) return;
-      const d = L();
-      const title = (state.lang === "ru" ? c.title?.ru : c.title?.en) || c.title?.en || c.title?.ru;
-      const emp = state.employers[c.employer_canonical] || { positive_reviews: [], negative_reviews: [] };
-      const basePay = c.compensation?.usd_month_base || 0;
-      const curStatus = state.tracker[c.id] || "";
-      const stLabels = d.statuses;
-      const empOffersCount = getEmployerCounts().get(c.employer_canonical || c.employer) || 1;
-
-      const srcLinks = (c.sources || []).map(s => `<a href="${s.url}" target="_blank" rel="noopener" style="color:var(--accent);text-decoration:none;word-break:break-all;">${s.name}</a>`).join("<br/>");
-      const req = c.requirements || {};
-      const dt = c.dates || {};
-      const cnt = c.contacts || {};
-
-      document.getElementById("detail-sheet").innerHTML = `
-        <div class="sheet-header">
-          <div>
-            <div class="badges" style="margin-bottom:6px;">
-              ${(c.badges || []).map(b => `<span class="badge ${b === "Verified" ? "ok" : (b === "Caution" ? "warn" : "accent")}">${b}</span>`).join("")}
-            </div>
-            <h2 style="margin:0;font-size:1.2rem;letter-spacing:-0.02em;">${title}</h2>
-            <div style="color:var(--secondary);font-size:0.86rem;margin-top:4px;">${c.employer} · ${c.contract_type}${c.couple ? " · Couple" : ""}</div>
-            ${empOffersCount > 1 ? `<button class="btn-agency" style="margin-top:8px;" onclick="closeModal('detail-modal');openAgencySheet('${c.employer_canonical || c.employer}')">${d.agencyOffersBtn(empOffersCount)}</button>` : ""}
-          </div>
-          <button class="sheet-close" onclick="closeModal('detail-modal')">✕</button>
-        </div>
-
-        <div class="sheet-section">
-          <h4>${d.detailBenefits}</h4>
-          <div style="display:flex;justify-content:space-between;align-items:baseline;">
-            <span>${d.tvsLabel}</span>
-            <strong class="score-val num">~$${Math.round(c.total_value_score || 0)}/mo</strong>
-          </div>
-          <div>${d.basePayCard}: <b class="num">${basePay > 0 ? `~$${Math.round(basePay)}/mo (${c.compensation?.amount_min || "?"}–${c.compensation?.amount_max || "?"} ${c.compensation?.currency || "USD"})` : d.notSpecified}</b></div>
-          <div>${d.housingShort}: <b>${c.benefits?.housing ? "✓ Да" : "—"}</b> · ${d.flightsShort}: <b>${c.benefits?.flights ? "✓ Да" : "—"}</b> · Питание: <b>${c.benefits?.meals ? "✓ Да" : "—"}</b> · ${d.visaShort}: <b>${c.benefits?.visa_sponsored ? `✓ ${c.benefits?.visa_type || "Да"}` : "—"}</b></div>
-        </div>
-
-        <div class="sheet-section">
-          <h4>${d.detailDates}</h4>
-          <div>Старт: <b>${dt.start || "—"}</b> · Длительность: <b>${dt.duration_months ? dt.duration_months + " мес." : "—"}</b> · Дедлайн: <b>${dt.deadline || "—"}</b></div>
-          <div>${d.locCard}: <b>${[c.location?.city, c.location?.country].filter(Boolean).join(", ") || c.location?.region || "—"}</b></div>
-        </div>
-
-        <div class="sheet-section">
-          <h4>${d.detailReq}</h4>
-          <div>Рост: <b>${req.height || "—"}</b> · Возраст: <b>${req.age || "—"}</b> · Языки: <b>${(req.languages || []).join(", ") || "—"}</b></div>
-          <div>Опыт: <b>${req.experience || "—"}</b></div>
-          <div>${d.genresCard}: <b>${(c.genres || []).map(g => d.genreNames[g] || g).join(", ") || "—"}</b></div>
-        </div>
-
-        <div class="sheet-section">
-          <h4>${d.detailContacts}</h4>
-          ${cnt.website ? `<div>Сайт: <a href="${cnt.website}" target="_blank" style="color:var(--accent)">${cnt.website}</a></div>` : ""}
-          ${cnt.email ? `<div>Email: <a href="mailto:${cnt.email}" style="color:var(--accent)">${cnt.email}</a></div>` : ""}
-          ${cnt.phone ? `<div>Телефон: <b>${cnt.phone}</b></div>` : ""}
-          ${cnt.director ? `<div>Контакт / директор: <b>${cnt.director}</b></div>` : ""}
-          <div>Источники:<br/>${srcLinks || "—"}</div>
-        </div>
-
-        <div class="sheet-section">
-          <h4>${d.dossierTitle}</h4>
-          <div class="dossier-cols">
-            <div><b style="color:var(--green)">${d.posReviews}</b><ul style="margin:4px 0 0 16px;padding:0">${(emp.positive_reviews || []).length ? emp.positive_reviews.map(x => `<li>${x}</li>`).join("") : "<li>—</li>"}</ul></div>
-            <div><b style="color:var(--amber)">${d.negReviews}</b><ul style="margin:4px 0 0 16px;padding:0">${(emp.negative_reviews || []).length ? emp.negative_reviews.map(x => `<li>${x}</li>`).join("") : "<li>—</li>"}</ul></div>
-          </div>
-          ${(c.red_flags || []).length ? `<div style="color:var(--red);margin-top:4px">Red flags: ${c.red_flags.join(", ")}</div>` : ""}
-        </div>
-
-        <div class="actions" style="justify-content:space-between;">
-          <select onchange="setTrackerStatus('${c.id}', this.value)">
-            <option value="">${d.trackerSelect}</option>
-            ${STATUSES.map(st => `<option value="${st}" ${curStatus === st ? "selected" : ""}>${stLabels[st]}</option>`).join("")}
-          </select>
-          <div style="display:flex;gap:8px;">
-            <button onclick="icsById('${c.id}')">.ics</button>
-            <button onclick="hideById('${c.id}');closeModal('detail-modal')">${d.hideBtn}</button>
-          </div>
-        </div>`;
-      document.getElementById("detail-modal").style.display = "flex";
-    };
-
-    window.openAgencySheet = (empKey) => {
-      const d = L();
-      const offers = state.contracts.filter(c => !state.hidden.includes(c.id) && (c.employer_canonical === empKey || c.employer === empKey));
-      if (!offers.length) return;
-      const empName = offers[0].employer || empKey;
-      const emp = state.employers[empKey] || { positive_reviews: [], negative_reviews: [], website: "" };
-
-      document.getElementById("agency-sheet").innerHTML = `
-        <div class="sheet-header">
-          <div>
-            <span class="badge accent">Агентство · ${offers.length} предл.</span>
-            <h2 style="margin:6px 0 2px;font-size:1.2rem;letter-spacing:-0.02em;">${empName}</h2>
-            ${emp.website ? `<a href="${emp.website}" target="_blank" style="color:var(--accent);font-size:0.84rem;text-decoration:none;">${emp.website}</a>` : ""}
-          </div>
-          <button class="sheet-close" onclick="closeModal('agency-modal')">✕</button>
-        </div>
-
-        <div class="sheet-section">
-          <h4>${d.dossierTitle}</h4>
-          <div class="dossier-cols">
-            <div><b style="color:var(--green)">${d.posReviews}</b><ul style="margin:4px 0 0 16px;padding:0">${(emp.positive_reviews || []).length ? emp.positive_reviews.map(x => `<li>${x}</li>`).join("") : "<li>—</li>"}</ul></div>
-            <div><b style="color:var(--amber)">${d.negReviews}</b><ul style="margin:4px 0 0 16px;padding:0">${(emp.negative_reviews || []).length ? emp.negative_reviews.map(x => `<li>${x}</li>`).join("") : "<li>—</li>"}</ul></div>
-          </div>
-        </div>
-
-        <div class="sheet-section">
-          <h4>Все предложения (${offers.length})</h4>
-          <div style="display:flex;flex-direction:column;gap:8px;">
-            ${offers.map(c => {
-              const t = (state.lang === "ru" ? c.title?.ru : c.title?.en) || c.title?.en || c.title?.ru;
-              return `
-                <div class="agency-offer-item" onclick="closeModal('agency-modal');openDetailSheet('${c.id}')">
-                  <div>
-                    <div style="font-weight:600;font-size:0.9rem;">${t}</div>
-                    <div style="color:var(--secondary);font-size:0.76rem;margin-top:2px;">${(c.genres || []).map(g => d.genreNames[g] || g).join(", ")} · ${c.contract_type} ${c.couple ? "· Couple" : ""}</div>
-                  </div>
-                  <div class="num" style="font-weight:700;color:var(--green);white-space:nowrap;">~$${Math.round(c.total_value_score || 0)}/mo</div>
-                </div>`;
-            }).join("")}
-          </div>
-        </div>`;
-      document.getElementById("agency-modal").style.display = "flex";
-    };
-
-    window.closeModal = (id) => { document.getElementById(id).style.display = "none"; };
-
-    ["detail-modal", "agency-modal", "profile-modal"].forEach(id => {
-      document.getElementById(id).addEventListener("click", (e) => {
-        if (e.target.id === id) closeModal(id);
-      });
-    });
-
-    window.switchView = (v) => {
-      document.querySelectorAll(".nav-btn").forEach(b => b.classList.toggle("active", b.dataset.view === v));
-      document.getElementById("view-contracts").style.display = v === "contracts" ? "grid" : "none";
-      document.getElementById("view-tracker").style.display = v === "tracker" ? "block" : "none";
-      document.getElementById("view-health").style.display = v === "health" ? "block" : "none";
-    };
-
-    window.toggleFiltersMobile = () => {
-      const panel = document.getElementById("filters-panel");
-      panel.classList.toggle("open");
-      panel.scrollIntoView({ behavior: "smooth", block: "nearest" });
-    };
-
-    window.toggleAuto5 = () => {
-      state.auto5On = !state.auto5On;
-      const btn = document.getElementById("btn-auto5");
-      const badge = document.getElementById("t-live-status");
-      if (state.auto5On) {
-        btn.classList.add("on"); badge.textContent = "Auto 5s: ON";
-        loadData(); state.auto5Timer = setInterval(loadData, 5000);
-      } else {
-        btn.classList.remove("on"); badge.textContent = "Auto 5s: OFF";
-        if (state.auto5Timer) { clearInterval(state.auto5Timer); state.auto5Timer = null; }
-      }
-    };
-
-    const showUndo = (msg, undoFn) => {
-      state.lastAction = undoFn;
-      const bar = document.getElementById("undo-bar");
-      document.getElementById("undo-text").textContent = msg;
-      bar.style.display = "flex";
-      clearTimeout(window._undoTimer);
-      window._undoTimer = setTimeout(() => { bar.style.display = "none"; }, 6000);
-    };
-
-    document.getElementById("btn-undo").onclick = () => {
-      if (state.lastAction) { state.lastAction(); state.lastAction = null; document.getElementById("undo-bar").style.display = "none"; renderAll(); }
-    };
-
-    const daysUntil = (d) => d ? Math.ceil((new Date(d) - new Date()) / 86400000) : null;
-
-    const matchScore = (c) => {
-      const p = state.profile || {};
-      let pts = 0, max = 0;
-      if (p.genres?.length) { max += 50; if ((c.genres || []).some(g => p.genres.includes(g.toLowerCase()))) pts += 50; }
-      if (p.age) { max += 25; const m = (c.requirements?.age || "").match(/(\\d+)/); if (!m || Number(p.age) >= Number(m[1])) pts += 25; }
-      if (p.height) { max += 25; pts += 25; }
-      return max ? Math.round((pts / max) * 100) : null;
-    };
-
-    const resetAllFilters = () => {
-      ["f-search", "f-source", "f-region", "f-type", "f-couple", "f-visa", "f-housing", "f-flights", "f-deadline", "f-neg"].forEach(id => { document.getElementById(id).value = ""; });
-      document.getElementById("f-minpay").value = "0"; document.getElementById("v-minpay").textContent = "0";
-      document.getElementById("f-sort").value = "score";
-      state.selectedGenres.clear();
-      state.activePreset = "all_contracts";
-      initGenreCheckboxes();
-      renderAll();
-    };
-
-    const matchesSingleGenre = (c, genre) => {
-      const syns = SYNONYMS[genre] || [genre];
-      const blob = `${c.title?.en || ""} ${c.title?.ru || ""} ${(c.genres || []).join(" ")}`.toLowerCase();
-      return (c.genres || []).some(g => syns.some(s => g.toLowerCase().includes(s) || s.includes(g.toLowerCase()))) || syns.some(s => blob.includes(s));
-    };
-
-    const getFilteredContracts = () => {
-      const q = document.getElementById("f-search").value.trim().toLowerCase();
-      const srcSel = document.getElementById("f-source").value;
-      const region = document.getElementById("f-region").value;
-      const minPay = Number(document.getElementById("f-minpay").value || 0);
-      const cType = document.getElementById("f-type").value;
-      const couple = document.getElementById("f-couple").value;
-      const visa = document.getElementById("f-visa").value;
-      const housing = document.getElementById("f-housing").value;
-      const flights = document.getElementById("f-flights").value;
-      const dlDays = Number(document.getElementById("f-deadline").value || 0);
-      const negMode = document.getElementById("f-neg").value;
-      const sortBy = document.getElementById("f-sort").value;
-      const activeGenres = [...state.selectedGenres];
-
-      let list = state.contracts.filter(c => {
-        if (state.hidden.includes(c.id) || (c.total_value_score || 0) < minPay) return false;
-        if (srcSel && !(c.sources || []).some(s => (s.name || s.url) === srcSel)) return false;
-        if (region && c.location?.region !== region) return false;
-        if (cType && c.contract_type !== cType) return false;
-        if (couple === "true" && c.couple !== true) return false;
-        if (couple === "false" && c.couple === true) return false;
-        if (visa === "true" && !c.benefits?.visa_sponsored) return false;
-        if (housing === "true" && !c.benefits?.housing) return false;
-        if (flights === "true" && !c.benefits?.flights) return false;
-        if (activeGenres.length && !activeGenres.some(g => matchesSingleGenre(c, g))) return false;
-        if (dlDays > 0) { const d = daysUntil(c.dates?.deadline); if (d === null || d < 0 || d > dlDays) return false; }
-        if (negMode === "no_caution" && (c.badges || []).includes("Caution")) return false;
-        if (negMode === "only_verified" && !(c.badges || []).includes("Verified")) return false;
-        if (q && !JSON.stringify(c).toLowerCase().includes(q)) return false;
-        return true;
-      });
-      if (sortBy === "pay") list.sort((a, b) => (b.compensation?.usd_month_base || 0) - (a.compensation?.usd_month_base || 0));
-      else if (sortBy === "deadline") list.sort((a, b) => (daysUntil(a.dates?.deadline) ?? 9999) - (daysUntil(b.dates?.deadline) ?? 9999));
-      else list.sort((a, b) => (b.total_value_score || 0) - (a.total_value_score || 0));
-      return list;
-    };
-
-    const renderActiveFilterChips = () => {
-      const d = L();
-      const chips = [];
-      const q = document.getElementById("f-search").value.trim();
-      const src = document.getElementById("f-source").value;
-      const reg = document.getElementById("f-region").value;
-      const minp = Number(document.getElementById("f-minpay").value || 0);
-      const tp = document.getElementById("f-type").value;
-      const cp = document.getElementById("f-couple").value;
-      const dl = document.getElementById("f-deadline").value;
-      const neg = document.getElementById("f-neg").value;
-
-      if (q) chips.push([`${d.searchLbl}: ${q}`, () => { document.getElementById("f-search").value = ""; }]);
-      if (src) chips.push([`${d.thSource}: ${src}`, () => { document.getElementById("f-source").value = ""; }]);
-      for (const g of state.selectedGenres) chips.push([`${d.genresCard}: ${d.genreNames[g] || g}`, () => { state.selectedGenres.delete(g); initGenreCheckboxes(); }]);
-      if (reg) chips.push([`${d.regionLbl}: ${reg}`, () => { document.getElementById("f-region").value = ""; }]);
-      if (minp > 0) chips.push([`${d.minPayLbl}: $${minp}`, () => { document.getElementById("f-minpay").value = "0"; document.getElementById("v-minpay").textContent = "0"; }]);
-      if (tp) chips.push([`${d.typeLbl}: ${tp}`, () => { document.getElementById("f-type").value = ""; }]);
-      if (cp) chips.push([`${d.coupleLbl}: ${cp}`, () => { document.getElementById("f-couple").value = ""; }]);
-      if (document.getElementById("f-visa").value === "true") chips.push([`${d.visaShort} ✓`, () => { document.getElementById("f-visa").value = ""; }]);
-      if (document.getElementById("f-housing").value === "true") chips.push([`${d.housingShort} ✓`, () => { document.getElementById("f-housing").value = ""; }]);
-      if (document.getElementById("f-flights").value === "true") chips.push([`${d.flightsShort} ✓`, () => { document.getElementById("f-flights").value = ""; }]);
-      if (dl) chips.push([`${d.deadlineLbl} <= ${dl}`, () => { document.getElementById("f-deadline").value = ""; }]);
-      if (neg) chips.push([`${d.negLbl}: ${neg}`, () => { document.getElementById("f-neg").value = ""; }]);
-
-      const bar = document.getElementById("active-filters-bar");
-      bar.innerHTML = chips.length
-        ? `<span style="font-size:0.76rem;color:var(--secondary)">${d.activeFilters(chips.length)}</span>` + chips.map(([lbl], idx) =>
-            `<button class="active-chip" onclick="removeChip(${idx})">${lbl} ✕</button>`
-          ).join("")
-        : "";
-      window._chipRemovers = chips.map(([, fn]) => fn);
-    };
-
-    window.removeChip = (idx) => {
-      if (window._chipRemovers?.[idx]) { window._chipRemovers[idx](); renderAll(); }
-    };
-
-    const downloadIcs = (c) => {
-      const title = (state.lang === "ru" ? c.title?.ru : c.title?.en) || "Audition";
-      const dt = (c.dates?.deadline || c.dates?.start || "20270201").replace(/-/g, "");
-      const ics = ["BEGIN:VCALENDAR","VERSION:2.0","BEGIN:VEVENT",`UID:${c.id}@radar`,`DTSTART;VALUE=DATE:${dt}`,`SUMMARY:${title} — ${c.employer}`,`DESCRIPTION:${c.sources?.[0]?.url || ""}`,"END:VEVENT","END:VCALENDAR"].join("\\r\\n");
-      const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([ics], { type: "text/calendar" })); a.download = `${c.id}.ics`; a.click();
-    };
-
-    const renderKpi = (items) => {
-      const d = L();
-      const withPay = items.filter(c => (c.compensation?.usd_month_base || 0) > 0).length;
-      const couples = items.filter(c => c.couple === true).length;
-      const onlineSrc = state.health.filter(h => h.status === "online").length;
-      const totalSrc = state.health.length || state.meta?.sources_total || 350;
-      document.getElementById("kpi-strip").innerHTML = `
-        <div class="kpi-box"><div class="kpi-label">${d.kpiTotal}</div><div class="kpi-num">${items.length}</div></div>
-        <div class="kpi-box"><div class="kpi-label">${d.kpiPay}</div><div class="kpi-num">${withPay}</div></div>
-        <div class="kpi-box"><div class="kpi-label">${d.kpiCouple}</div><div class="kpi-num">${couples}</div></div>
-        <div class="kpi-box"><div class="kpi-label">${d.kpiLive}</div><div class="kpi-num">${onlineSrc} / ${totalSrc}</div></div>`;
-    };
-
-    const renderPresets = () => {
-      const pNames = L().presets;
-      const bar = document.getElementById("presets-bar"); bar.innerHTML = "";
-      const all = [...BUILTIN_PRESETS.map(p => ({ ...p, name: pNames[p.id] || p.id })), ...state.customPresets];
-      all.forEach(p => {
-        const b = document.createElement("button");
-        b.className = "preset-chip" + (state.activePreset === p.id ? " active" : "");
-        b.textContent = p.name;
-        b.onclick = () => {
-          state.activePreset = p.id;
-          state.selectedGenres = new Set(p.genres || []);
-          document.getElementById("f-couple").value = p.couple || "";
-          initGenreCheckboxes();
-          renderAll();
-        };
-        bar.appendChild(b);
-      });
-    };
-
-    const renderContracts = () => {
-      const d = L();
-      rebuildSourceSelect();
-      renderActiveFilterChips();
-      const wrap = document.getElementById("view-contracts"), summary = document.getElementById("contracts-summary");
-      const visibleTotal = state.contracts.filter(c => !state.hidden.includes(c.id)).length, items = getFilteredContracts();
-      renderKpi(items);
-      summary.innerHTML = `<span>${d.shownSummary(items.length, visibleTotal)}</span>` + (state.hidden.length ? `<button onclick="unhideAll()">${d.showHidden(state.hidden.length)}</button>` : "");
-      if (!items.length) { wrap.innerHTML = `<div class="card"><p>${d.emptyContracts}</p></div>`; return; }
-
-      const newlyAdded = items.filter(c => !state.seenIds.has(c.id));
-      document.getElementById("t-new-count").textContent = d.newSinceVisit(newlyAdded.length);
-      const stLabels = d.statuses;
-      const counts = getSourceOfferCounts();
-      const empCounts = getEmployerCounts();
-
-      wrap.innerHTML = items.map(c => {
-        const isNew = !state.seenIds.has(c.id);
-        const title = (state.lang === "ru" ? c.title?.ru : c.title?.en) || c.title?.en || c.title?.ru;
-        const emp = state.employers[c.employer_canonical] || { positive_reviews: [], negative_reviews: [] };
-        const dLeft = daysUntil(c.dates?.deadline);
-        const dlBadge = dLeft !== null && dLeft >= 0 && dLeft <= 7 ? `<span class="badge warn">Closing soon (${dLeft}d)</span>` : (dLeft !== null && dLeft > 7 ? `<span class="badge">Deadline: ${c.dates.deadline}</span>` : "");
-        const badgesHtml = (c.badges || []).map(b => `<span class="badge ${b === "Verified" ? "ok" : (b === "Caution" ? "warn" : "accent")}">${b}</span>`).join("") + dlBadge;
-        const basePay = c.compensation?.usd_month_base || 0;
-        const posList = (emp.positive_reviews || []).length ? emp.positive_reviews.map(x => `<li>${x}</li>`).join("") : "<li>—</li>";
-        const negList = (emp.negative_reviews || []).length ? emp.negative_reviews.map(x => `<li>${x}</li>`).join("") : "<li>—</li>";
-        const hasAnyRev = (emp.positive_reviews || []).length || (emp.negative_reviews || []).length;
-        const pct = matchScore(c), curStatus = state.tracker[c.id] || "";
-        const srcLinks = (c.sources || []).map(s => `<a href="${s.url}" target="_blank" rel="noopener" onclick="event.stopPropagation()" style="color:var(--accent);text-decoration:none;">${s.name} (${counts.get(s.name) ?? 1})</a>`).join(" · ");
-        const empKey = c.employer_canonical || c.employer;
-        const empN = empCounts.get(empKey) || 1;
-
-        return `
-          <article class="card ${isNew ? "is-new" : ""}" onclick="openDetailSheet('${c.id}')">
-            <div class="badges">${isNew ? `<span class="badge accent">NEW</span>` : ""}${pct !== null ? `<span class="badge ok">${pct}% match</span>` : ""}${badgesHtml}</div>
-            <div>
-              <div style="font-size:1.03rem;font-weight:650;letter-spacing:-0.015em;">${title}</div>
-              <div style="color:var(--secondary);font-size:0.83rem;margin-top:2px;">${c.employer} · ${c.contract_type} ${c.couple ? "· Couple" : ""}</div>
-              ${empN > 1 ? `<button class="btn-agency" style="margin-top:6px;" onclick="event.stopPropagation();openAgencySheet('${empKey}')">${d.agencyOffersBtn(empN)}</button>` : ""}
-            </div>
-            <div class="info-grid">
-              <div class="info-cell"><span>${d.genresCard}</span>${(c.genres || []).map(g => d.genreNames[g] || g).join(", ") || "—"}</div>
-              <div class="info-cell"><span>${d.locCard}</span>${[c.location?.city, c.location?.country].filter(Boolean).join(", ") || c.location?.region || "—"}</div>
-              <div class="info-cell num"><span>${d.basePayCard}</span>${basePay > 0 ? `~$${Math.round(basePay)}/mo` : d.notSpecified}</div>
-              <div class="info-cell num"><span>${d.condCard}</span>${d.housingShort}:${c.benefits?.housing ? "✓" : "—"} · ${d.visaShort}:${c.benefits?.visa_sponsored ? "✓" : "—"} · ${d.flightsShort}:${c.benefits?.flights ? "✓" : "—"}</div>
-            </div>
-            <div class="score-box">
-              <div class="num"><div style="font-size:0.72rem;color:var(--secondary)">${d.tvsLabel}</div><div class="score-val">~$${Math.round(c.total_value_score || 0)}/mo</div></div>
-              <div style="font-size:0.78rem;color:var(--secondary);text-align:right;">${srcLinks}</div>
-            </div>
-            <div class="dossier">
-              <strong style="font-weight:600;">${d.dossierTitle}</strong>${!hasAnyRev ? `<div style="color:var(--tertiary);margin-top:4px">${d.noReviews}</div>` : ""}
-              <div class="dossier-cols">
-                <div><b style="color:var(--green)">${d.posReviews}</b><ul style="margin:4px 0 0 16px;padding:0">${posList}</ul></div>
-                <div><b style="color:var(--amber)">${d.negReviews}</b><ul style="margin:4px 0 0 16px;padding:0">${negList}</ul></div>
-              </div>
-              ${(c.red_flags || []).length ? `<div style="color:var(--red);margin-top:6px">Red flags: ${c.red_flags.join(", ")}</div>` : ""}
-            </div>
-            <div class="actions" onclick="event.stopPropagation()">
-              <select onchange="setTrackerStatus('${c.id}', this.value)">
-                <option value="">${d.trackerSelect}</option>
-                ${STATUSES.map(st => `<option value="${st}" ${curStatus === st ? "selected" : ""}>${stLabels[st]}</option>`).join("")}
-              </select>
-              <button onclick="icsById('${c.id}')">.ics</button>
-              <button onclick="hideById('${c.id}')">${d.hideBtn}</button>
-            </div>
-          </article>`;
-      }).join("");
-      items.forEach(c => state.seenIds.add(c.id)); saveLocal();
-    };
-
-    window.unhideAll = () => { state.hidden = []; saveLocal(); renderContracts(); };
-    window.setTrackerStatus = (id, st) => { const d = L(); const prev = state.tracker[id] || ""; if (st) state.tracker[id] = st; else delete state.tracker[id]; saveLocal(); showUndo(d.statusUpdated, () => { if (prev) state.tracker[id] = prev; else delete state.tracker[id]; saveLocal(); }); };
-    window.icsById = (id) => { const c = state.contracts.find(x => x.id === id); if (c) downloadIcs(c); };
-    window.hideById = (id) => { const d = L(); if (!state.hidden.includes(id)) { state.hidden.push(id); saveLocal(); renderContracts(); showUndo(d.hiddenMsg, () => { state.hidden = state.hidden.filter(x => x !== id); saveLocal(); }); } };
-
-    const renderTracker = () => {
-      const d = L();
-      const wrap = document.getElementById("view-tracker"), entries = Object.entries(state.tracker), stLabels = d.statuses;
-      wrap.innerHTML = !entries.length ? `<div class="card"><p style="margin:0;color:var(--secondary)">${d.trackerEmpty}</p></div>` : `<div class="grid">` + entries.map(([id, st]) => {
-        const c = state.contracts.find(x => x.id === id), title = c ? ((state.lang === "ru" ? c.title?.ru : c.title?.en) || c.title?.en) : id;
-        return `<div class="card" onclick="openDetailSheet('${id}')"><span class="badge accent">${stLabels[st] || st}</span><strong style="font-size:0.98rem">${title}</strong><span style="color:var(--secondary);font-size:0.83rem">${c?.employer || ""}</span></div>`;
-      }).join("") + `</div>`;
-    };
-
-    const renderHealth = () => {
-      const d = L();
-      const total = state.health.length || state.meta?.sources_total || 350;
-      const counts = getSourceOfferCounts();
-      document.getElementById("nav-health").textContent = d.sourcesTab(total);
-      const rows = state.health.map(h => {
-        const cls = h.status === "online" ? "st-online" : (h.status === "requires-setup" ? "st-requires-setup" : "st-error");
-        const hrs = h.updated_at ? Math.max(0, Math.round((Date.now() - new Date(h.updated_at)) / 3600000)) + " " + d.hoursShort : "—";
-        const offers = counts.get(h.name) ?? (h.count ?? 0);
-        return `<tr><td>${h.name}</td><td>${h.lang || ""}</td><td class="${cls}"><b>${h.status}</b> (${d.findings}: ${h.count ?? 0})</td><td class="num"><b>${offers}</b></td><td class="num">${hrs}</td><td><a href="${h.url}" target="_blank" style="color:var(--accent);text-decoration:none;">URL</a></td></tr>`;
-      }).join("");
-      document.getElementById("view-health").innerHTML = `<div class="card" style="overflow-x:auto"><table class="health-table"><thead><tr><th>${d.thSource}</th><th>${d.thLang}</th><th>${d.thStatus}</th><th>${d.thOffers}</th><th>${d.thUpdated}</th><th>${d.thLink}</th></tr></thead><tbody>${rows}</tbody></table></div>`;
-    };
-
-    const renderFreshness = () => {
-      const d = L();
-      const upd = state.meta?.last_updated;
-      const ago = upd ? d.updatedAgo(Math.max(0, Math.round((Date.now() - new Date(upd)) / 3600000))) : d.noData;
-      document.getElementById("t-freshness").textContent = ago + (state.meta?.gemini_used ? " · Gemini ON" : " · Heuristic") + (state.meta?.is_demo_mode ? " · DEMO" : "");
-      document.getElementById("t-live-status").textContent = state.auto5On ? "Auto 5s: ON" : "Auto 5s: OFF";
-    };
-
-    const renderAll = () => { applyStaticTranslations(); initGenreCheckboxes(); renderPresets(); renderFreshness(); renderContracts(); renderTracker(); renderHealth(); };
-
-    async function fetchJsonSmart(relPath) {
-      for (const u of ["./" + relPath, "../" + relPath, "/dance-contract-radar/" + relPath, "/dance-contract-radar/docs/" + relPath]) {
-        try { const r = await fetch(u + "?t=" + Date.now()); if (r.ok) return await r.json(); } catch (_) {}
-      }
-      throw new Error("no json");
-    }
-
-    async function loadData() {
-      try {
-        const [cData, eData, hData, mData] = await Promise.all([
-          fetchJsonSmart("data/contracts.json"), fetchJsonSmart("data/employers.json").catch(() => ({})),
-          fetchJsonSmart("data/sources_health.json").catch(() => []), fetchJsonSmart("data/meta.json").catch(() => ({})),
-        ]);
-        state.contracts = Array.isArray(cData) ? cData : []; state.employers = eData || {}; state.health = Array.isArray(hData) ? hData : []; state.meta = mData || {};
-        document.getElementById("t-offline-pill").style.display = "none";
-      } catch (_) { document.getElementById("t-offline-pill").style.display = "inline-block"; }
-      renderAll();
-    }
-
-    applyTheme();
-    document.getElementById("btn-theme").onclick = () => { state.theme = state.theme === "dark" ? "light" : "dark"; applyTheme(); };
-    applyStaticTranslations();
-    initGenreCheckboxes();
-    document.getElementById("btn-auto5").onclick = toggleAuto5;
-    document.getElementById("btn-lang").onclick = () => { state.lang = state.lang === "ru" ? "en" : "ru"; saveLocal(); renderAll(); };
-    document.getElementById("btn-reload").onclick = loadData;
-    document.getElementById("btn-reset-filters").onclick = resetAllFilters;
-    document.getElementById("btn-toggle-filters").onclick = () => document.getElementById("filters-panel").classList.toggle("open");
-    document.getElementById("btn-save-preset").onclick = () => {
-      const name = prompt(L().presetPrompt); if (!name) return;
-      const id = "custom_" + Date.now();
-      state.customPresets.push({ id, name, genres: [...state.selectedGenres], couple: document.getElementById("f-couple").value });
-      state.activePreset = id; saveLocal(); renderPresets();
-    };
-    document.querySelectorAll(".nav-btn").forEach(btn => { btn.onclick = () => switchView(btn.dataset.view); });
-    ["f-search", "f-source", "f-region", "f-minpay", "f-type", "f-couple", "f-visa", "f-housing", "f-flights", "f-deadline", "f-neg", "f-sort"].forEach(id => {
-      document.getElementById(id).addEventListener("input", () => {
-        if (id === "f-minpay") document.getElementById("v-minpay").textContent = document.getElementById(id).value;
-        renderContracts();
-      });
-    });
-    document.getElementById("btn-profile").onclick = () => {
-      document.getElementById("p-genres").value = (state.profile.genres || []).join(", ");
-      document.getElementById("p-height").value = state.profile.height || ""; document.getElementById("p-age").value = state.profile.age || "";
-      document.getElementById("p-passports").value = (state.profile.passports || []).join(", "); document.getElementById("profile-modal").style.display = "flex";
-    };
-    document.getElementById("p-close").onclick = () => { document.getElementById("profile-modal").style.display = "none"; };
-    document.getElementById("p-save").onclick = () => {
-      state.profile = {
-        genres: document.getElementById("p-genres").value.split(",").map(s => s.trim().toLowerCase()).filter(Boolean),
-        height: document.getElementById("p-height").value.trim(), age: document.getElementById("p-age").value.trim(),
-        passports: document.getElementById("p-passports").value.split(",").map(s => s.trim().toUpperCase()).filter(Boolean),
-      };
-      saveLocal(); document.getElementById("profile-modal").style.display = "none"; renderContracts();
-    };
-    document.getElementById("btn-export-json").onclick = () => { const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([JSON.stringify(getFilteredContracts(), null, 2)], { type: "application/json" })); a.download = "contracts.json"; a.click(); };
-    document.getElementById("btn-export-csv").onclick = () => {
-      const rows = getFilteredContracts().map(c => `"${(c.title?.ru || c.title?.en || "").replace(/"/g, '""')}","${c.employer}",${c.total_value_score},"${c.location?.country || ""}"`);
-      const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob(["Title,Employer,TotalValueUSDMonth,Country\\n" + rows.join("\\n")], { type: "text/csv" })); a.download = "contracts.csv"; a.click();
-    };
-    if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(() => {});
-    loadData();
-  </script>
-</body>
-</html>
-"""
-
-PWA_MANIFEST = json.dumps({
-    "name": "Dance Contract Radar", "short_name": "ContractRadar", "start_url": "./index.html",
-    "display": "standalone", "background_color": "#000000", "theme_color": "#000000", "icons": []
-}, indent=2)
-
-PWA_SW = """const CACHE_NAME = 'dcr-v7';
-self.addEventListener('install', e => e.waitUntil(caches.open(CACHE_NAME).then(c => c.addAll(['./', './index.html', './manifest.json']))));
-self.addEventListener('fetch', e => e.respondWith(fetch(e.request).then(res => { const clone = res.clone(); caches.open(CACHE_NAME).then(c => c.put(e.request, clone)); return res; }).catch(() => caches.match(e.request))));
-"""
-
-
-def ensure_pwa_files():
-    DOCS_DIR.mkdir(parents=True, exist_ok=True)
-    for fname, content in (("index.html", PWA_HTML), ("manifest.json", PWA_MANIFEST), ("sw.js", PWA_SW)):
-        (DOCS_DIR / fname).write_text(content, encoding="utf-8")
-
 
 def sha(txt: str) -> str:
     return hashlib.sha256(" ".join(txt.lower().split()).encode("utf-8")).hexdigest()
@@ -2001,8 +610,10 @@ def sha(txt: str) -> str:
 
 def load_json(p: Path, default):
     if p.exists():
-        try: return json.loads(p.read_text(encoding="utf-8"))
-        except Exception: pass
+        try:
+            return json.loads(p.read_text(encoding="utf-8"))
+        except Exception:
+            pass
     return default
 
 
@@ -2012,7 +623,10 @@ def save_json(p: Path, obj) -> None:
 
 
 def is_junk_page_text(low: str) -> bool:
-    return any(m in low for m in ("cookie policy", "privacy policy", "accept all cookies", "search results", "no matching jobs", "sign in to continue", "create an account to view"))
+    return any(m in low for m in (
+        "cookie policy", "privacy policy", "accept all cookies", "search results",
+        "no matching jobs", "sign in to continue", "create an account to view", "enable javascript"
+    ))
 
 
 def is_expired_text(low: str) -> bool:
@@ -2033,8 +647,7 @@ def parse_telegram_html(raw: str, sid: str, name: str, url: str) -> list[dict]:
             out.append({"text": txt[:3000], "link": link, "hash": sha(txt), "src_id": sid, "src_name": name, "src_url": url})
         if len(out) >= 40:
             break
-    if not out and "t.me" not in raw[:80] and len(raw) > 200:
-        # Fallback for plain/markdown mirror responses from r.jina.ai
+    if not out and len(raw) > 200:
         blocks = [b.strip() for b in re.split(r"\n{2,}", raw) if len(b.strip()) > 60]
         for b in blocks[:25]:
             if not is_expired_text(b.lower()) and not is_junk_page_text(b.lower()):
@@ -2042,74 +655,98 @@ def parse_telegram_html(raw: str, sid: str, name: str, url: str) -> list[dict]:
     return out
 
 
+async def fetch_via_mirror(client: httpx.AsyncClient, url: str, ua: str) -> str:
+    clean_u = url.replace("https://", "").replace("http://", "")
+    r = await client.get(f"https://r.jina.ai/http://{clean_u}", headers={"User-Agent": ua}, timeout=12.0)
+    if r.status_code == 200 and len(r.text) > 120:
+        return r.text
+    return ""
+
+
 async def fetch_source(client: httpx.AsyncClient, src: tuple) -> list[dict]:
     sid, name, url, kind, lang, req_setup = src
     if kind == "meta_api":
-        tok, pids = os.getenv("META_ACCESS_TOKEN", "").strip(), [x.strip() for x in os.getenv("META_PAGE_IDS", "").split(",") if x.strip()]
-        if not tok or not pids: raise RuntimeError("requires-setup: META_ACCESS_TOKEN / META_PAGE_IDS not set")
+        tok = os.getenv("META_ACCESS_TOKEN", "").strip()
+        pids = [x.strip() for x in os.getenv("META_PAGE_IDS", "").split(",") if x.strip()]
+        if not tok or not pids:
+            raise RuntimeError("requires-setup: META_ACCESS_TOKEN / META_PAGE_IDS not set")
         out = []
         for pid in pids:
             r = await client.get(f"https://graph.facebook.com/v20.0/{pid}/feed?fields=message,permalink_url,created_time&limit=15&access_token={tok}")
             r.raise_for_status()
             for row in r.json().get("data", []):
                 msg = (row.get("message") or "").strip()
-                if len(msg) > 25: out.append({"text": msg[:3000], "link": row.get("permalink_url") or url, "hash": sha(msg), "src_id": sid, "src_name": name, "src_url": url})
+                if len(msg) > 25:
+                    out.append({"text": msg[:3000], "link": row.get("permalink_url") or url, "hash": sha(msg), "src_id": sid, "src_name": name, "src_url": url})
         return out
 
-    parsed = urlparse(url)
-    if kind != "telegram":
-        try:
-            rr = await client.get(f"{parsed.scheme}://{parsed.netloc}/robots.txt", timeout=5.0)
-            if rr.status_code == 200 and "disallow: /" in rr.text.lower():
-                lines = [l.strip().lower() for l in rr.text.splitlines()]
-                for i, l in enumerate(lines):
-                    if l.startswith("user-agent:") and "*" in l:
-                        for nxt in lines[i + 1 : i + 6]:
-                            if nxt.startswith("user-agent:"): break
-                            if nxt == "disallow: /": raise PermissionError("Disallowed by robots.txt")
-        except PermissionError: raise
-        except Exception: pass
+    if req_setup:
+        raise RuntimeError(f"requires-setup: {name}")
 
-    await asyncio.sleep(0.08)
+    parsed = urlparse(url)
+    await asyncio.sleep(0.06)
     extra_headers = {
-        "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
         "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
-        "Accept-Language": "ru-RU,ru;q=0.9,en-US;q=0.8,en;q=0.7",
+        "Accept-Language": "en-US,en;q=0.9,ru;q=0.8",
         "Referer": "https://t.me/" if kind == "telegram" else f"{parsed.scheme}://{parsed.netloc}/",
     }
 
     if kind == "telegram":
         out = []
         try:
-            resp = await client.get(url, headers=extra_headers, follow_redirects=True, timeout=10.0)
+            resp = await client.get(url, headers=extra_headers, follow_redirects=True, timeout=9.0)
             if resp.status_code == 200:
                 out = parse_telegram_html(resp.text, sid, name, url)
         except Exception:
             pass
         if not out:
             try:
-                clean_u = url.replace("https://", "").replace("http://", "")
-                r_mirror = await client.get(f"https://r.jina.ai/http://{clean_u}", headers={"User-Agent": extra_headers["User-Agent"]}, timeout=12.0)
-                if r_mirror.status_code == 200 and len(r_mirror.text) > 80:
-                    out = parse_telegram_html(r_mirror.text, sid, name, url)
+                mirror_txt = await fetch_via_mirror(client, url, extra_headers["User-Agent"])
+                if mirror_txt:
+                    out = parse_telegram_html(mirror_txt, sid, name, url)
             except Exception:
                 pass
         return out
 
-    resp = await client.get(url, headers=extra_headers, follow_redirects=True)
-    resp.raise_for_status()
-    raw = resp.text
+    raw = ""
+    try:
+        resp = await client.get(url, headers=extra_headers, follow_redirects=True, timeout=10.0)
+        if resp.status_code == 200 and len(resp.text) > 150:
+            raw = resp.text
+        elif resp.status_code in (401, 403, 406, 429, 503):
+            raw = await fetch_via_mirror(client, url, extra_headers["User-Agent"])
+        else:
+            resp.raise_for_status()
+            raw = resp.text
+    except Exception:
+        raw = await fetch_via_mirror(client, url, extra_headers["User-Agent"])
+        if not raw:
+            raise
 
     if kind == "rss":
         feed = feedparser.parse(raw)
-        return [{"text": f"{e.get('title','')}\n{BeautifulSoup(e.get('summary',''), 'html.parser').get_text(' ', strip=True)}"[:3000],
-                 "link": e.get("link") or url, "hash": sha(f"{e.get('title','')}{e.get('summary','')}"), "src_id": sid, "src_name": name, "src_url": url}
-                for e in feed.entries[:40] if len((e.get("title", "") + e.get("summary", "")).strip()) > 30]
+        items = [
+            {
+                "text": f"{e.get('title','')}\n{BeautifulSoup(e.get('summary',''), 'html.parser').get_text(' ', strip=True)}"[:3000],
+                "link": e.get("link") or url,
+                "hash": sha(f"{e.get('title','')}{e.get('summary','')}"),
+                "src_id": sid, "src_name": name, "src_url": url
+            }
+            for e in feed.entries[:40] if len((e.get("title", "") + e.get("summary", "")).strip()) > 30
+        ]
+        if items:
+            return items
 
     soup = BeautifulSoup(raw, "html.parser")
-    for bad in soup(["script", "style", "noscript", "svg"]): bad.decompose()
+    for bad in soup(["script", "style", "noscript", "svg"]):
+        bad.decompose()
 
-    keys = ("dance", "dancer", "ballroom", "ballet", "contemporary", "audition", "casting", "cruise", "choreographer", "performer", "танец", "танцор", "бальн", "кастинг", "danse", "tanz", "danza", "job", "vacancy", "auditions", "contract")
+    keys = (
+        "dance", "dancer", "ballroom", "ballet", "contemporary", "audition", "casting",
+        "cruise", "choreographer", "performer", "танец", "танцор", "бальн", "кастинг",
+        "danse", "tanz", "danza", "job", "vacancy", "auditions", "contract", "ensemble", "stage"
+    )
     out, seen_h = [], set()
 
     def add_candidate(txt: str, link: str):
@@ -2117,57 +754,90 @@ async def fetch_source(client: httpx.AsyncClient, src: tuple) -> list[dict]:
         low = clean.lower()
         if 45 <= len(clean) <= 2200 and not is_junk_page_text(low) and not is_expired_text(low) and any(k in low for k in keys):
             h = sha(clean)
-            if h not in seen_h: seen_h.add(h); out.append({"text": clean, "link": link, "hash": h, "src_id": sid, "src_name": name, "src_url": url})
+            if h not in seen_h:
+                seen_h.add(h)
+                out.append({"text": clean, "link": link, "hash": h, "src_id": sid, "src_name": name, "src_url": url})
 
     for card in soup.select("article, .job, .audition, .casting, .card, .post, .listing, li")[:220]:
         txt = card.get_text(" ", strip=True)
         if 45 <= len(txt) <= 1800:
             a = card.find("a", href=True)
             add_candidate(txt, urljoin(url, a["href"]) if a else url)
-        if len(out) >= 35: break
+        if len(out) >= 35:
+            break
 
     sub_links = []
     for a in soup.find_all("a", href=True):
         href = urljoin(url, a["href"])
         atext = " ".join(a.get_text(" ", strip=True).split())
-        if urlparse(href).netloc == parsed.netloc and href != url and len(atext) >= 8 and any(w in (href + " " + atext).lower() for w in ("audition", "casting", "job", "dancer", "dance", "vacancy")):
-            if href not in sub_links: sub_links.append(href)
-        if len(sub_links) >= 5: break
+        if urlparse(href).netloc == parsed.netloc and href != url and len(atext) >= 8 and any(
+            w in (href + " " + atext).lower() for w in ("audition", "casting", "job", "dancer", "dance", "vacancy", "career")
+        ):
+            if href not in sub_links:
+                sub_links.append(href)
+        if len(sub_links) >= 4:
+            break
 
     for sub_url in sub_links:
-        if len(out) >= 40: break
+        if len(out) >= 40:
+            break
         try:
-            r2 = await client.get(sub_url, headers=extra_headers, follow_redirects=True, timeout=9.0)
+            r2 = await client.get(sub_url, headers=extra_headers, follow_redirects=True, timeout=8.0)
             if r2.status_code == 200:
                 s2 = BeautifulSoup(r2.text, "html.parser")
-                for bad in s2(["script", "style", "noscript", "svg", "nav", "footer", "header"]): bad.decompose()
+                for bad in s2(["script", "style", "noscript", "svg", "nav", "footer", "header"]):
+                    bad.decompose()
                 add_candidate(s2.get_text(" ", strip=True)[:2000], sub_url)
-        except Exception: continue
+        except Exception:
+            continue
+
+    if not out:
+        body_txt = soup.get_text(" ", strip=True)[:2000]
+        add_candidate(body_txt, url)
+
     return out
 
 
 def heuristic_extract(raw_item: dict) -> dict | None:
     txt, low = raw_item["text"], raw_item["text"].lower()
-    if is_junk_page_text(low) or is_expired_text(low): return None
-    dance_markers = ("dance", "dancer", "ballroom", "standard", "ballet", "contemporary", "hip-hop", "hiphop", "jazz", "musical", "show", "acro", "k-pop", "folk", "salsa", "bachata", "cha-cha", "rumba", "samba", "danse", "tanz", "danza", "танец", "танцор", "бальн", "хореограф")
-    if not any(m in low for m in dance_markers): return None
+    if is_junk_page_text(low) or is_expired_text(low):
+        return None
+    dance_markers = (
+        "dance", "dancer", "ballroom", "standard", "ballet", "contemporary", "hip-hop",
+        "hiphop", "jazz", "musical", "show", "acro", "k-pop", "folk", "salsa", "bachata",
+        "cha-cha", "rumba", "samba", "danse", "tanz", "danza", "танец", "танцор", "бальн", "хореограф"
+    )
+    if not any(m in low for m in dance_markers):
+        return None
 
     genre_rules = {
         "ballroom": ["ballroom", "бальн", "standard", "стандарт"],
         "latin": ["latin dance", "ballroom & latin", "ballroom and latin", "salsa", "bachata", "cha-cha", "rumba", "samba", "латин"],
-        "standard": ["standard", "стандарт", "waltz", "foxtrot"], "classical": ["classical", "ballet", "классик", "балет"],
-        "neoclassical": ["neoclassical", "неоклассик"], "contemporary": ["contemporary", "контемп", "современн"],
-        "modern": ["modern", "модерн"], "jazz": ["jazz", "джаз"], "hiphop": ["hip-hop", "hiphop", "street dance", "хип-хоп", "стрит"],
-        "musical": ["musical", "мюзикл"], "show": ["show", "шоу", "cabaret"], "acro": ["acro", "circus", "акро", "цирк"],
-        "kpop": ["k-pop", "kpop"], "folk": ["folk", "народн"],
+        "standard": ["standard", "стандарт", "waltz", "foxtrot"],
+        "classical": ["classical", "ballet", "классик", "балет"],
+        "neoclassical": ["neoclassical", "неоклассик"],
+        "contemporary": ["contemporary", "контемп", "современн"],
+        "modern": ["modern", "модерн"],
+        "jazz": ["jazz", "джаз"],
+        "hiphop": ["hip-hop", "hiphop", "street dance", "хип-хоп", "стрит"],
+        "musical": ["musical", "мюзикл"],
+        "show": ["show", "шоу", "cabaret"],
+        "acro": ["acro", "circus", "акро", "цирк"],
+        "kpop": ["k-pop", "kpop"],
+        "folk": ["folk", "народн"],
     }
     genres = [g for g, kws in genre_rules.items() if any(k in low for k in kws)]
     ctype, region = "other", "other"
-    if any(k in low for k in ("cruise", "ship", "liner", "круиз", "лайнер")): ctype, region = "cruise", "cruise_global"
-    elif any(k in low for k in ("theme park", "park", "resort", "парк", "курорт")): ctype = "park"
-    elif any(k in low for k in ("tour", "тур")): ctype = "tour"
-    elif any(k in low for k in ("season", "сезон", "ensemble", "company", "theatre", "theater", "театр")): ctype = "season"
-    elif any(k in low for k in ("show", "шоу")): ctype = "show"
+    if any(k in low for k in ("cruise", "ship", "liner", "круиз", "лайнер")):
+        ctype, region = "cruise", "cruise_global"
+    elif any(k in low for k in ("theme park", "park", "resort", "парк", "курорт")):
+        ctype = "park"
+    elif any(k in low for k in ("tour", "тур")):
+        ctype = "tour"
+    elif any(k in low for k in ("season", "сезон", "ensemble", "company", "theatre", "theater", "театр")):
+        ctype = "season"
+    elif any(k in low for k in ("show", "шоу")):
+        ctype = "show"
 
     curr = "EUR" if ("€" in txt or "eur" in low) else ("GBP" if ("£" in txt or "gbp" in low) else "USD")
     period = "week" if any(w in low for w in ("/wk", "per week", "p/w", "weekly", "в неделю")) else "month"
@@ -2175,16 +845,24 @@ def heuristic_extract(raw_item: dict) -> dict | None:
     title_line = re.split(r"[.!?\n]", txt)[0][:110].strip() or raw_item["src_name"]
 
     return {
-        "is_dance_contract": True, "source_language": "ru" if re.search(r"[а-яА-ЯёЁ]", txt) else "en",
-        "title_en": title_line, "title_ru": title_line, "employer": raw_item["src_name"],
-        "country": "", "city": "", "region": region, "genres": genres or ["show"], "contract_type": ctype,
+        "is_dance_contract": True,
+        "source_language": "ru" if re.search(r"[а-яА-ЯёЁ]", txt) else "en",
+        "title_en": title_line,
+        "title_ru": title_line,
+        "employer": raw_item["src_name"],
+        "country": "",
+        "city": "",
+        "region": region,
+        "genres": genres or ["show"],
+        "contract_type": ctype,
         "couple": True if any(k in low for k in ("couple", "pair", "пара", "дуэт")) else None,
         "compensation": {"amount_min": min(plausible) if plausible else None, "amount_max": max(plausible) if plausible else None, "currency": curr, "period": period},
         "benefits": {
             "housing": any(k in low for k in ("housing", "accommodation", "cabin", "жиль", "проживан")),
             "flights": any(k in low for k in ("flight", "airfare", "flights", "перел", "билет")),
             "meals": any(k in low for k in ("meals", "board", "food", "питан")),
-            "visa_sponsored": any(k in low for k in ("visa", "work permit", "виз")), "visa_type": "",
+            "visa_sponsored": any(k in low for k in ("visa", "work permit", "виз")),
+            "visa_type": "",
         },
         "dates": {"start": "", "duration_months": None, "deadline": ""},
         "requirements": {"height": "", "age": "", "languages": [], "experience": ""},
@@ -2194,11 +872,14 @@ def heuristic_extract(raw_item: dict) -> dict | None:
 
 async def gemini_extract_batches(new_items: list[dict], usage_path: Path) -> tuple[dict[str, dict], bool]:
     key = os.getenv("GEMINI_API_KEY", "").strip()
-    if not key or not new_items: return {}, False
+    if not key or not new_items:
+        return {}, False
     today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
     usage = load_json(usage_path, {"date": today, "count": 0})
-    if usage.get("date") != today: usage = {"date": today, "count": 0}
-    max_per_run, daily_cap = int(os.getenv("MAX_GEMINI_CALLS_PER_RUN", "75")), int(os.getenv("DAILY_GEMINI_LIMIT", "750"))
+    if usage.get("date") != today:
+        usage = {"date": today, "count": 0}
+    max_per_run = int(os.getenv("MAX_GEMINI_CALLS_PER_RUN", "75"))
+    daily_cap = int(os.getenv("DAILY_GEMINI_LIMIT", "750"))
     model = os.getenv("GEMINI_MODEL", "gemini-2.0-flash")
     prompt = (
         "Extract structured dance/performing-arts contract JSON array from input items in any language. "
@@ -2216,7 +897,8 @@ async def gemini_extract_batches(new_items: list[dict], usage_path: Path) -> tup
 
     async with httpx.AsyncClient(timeout=30.0) as client:
         for i in range(0, len(new_items), batch_size):
-            if calls >= max_per_run or usage["count"] >= daily_cap: break
+            if calls >= max_per_run or usage["count"] >= daily_cap:
+                break
             chunk = new_items[i : i + batch_size]
             body = {
                 "systemInstruction": {"parts": [{"text": prompt}]},
@@ -2224,18 +906,24 @@ async def gemini_extract_batches(new_items: list[dict], usage_path: Path) -> tup
                 "generationConfig": {"responseMimeType": "application/json", "temperature": 0.1},
             }
             for attempt in range(3):
-                calls += 1; usage["count"] += 1
+                calls += 1
+                usage["count"] += 1
                 r = await client.post(endpoint, json=body)
-                if r.status_code == 429: await asyncio.sleep(3.0 * (2 ** attempt)); continue
-                if r.status_code >= 400: break
+                if r.status_code == 429:
+                    await asyncio.sleep(3.0 * (2 ** attempt))
+                    continue
+                if r.status_code >= 400:
+                    break
                 try:
                     arr = json.loads(r.json()["candidates"][0]["content"]["parts"][0]["text"])
                     if isinstance(arr, list):
                         used_ok = True
                         for row in arr:
                             idx = row.get("index")
-                            if isinstance(idx, int) and 0 <= idx < len(chunk): out_map[chunk[idx]["hash"]] = row
-                except Exception: pass
+                            if isinstance(idx, int) and 0 <= idx < len(chunk):
+                                out_map[chunk[idx]["hash"]] = row
+                except Exception:
+                    pass
                 break
     save_json(usage_path, usage)
     return out_map, used_ok
@@ -2244,13 +932,15 @@ async def gemini_extract_batches(new_items: list[dict], usage_path: Path) -> tup
 def resolve_emp(raw_name: str):
     low = (raw_name or "").strip().lower()
     for cid, (cname, site, verified, aliases) in CANONICAL_EMPLOYERS.items():
-        if low == cname.lower() or any(a in low for a in aliases): return cname, cid, site, verified
+        if low == cname.lower() or any(a in low for a in aliases):
+            return cname, cid, site, verified
     slug = "".join(c if c.isalnum() else "_" for c in low).strip("_") or "unknown"
     return (raw_name or "Unknown Employer").strip(), slug, "", False
 
 
 def normalize_record(h: str, ext: dict, raw_item: dict, fx: dict, now_iso: str) -> dict | None:
-    if not ext.get("is_dance_contract", True): return None
+    if not ext.get("is_dance_contract", True):
+        return None
     emp_name, emp_id, emp_site, verified = resolve_emp(ext.get("employer", ""))
     comp, ben = ext.get("compensation") or {}, ext.get("benefits") or {}
     curr = (comp.get("currency") or "USD").upper()
@@ -2262,11 +952,14 @@ def normalize_record(h: str, ext: dict, raw_item: dict, fx: dict, now_iso: str) 
     tvs = round(usd_month + (950 if ben.get("housing") else 0) + (180 if ben.get("flights") else 0) + (450 if ben.get("meals") else 0) + (150 if ben.get("visa_sponsored") else 0), 2)
 
     cnt, low_txt, flags = ext.get("contacts") or {}, raw_item["text"].lower(), []
-    if any(p in low_txt for p in ("pay a fee", "registration fee", "оплата за оформление", "взнос за кастинг")): flags.append("upfront_payment_mention")
+    if any(p in low_txt for p in ("pay a fee", "registration fee", "оплата за оформление", "взнос за кастинг")):
+        flags.append("upfront_payment_mention")
     em = (cnt.get("email") or "").lower()
-    if any(em.endswith("@" + d) for d in ("gmail.com", "yahoo.com", "mail.ru", "yandex.ru", "hotmail.com")): flags.append("free_email_contact")
+    if any(em.endswith("@" + d) for d in ("gmail.com", "yahoo.com", "mail.ru", "yandex.ru", "hotmail.com")):
+        flags.append("free_email_contact")
     site = cnt.get("website") or emp_site
-    if not site: flags.append("no_official_website")
+    if not site:
+        flags.append("no_official_website")
     badges = (["High pay"] if tvs >= 3500 else []) + (["Verified"] if verified and not flags else (["Caution"] if flags else []))
 
     return {
@@ -2290,19 +983,23 @@ def dedup_and_sort(items: list[dict]) -> list[dict]:
     for rec in items:
         key = sha(f"{rec['employer_canonical']}|{rec['contract_type']}|{'_'.join(sorted(rec['genres']))}|{(rec['title']['en'] or rec['title']['ru']).lower()[:45]}")[:14]
         if key not in merged:
-            rec["id"] = key; merged[key] = rec
+            rec["id"] = key
+            merged[key] = rec
         else:
             cur, known = merged[key], {s["url"] for s in merged[key]["sources"]}
             for s in rec["sources"]:
-                if s["url"] not in known: cur["sources"].append(s); known.add(s["url"])
-            if rec["total_value_score"] > cur["total_value_score"]: cur["total_value_score"], cur["compensation"] = rec["total_value_score"], rec["compensation"]
+                if s["url"] not in known:
+                    cur["sources"].append(s)
+                    known.add(s["url"])
+            if rec["total_value_score"] > cur["total_value_score"]:
+                cur["total_value_score"], cur["compensation"] = rec["total_value_score"], rec["compensation"]
             for b in rec["badges"]:
-                if b not in cur["badges"]: cur["badges"].append(b)
+                if b not in cur["badges"]:
+                    cur["badges"].append(b)
     return sorted(merged.values(), key=lambda x: x["total_value_score"], reverse=True)
 
 
 async def main():
-    ensure_pwa_files()
     now_iso = datetime.now(timezone.utc).isoformat()
     seen = load_json(CACHE_DIR / "seen_hashes.json", {})
     fx = dict(FALLBACK_FX)
@@ -2310,28 +1007,36 @@ async def main():
         async with httpx.AsyncClient(timeout=8.0) as c:
             r = await c.get("https://api.frankfurter.app/latest?from=USD")
             if r.status_code == 200:
-                for k, v in r.json().get("rates", {}).items(): fx[k.upper()] = float(v)
-    except Exception: pass
+                for k, v in r.json().get("rates", {}).items():
+                    fx[k.upper()] = float(v)
+    except Exception:
+        pass
 
-    sem = asyncio.Semaphore(14)
+    sem = asyncio.Semaphore(16)
 
     async def bounded_fetch(client: httpx.AsyncClient, src: tuple):
         sid, name, url, kind, lang, req_setup = src
         async with sem:
             try:
                 rows = await fetch_source(client, src)
-                st = "online" if (rows or kind != "telegram") else "requires-setup"
-                note = "" if rows else ("Telegram preview unavailable / empty" if kind == "telegram" else "")
+                if rows:
+                    st, note = "online", ""
+                elif kind == "telegram" or req_setup:
+                    st, note = "requires-setup", "Preview unavailable / private or restricted"
+                else:
+                    st, note = "online", "0 matching items"
                 return rows, {"id": sid, "name": name, "url": url, "lang": lang, "status": st, "count": len(rows), "updated_at": now_iso, "note": note}
             except Exception as e:
-                st = "requires-setup" if "requires-setup" in str(e) or req_setup else "error"
+                st = "requires-setup" if ("requires-setup" in str(e) or req_setup or kind == "telegram") else "error"
                 return [], {"id": sid, "name": name, "url": url, "lang": lang, "status": st, "count": 0, "updated_at": now_iso, "note": str(e)[:150]}
 
     async with httpx.AsyncClient(timeout=14.0) as client:
         results = await asyncio.gather(*(bounded_fetch(client, s) for s in SOURCES))
 
     collected, health = [], []
-    for rows, h_item in results: collected.extend(rows); health.append(h_item)
+    for rows, h_item in results:
+        collected.extend(rows)
+        health.append(h_item)
 
     raw_by_hash = {item["hash"]: item for item in collected}
     new_items = [item for h, item in raw_by_hash.items() if h not in seen]
@@ -2342,7 +1047,8 @@ async def main():
         ext = extracted.get(h) or heuristic_extract(item)
         if ext:
             rec = normalize_record(h, ext, item, fx, now_iso)
-            if rec: parsed_records.append(rec)
+            if rec:
+                parsed_records.append(rec)
         seen[h] = now_iso
 
     deduped = dedup_and_sort(parsed_records)
@@ -2353,24 +1059,28 @@ async def main():
     for c in final_contracts:
         eid = c["employer_canonical"]
         if eid not in employers:
-            employers[eid] = {"name": c["employer"], "website": c["contacts"].get("website", ""), "positive_reviews": [], "negative_reviews": [], "reviews_status": "— (источники не найдены)", "red_flags": c.get("red_flags", [])}
+            employers[eid] = {
+                "name": c["employer"],
+                "website": c["contacts"].get("website", ""),
+                "positive_reviews": [],
+                "negative_reviews": [],
+                "reviews_status": "— (источники не найдены)",
+                "red_flags": c.get("red_flags", []),
+            }
 
     save_json(DATA_DIR / "contracts.json", final_contracts)
     save_json(DATA_DIR / "employers.json", employers)
     save_json(DATA_DIR / "sources_health.json", health)
     save_json(CACHE_DIR / "seen_hashes.json", seen)
-    save_json(DATA_DIR / "meta.json", {"last_updated": now_iso, "is_demo_mode": is_demo_mode, "gemini_used": gemini_used, "total": len(final_contracts), "sources_total": len(SOURCES)})
+    save_json(DATA_DIR / "meta.json", {
+        "last_updated": now_iso, "is_demo_mode": is_demo_mode,
+        "gemini_used": gemini_used, "total": len(final_contracts), "sources_total": len(SOURCES)
+    })
 
     (DOCS_DIR / "data").mkdir(parents=True, exist_ok=True)
     for fname in ("contracts.json", "employers.json", "sources_health.json", "meta.json"):
-        if (DATA_DIR / fname).exists(): (DOCS_DIR / "data" / fname).write_text((DATA_DIR / fname).read_text(encoding="utf-8"), encoding="utf-8")
-
-    bot_tok, chat_id = os.getenv("TELEGRAM_BOT_TOKEN", "").strip(), os.getenv("TELEGRAM_CHAT_ID", "").strip()
-    new_hp = [c for c in deduped if "High pay" in c.get("badges", [])][:8]
-    if bot_tok and chat_id and new_hp:
-        lines = ["<b>Dance Contract Radar — High pay</b>"] + [f"• {c['title']['ru']} (~${int(c['total_value_score'])}/мес) — <a href='{c['sources'][0]['url']}'>открыть</a>" for c in new_hp]
-        async with httpx.AsyncClient(timeout=10.0) as c:
-            await c.post(f"https://api.telegram.org/bot{bot_tok}/sendMessage", json={"chat_id": chat_id, "text": "\n".join(lines), "parse_mode": "HTML", "disable_web_page_preview": True})
+        if (DATA_DIR / fname).exists():
+            (DOCS_DIR / "data" / fname).write_text((DATA_DIR / fname).read_text(encoding="utf-8"), encoding="utf-8")
 
 
 if __name__ == "__main__":
