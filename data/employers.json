@@ -32,10 +32,12 @@
   },
   "rws": {
     "name": "RWS Entertainment Group",
-    "website": "https://www.rwsglobal.com/cdn-cgi/l/email-protection#99e9f1f0eaf1f0f7fed9ebeeeafef5f6fbf8f5b7faf6f4",
+    "website": "https://www.rwsglobal.com/auditions-gigs",
     "positive_reviews": [],
     "negative_reviews": [],
-    "reviews_status": "— (источники не найдены)",
+    "pos_count": 0,
+    "neg_count": 0,
+    "reviews_status": "No public web reviews found",
     "red_flags": []
   },
   "dancing_opportunities_rss": {
@@ -56,10 +58,12 @@
   },
   "cirque": {
     "name": "Cirque du Soleil",
-    "website": "https://casting.cirquedusoleil.com/disciplines/athletes/acrobatic-gymnastics",
+    "website": "https://casting.cirquedusoleil.com/life-at-cirque",
     "positive_reviews": [],
     "negative_reviews": [],
-    "reviews_status": "— (источники не найдены)",
+    "pos_count": 0,
+    "neg_count": 0,
+    "reviews_status": "No public web reviews found",
     "red_flags": []
   },
   "msc_cruises": {
@@ -75,7 +79,9 @@
     "website": "https://careers.disneylandparis.com/en#content",
     "positive_reviews": [],
     "negative_reviews": [],
-    "reviews_status": "— (источники не найдены)",
+    "pos_count": 0,
+    "neg_count": 0,
+    "reviews_status": "No public web reviews found",
     "red_flags": []
   },
   "danceplug_auditions": {
@@ -83,7 +89,9 @@
     "website": "https://www.danceplug.com/list/audition",
     "positive_reviews": [],
     "negative_reviews": [],
-    "reviews_status": "— (источники не найдены)",
+    "pos_count": 0,
+    "neg_count": 0,
+    "reviews_status": "No public web reviews found",
     "red_flags": []
   },
   "aida_cruises_careers": {
@@ -99,10 +107,10 @@
     "website": "https://www.virginvoyages.com/careers/shipboard",
     "positive_reviews": [],
     "negative_reviews": [],
-    "reviews_status": "— (источники не найдены)",
-    "red_flags": [
-      "upfront_payment_mention"
-    ]
+    "pos_count": 0,
+    "neg_count": 0,
+    "reviews_status": "No public web reviews found",
+    "red_flags": []
   },
   "merlin_entertainments": {
     "name": "Merlin Entertainments",
@@ -117,23 +125,29 @@
     "website": "https://www.seabourn.com/content/sbn/us/en/faq/cruise-fraud-prevention-guidance",
     "positive_reviews": [],
     "negative_reviews": [],
-    "reviews_status": "— (источники не найдены)",
+    "pos_count": 0,
+    "neg_count": 0,
+    "reviews_status": "No public web reviews found",
     "red_flags": []
   },
   "dance_magazine_auditions": {
     "name": "Dance Magazine Auditions",
-    "website": "https://dancespirit.com/",
+    "website": "https://www.dancemagazine.com/advertise",
     "positive_reviews": [],
     "negative_reviews": [],
-    "reviews_status": "— (источники не найдены)",
+    "pos_count": 0,
+    "neg_count": 0,
+    "reviews_status": "No public web reviews found",
     "red_flags": []
   },
   "princess_cruises_entertainment": {
     "name": "Princess Cruises Entertainment",
-    "website": "https://www.princesscruisesentertainment.com/auditions#skip-content-line",
+    "website": "https://www.princesscruisesentertainment.com/careers/musicians",
     "positive_reviews": [],
     "negative_reviews": [],
-    "reviews_status": "— (источники не найдены)",
+    "pos_count": 0,
+    "neg_count": 0,
+    "reviews_status": "No public web reviews found",
     "red_flags": []
   },
   "lime_entertainment_auditions": {
@@ -141,7 +155,9 @@
     "website": "https://lime.inc/performers/auditions/#content",
     "positive_reviews": [],
     "negative_reviews": [],
-    "reviews_status": "— (источники не найдены)",
+    "pos_count": 0,
+    "neg_count": 0,
+    "reviews_status": "No public web reviews found",
     "red_flags": []
   },
   "au_di_tions_com_global": {
@@ -186,10 +202,12 @@
   },
   "prime_line": {
     "name": "Prime Line Agency",
-    "website": "https://www.primelineagency.com/jobs/guest-entertainer",
+    "website": "https://www.primelineagency.com/auditions#apply",
     "positive_reviews": [],
     "negative_reviews": [],
-    "reviews_status": "— (источники не найдены)",
+    "pos_count": 0,
+    "neg_count": 0,
+    "reviews_status": "No public web reviews found",
     "red_flags": []
   },
   "celebrity_cruises": {
@@ -197,7 +215,9 @@
     "website": "https://www.celebritycruises.com/blog/cruise-101",
     "positive_reviews": [],
     "negative_reviews": [],
-    "reviews_status": "— (источники не найдены)",
+    "pos_count": 0,
+    "neg_count": 0,
+    "reviews_status": "No public web reviews found",
     "red_flags": []
   },
   "audition_dance_open_calls": {
@@ -210,18 +230,22 @@
   },
   "one_dance_uk_jobs": {
     "name": "One Dance UK Jobs",
-    "website": "https://www.onedanceuk.org/jobs/#main",
+    "website": "https://www.onedanceuk.org/directories",
     "positive_reviews": [],
     "negative_reviews": [],
-    "reviews_status": "— (источники не найдены)",
+    "pos_count": 0,
+    "neg_count": 0,
+    "reviews_status": "No public web reviews found",
     "red_flags": []
   },
   "artshub_jobs": {
     "name": "ArtsHub Jobs",
-    "website": "https://www.artshub.co.uk/advertise-jobs/",
+    "website": "https://www.artshub.co.uk/news-type/career-advice/",
     "positive_reviews": [],
     "negative_reviews": [],
-    "reviews_status": "— (источники не найдены)",
+    "pos_count": 0,
+    "neg_count": 0,
+    "reviews_status": "No public web reviews found",
     "red_flags": []
   },
   "nederlands_dans_theater": {
@@ -242,10 +266,12 @@
   },
   "dance_europe_auditions": {
     "name": "Dance Europe Auditions",
-    "website": "https://danceeurope.net/auditions/#skip_header",
+    "website": "https://danceeurope.net/competitions/",
     "positive_reviews": [],
     "negative_reviews": [],
-    "reviews_status": "— (источники не найдены)",
+    "pos_count": 0,
+    "neg_count": 0,
+    "reviews_status": "No public web reviews found",
     "red_flags": []
   },
   "rosas___p_a_r_t_s": {
@@ -282,10 +308,12 @@
   },
   "pointe_magazine_auditions": {
     "name": "Pointe Magazine Auditions",
-    "website": "https://pointemagazine.com/guides/",
+    "website": "https://pointemagazine.com/the-dance-gift-guide/",
     "positive_reviews": [],
     "negative_reviews": [],
-    "reviews_status": "— (источники не найдены)",
+    "pos_count": 0,
+    "neg_count": 0,
+    "reviews_status": "No public web reviews found",
     "red_flags": []
   },
   "live_feed_slot__140": {
@@ -309,7 +337,9 @@
     "website": "https://ausdance.org.au/#mainNavigation-advocacy",
     "positive_reviews": [],
     "negative_reviews": [],
-    "reviews_status": "— (источники не найдены)",
+    "pos_count": 0,
+    "neg_count": 0,
+    "reviews_status": "No public web reviews found",
     "red_flags": []
   },
   "staatsballett_berlin": {
@@ -333,7 +363,9 @@
     "website": "https://danza.es/guia-de-la-danza/",
     "positive_reviews": [],
     "negative_reviews": [],
-    "reviews_status": "— (источники не найдены)",
+    "pos_count": 0,
+    "neg_count": 0,
+    "reviews_status": "No public web reviews found",
     "red_flags": []
   },
   "teatro_real_madrid": {
@@ -458,18 +490,22 @@
   },
   "rising_stars": {
     "name": "Rising Stars Talent Agency",
-    "website": "https://www.risingstars.com.ua/castings/solo-dancers.php",
+    "website": "https://risingstars-talents.com/entertainers-for-hire/dancers/dance-groups/traditional-dance-groups/",
     "positive_reviews": [],
     "negative_reviews": [],
-    "reviews_status": "— (источники не найдены)",
+    "pos_count": 0,
+    "neg_count": 0,
+    "reviews_status": "No public web reviews found",
     "red_flags": []
   },
   "tg__talent_guide_official": {
     "name": "TG: Talent Guide Official",
-    "website": "https://t.me/talentguideagency/2553",
+    "website": "https://t.me/talentguideagency/2551",
     "positive_reviews": [],
     "negative_reviews": [],
-    "reviews_status": "— (источники не найдены)",
+    "pos_count": 0,
+    "neg_count": 0,
+    "reviews_status": "No public web reviews found",
     "red_flags": []
   },
   "les_grands_ballets_canadiens": {
@@ -482,18 +518,22 @@
   },
   "dancing_opportunities__rss": {
     "name": "Dancing Opportunities (RSS)",
-    "website": "https://dancingopportunities.com/international-casting-call-singers-dancers-summer-2027-greece/",
+    "website": "https://dancingopportunities.com/audition-notice-salzburg-festival-2027/",
     "positive_reviews": [],
     "negative_reviews": [],
-    "reviews_status": "— (источники не найдены)",
+    "pos_count": 0,
+    "neg_count": 0,
+    "reviews_status": "No public web reviews found",
     "red_flags": []
   },
   "audition_dance___open_calls": {
     "name": "Audition.Dance — Open Calls",
-    "website": "https://www.martin-harriague.com/en/audition/",
+    "website": "https://audition.dance/ballet-auditions",
     "positive_reviews": [],
     "negative_reviews": [],
-    "reviews_status": "— (источники не найдены)",
+    "pos_count": 0,
+    "neg_count": 0,
+    "reviews_status": "No public web reviews found",
     "red_flags": []
   },
   "hong_kong_ballet": {
@@ -522,50 +562,62 @@
   },
   "dancing_opportunities": {
     "name": "Dancing Opportunities",
-    "website": "https://dancingopportunities.com/unusual-symptoms-theater-bremen-audition-2027-2028/",
+    "website": "https://dancingopportunities.com/category/screendance/",
     "positive_reviews": [],
     "negative_reviews": [],
-    "reviews_status": "— (источники не найдены)",
+    "pos_count": 0,
+    "neg_count": 0,
+    "reviews_status": "No public web reviews found",
     "red_flags": []
   },
   "audition_dance___contemporary": {
     "name": "Audition.Dance — Contemporary",
-    "website": "https://audition.dance/",
+    "website": "https://audition.dance/milano-2027",
     "positive_reviews": [],
     "negative_reviews": [],
-    "reviews_status": "— (источники не найдены)",
+    "pos_count": 0,
+    "neg_count": 0,
+    "reviews_status": "No public web reviews found",
     "red_flags": []
   },
   "audition_dance___ballet": {
     "name": "Audition.Dance — Ballet",
-    "website": "https://audition.dance/theatreducorpspietragalladerouault/119",
+    "website": "https://audition.dance/jasminvardimoncompanycitytheatreschaffhausen/113",
     "positive_reviews": [],
     "negative_reviews": [],
-    "reviews_status": "— (источники не найдены)",
+    "pos_count": 0,
+    "neg_count": 0,
+    "reviews_status": "No public web reviews found",
     "red_flags": []
   },
   "entertainers_worldwide___dancer_jobs": {
     "name": "Entertainers Worldwide — Dancer Jobs",
-    "website": "https://www.entertainersworldwidejobs.com/dancer-jobs",
+    "website": "https://www.entertainersworldwidejobs.com/tribute-act-jobs",
     "positive_reviews": [],
     "negative_reviews": [],
-    "reviews_status": "— (источники не найдены)",
+    "pos_count": 0,
+    "neg_count": 0,
+    "reviews_status": "No public web reviews found",
     "red_flags": []
   },
   "au_di_tions_com": {
     "name": "au-di-tions.com",
-    "website": "https://au-di-tions.com/category/contemporary-dance/",
+    "website": "https://au-di-tions.com/category/dance-programs-workshops/programs/",
     "positive_reviews": [],
     "negative_reviews": [],
-    "reviews_status": "— (источники не найдены)",
+    "pos_count": 0,
+    "neg_count": 0,
+    "reviews_status": "No public web reviews found",
     "red_flags": []
   },
   "tg__au_di_tions_com": {
     "name": "TG: au-di-tions.com",
-    "website": "https://t.me/au_di_tions/1759",
+    "website": "https://t.me/au_di_tions/1740",
     "positive_reviews": [],
     "negative_reviews": [],
-    "reviews_status": "— (источники не найдены)",
+    "pos_count": 0,
+    "neg_count": 0,
+    "reviews_status": "No public web reviews found",
     "red_flags": []
   },
   "royal_danish_ballet": {
@@ -637,7 +689,9 @@
     "website": "https://t.me/s/dance_castings",
     "positive_reviews": [],
     "negative_reviews": [],
-    "reviews_status": "— (источники не найдены)",
+    "pos_count": 0,
+    "neg_count": 0,
+    "reviews_status": "No public web reviews found",
     "red_flags": []
   },
   "tg__dancers_work_abroad": {
@@ -645,7 +699,9 @@
     "website": "https://t.me/s/dancers_work_abroad",
     "positive_reviews": [],
     "negative_reviews": [],
-    "reviews_status": "— (источники не найдены)",
+    "pos_count": 0,
+    "neg_count": 0,
+    "reviews_status": "No public web reviews found",
     "red_flags": []
   },
   "tg__ballroom___latin_casting": {
@@ -653,7 +709,9 @@
     "website": "https://t.me/s/casting_ballroom_latin",
     "positive_reviews": [],
     "negative_reviews": [],
-    "reviews_status": "— (источники не найдены)",
+    "pos_count": 0,
+    "neg_count": 0,
+    "reviews_status": "No public web reviews found",
     "red_flags": []
   },
   "tg__cruise_dancers_jobs": {
@@ -661,7 +719,9 @@
     "website": "https://t.me/s/cruise_dancers_jobs",
     "positive_reviews": [],
     "negative_reviews": [],
-    "reviews_status": "— (источники не найдены)",
+    "pos_count": 0,
+    "neg_count": 0,
+    "reviews_status": "No public web reviews found",
     "red_flags": []
   },
   "tg__showballet_castings": {
@@ -669,7 +729,9 @@
     "website": "https://t.me/s/showballet_castings",
     "positive_reviews": [],
     "negative_reviews": [],
-    "reviews_status": "— (источники не найдены)",
+    "pos_count": 0,
+    "neg_count": 0,
+    "reviews_status": "No public web reviews found",
     "red_flags": []
   },
   "tg__circus___acro_casting": {
@@ -677,7 +739,9 @@
     "website": "https://t.me/s/circus_acro_casting",
     "positive_reviews": [],
     "negative_reviews": [],
-    "reviews_status": "— (источники не найдены)",
+    "pos_count": 0,
+    "neg_count": 0,
+    "reviews_status": "No public web reviews found",
     "red_flags": []
   },
   "tg__asia_dance_contracts": {
@@ -685,7 +749,9 @@
     "website": "https://t.me/s/asia_dance_contracts",
     "positive_reviews": [],
     "negative_reviews": [],
-    "reviews_status": "— (источники не найдены)",
+    "pos_count": 0,
+    "neg_count": 0,
+    "reviews_status": "No public web reviews found",
     "red_flags": []
   },
   "tg__middle_east_dancers": {
@@ -693,7 +759,9 @@
     "website": "https://t.me/s/middle_east_dancers",
     "positive_reviews": [],
     "negative_reviews": [],
-    "reviews_status": "— (источники не найдены)",
+    "pos_count": 0,
+    "neg_count": 0,
+    "reviews_status": "No public web reviews found",
     "red_flags": []
   },
   "tg__musical_auditions_ru_en": {
@@ -701,7 +769,9 @@
     "website": "https://t.me/s/musical_auditions_ru",
     "positive_reviews": [],
     "negative_reviews": [],
-    "reviews_status": "— (источники не найдены)",
+    "pos_count": 0,
+    "neg_count": 0,
+    "reviews_status": "No public web reviews found",
     "red_flags": []
   },
   "tg__commercial_dance_jobs": {
@@ -773,7 +843,9 @@
     "website": "https://www.ncl.com/about/careers/corporate-employment",
     "positive_reviews": [],
     "negative_reviews": [],
-    "reviews_status": "— (источники не найдены)",
+    "pos_count": 0,
+    "neg_count": 0,
+    "reviews_status": "No public web reviews found",
     "red_flags": []
   },
   "fred__olsen_cruise_lines": {
@@ -781,7 +853,9 @@
     "website": "https://www.fredolsencruises.com/about-us/careers",
     "positive_reviews": [],
     "negative_reviews": [],
-    "reviews_status": "— (источники не найдены)",
+    "pos_count": 0,
+    "neg_count": 0,
+    "reviews_status": "No public web reviews found",
     "red_flags": []
   },
   "dance_informa_auditions": {
@@ -789,15 +863,19 @@
     "website": "https://danceinforma.com/category/auditions/",
     "positive_reviews": [],
     "negative_reviews": [],
-    "reviews_status": "— (источники не найдены)",
+    "pos_count": 0,
+    "neg_count": 0,
+    "reviews_status": "No public web reviews found",
     "red_flags": []
   },
   "broadwayworld_auditions": {
     "name": "BroadwayWorld Auditions",
-    "website": "https://www.broadwayworld.com/",
+    "website": "https://www.broadwayworld.com/dancestudios/",
     "positive_reviews": [],
     "negative_reviews": [],
-    "reviews_status": "— (источники не найдены)",
+    "pos_count": 0,
+    "neg_count": 0,
+    "reviews_status": "No public web reviews found",
     "red_flags": []
   },
   "playbill_jobs___auditions": {
@@ -805,7 +883,9 @@
     "website": "https://www.playbill.com/jobs",
     "positive_reviews": [],
     "negative_reviews": [],
-    "reviews_status": "— (источники не найдены)",
+    "pos_count": 0,
+    "neg_count": 0,
+    "reviews_status": "No public web reviews found",
     "red_flags": []
   },
   "tanznetz_jobs__rss": {
@@ -813,7 +893,9 @@
     "website": "https://www.tanznetz.de/jobs",
     "positive_reviews": [],
     "negative_reviews": [],
-    "reviews_status": "— (источники не найдены)",
+    "pos_count": 0,
+    "neg_count": 0,
+    "reviews_status": "No public web reviews found",
     "red_flags": []
   },
   "cnd_france_auditions": {
@@ -821,7 +903,9 @@
     "website": "https://www.cnd.fr/fr/page/103-auditions",
     "positive_reviews": [],
     "negative_reviews": [],
-    "reviews_status": "— (источники не найдены)",
+    "pos_count": 0,
+    "neg_count": 0,
+    "reviews_status": "No public web reviews found",
     "red_flags": []
   },
   "dança_em_pauta__rss": {
@@ -829,7 +913,19 @@
     "website": "https://www.dancaempauta.com.br/category/artigo/",
     "positive_reviews": [],
     "negative_reviews": [],
-    "reviews_status": "— (источники не найдены)",
+    "pos_count": 0,
+    "neg_count": 0,
+    "reviews_status": "No public web reviews found",
+    "red_flags": []
+  },
+  "the_stage_jobs___dance": {
+    "name": "The Stage Jobs — Dance",
+    "website": "https://www.thestage.co.uk/jobs/dance/",
+    "positive_reviews": [],
+    "negative_reviews": [],
+    "pos_count": 0,
+    "neg_count": 0,
+    "reviews_status": "No public web reviews found",
     "red_flags": []
   }
 }
