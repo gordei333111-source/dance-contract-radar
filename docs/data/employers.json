@@ -142,7 +142,7 @@
   },
   "princess_cruises_entertainment": {
     "name": "Princess Cruises Entertainment",
-    "website": "https://www.princesscruisesentertainment.com/careers/musicians",
+    "website": "https://www.princesscruisesentertainment.com/careers/vocalists",
     "positive_reviews": [],
     "negative_reviews": [],
     "pos_count": 0,
@@ -408,10 +408,12 @@
   },
   "hkapa_performing_arts": {
     "name": "HKAPA Performing Arts",
-    "website": "https://www.hkapa.edu/about-hkapa/academic-support-administrative-and-other-institutional-offices/srce/leaflets",
+    "website": "https://www.hkapa.edu/about-hkapa/academic-support-administrative-and-other-institutional-offices/student-affairs-office/career-and-internship",
     "positive_reviews": [],
     "negative_reviews": [],
-    "reviews_status": "— (источники не найдены)",
+    "pos_count": 0,
+    "neg_count": 0,
+    "reviews_status": "No public web reviews found",
     "red_flags": []
   },
   "dubai_opera": {
