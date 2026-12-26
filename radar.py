@@ -567,6 +567,28 @@ DEMO_CONTRACTS = [
         "sources": [{"name": "Royal Caribbean Productions", "url": "https://www.royalcaribbeanproductions.com/auditions"}],
         "scraped_at": "2026-12-26T00:00:00Z",
     },
+    {
+        "id": "demo_ballroom_show_02",
+        "is_demo": True,
+        "title": {"en": "Featured Show Dancer — Main Stage", "ru": "Солист шоу-балета — главная сцена лайнера"},
+        "employer": "Royal Caribbean Productions",
+        "employer_canonical": "royal_caribbean",
+        "location": {"country": "Global", "city": "Caribbean Route", "region": "cruise_global"},
+        "genres": ["jazz", "contemporary", "show"],
+        "contract_type": "cruise",
+        "couple": False,
+        "compensation": {"amount_min": 2800, "amount_max": 3300, "currency": "USD", "period": "month", "usd_month_base": 3050},
+        "benefits": {"housing": True, "flights": True, "meals": True, "visa_sponsored": True, "visa_type": "C1/D"},
+        "total_value_score": 4780,
+        "badges": ["High pay", "Verified", "DEMO"],
+        "dates": {"start": "2027-03-01", "duration_months": 7, "deadline": "2027-01-25"},
+        "requirements": {"height": "165cm+", "age": "18+", "languages": ["EN"], "experience": "Strong commercial & theatrical stage skills"},
+        "contacts": {"website": "https://www.royalcaribbeanproductions.com", "email": "auditions@rccl.com", "phone": "", "social": "", "director": "Production Casting"},
+        "red_flags": [],
+        "source_language": "en",
+        "sources": [{"name": "Royal Caribbean Productions", "url": "https://www.royalcaribbeanproductions.com/auditions"}],
+        "scraped_at": "2026-12-26T00:00:00Z",
+    },
 ]
 
 DEMO_EMPLOYERS = {
@@ -581,7 +603,7 @@ DEMO_EMPLOYERS = {
 }
 
 PWA_HTML = """<!DOCTYPE html>
-<html lang="ru">
+<html lang="ru" data-theme="dark">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -589,7 +611,7 @@ PWA_HTML = """<!DOCTYPE html>
   <link rel="manifest" href="manifest.json" />
   <title>Dance Contract Radar</title>
   <style>
-    :root {
+    :root, [data-theme="dark"] {
       --bg: #000000;
       --elevated: #1C1C1E;
       --elevated-2: #2C2C2E;
@@ -610,27 +632,25 @@ PWA_HTML = """<!DOCTYPE html>
       --shadow: 0 10px 30px rgba(0, 0, 0, 0.45);
     }
 
-    @media (prefers-color-scheme: light) {
-      :root:not(.force-dark) {
-        --bg: #F2F2F7;
-        --elevated: #FFFFFF;
-        --elevated-2: #F2F2F7;
-        --glass: rgba(255, 255, 255, 0.82);
-        --glass-border: rgba(60, 60, 67, 0.14);
-        --hairline: rgba(60, 60, 67, 0.12);
-        --label: #000000;
-        --secondary: rgba(60, 60, 67, 0.68);
-        --tertiary: rgba(60, 60, 67, 0.44);
-        --accent: #007AFF;
-        --accent-soft: rgba(0, 122, 255, 0.12);
-        --green: #248A3D;
-        --green-soft: rgba(36, 138, 61, 0.12);
-        --amber: #C93400;
-        --amber-soft: rgba(255, 149, 0, 0.14);
-        --red: #D70015;
-        --red-soft: rgba(255, 59, 48, 0.12);
-        --shadow: 0 8px 24px rgba(0, 0, 0, 0.06);
-      }
+    [data-theme="light"] {
+      --bg: #F2F2F7;
+      --elevated: #FFFFFF;
+      --elevated-2: #F2F2F7;
+      --glass: rgba(255, 255, 255, 0.84);
+      --glass-border: rgba(60, 60, 67, 0.14);
+      --hairline: rgba(60, 60, 67, 0.12);
+      --label: #000000;
+      --secondary: rgba(60, 60, 67, 0.68);
+      --tertiary: rgba(60, 60, 67, 0.44);
+      --accent: #007AFF;
+      --accent-soft: rgba(0, 122, 255, 0.12);
+      --green: #248A3D;
+      --green-soft: rgba(36, 138, 61, 0.12);
+      --amber: #C93400;
+      --amber-soft: rgba(255, 149, 0, 0.14);
+      --red: #D70015;
+      --red-soft: rgba(255, 59, 48, 0.12);
+      --shadow: 0 8px 24px rgba(0, 0, 0, 0.06);
     }
 
     * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
@@ -642,6 +662,7 @@ PWA_HTML = """<!DOCTYPE html>
       font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Inter", system-ui, sans-serif;
       line-height: 1.45;
       -webkit-font-smoothing: antialiased;
+      transition: background-color 0.2s ease, color 0.2s ease;
     }
 
     .num { font-variant-numeric: tabular-nums; }
@@ -707,6 +728,16 @@ PWA_HTML = """<!DOCTYPE html>
       background: var(--accent);
       color: #FFFFFF;
       border-color: var(--accent);
+    }
+
+    .btn-agency {
+      background: var(--accent-soft);
+      color: var(--accent);
+      border-color: transparent;
+      font-size: 0.78rem;
+      min-height: 30px;
+      padding: 0 10px;
+      border-radius: 999px;
     }
 
     .btn-live.on {
@@ -896,10 +927,11 @@ PWA_HTML = """<!DOCTYPE html>
       flex-direction: column;
       gap: 12px;
       box-shadow: var(--shadow);
+      cursor: pointer;
       transition: transform 0.18s ease, border-color 0.18s ease;
     }
 
-    .card:hover { transform: translateY(-2px); border-color: var(--glass-border); }
+    .card:hover { transform: translateY(-2px); border-color: var(--accent); }
     .card.is-new { border-color: var(--accent); }
 
     .badges { display: flex; flex-wrap: wrap; gap: 6px; }
@@ -917,6 +949,7 @@ PWA_HTML = """<!DOCTYPE html>
     .badge.accent { background: var(--accent-soft); color: var(--accent); border-color: transparent; }
     .badge.ok { background: var(--green-soft); color: var(--green); border-color: transparent; }
     .badge.warn { background: var(--amber-soft); color: var(--amber); border-color: transparent; }
+    .badge.err { background: var(--red-soft); color: var(--red); border-color: transparent; }
 
     .info-grid {
       display: grid;
@@ -951,15 +984,15 @@ PWA_HTML = """<!DOCTYPE html>
     .dossier-cols { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 6px; color: var(--secondary); }
 
     .actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto; padding-top: 4px; }
-    .actions button, .actions a {
-      min-height: 36px;
+    .actions button, .actions a, .actions select {
+      min-height: 34px;
       display: inline-flex;
       align-items: center;
       justify-content: center;
       text-decoration: none;
       border-radius: 10px;
-      padding: 0 12px;
-      font-size: 0.82rem;
+      padding: 0 10px;
+      font-size: 0.8rem;
       border: 1px solid var(--glass-border);
       background: var(--elevated-2);
       color: var(--label);
@@ -987,8 +1020,9 @@ PWA_HTML = """<!DOCTYPE html>
     .modal-backdrop {
       position: fixed;
       inset: 0;
-      background: rgba(0, 0, 0, 0.55);
-      backdrop-filter: blur(8px);
+      background: rgba(0, 0, 0, 0.52);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
       z-index: 60;
       display: none;
       align-items: center;
@@ -996,18 +1030,68 @@ PWA_HTML = """<!DOCTYPE html>
       padding: 16px;
     }
 
-    .modal {
+    .sheet {
       background: var(--elevated);
       border: 1px solid var(--glass-border);
-      border-radius: 20px;
-      max-width: 520px;
+      border-radius: 22px;
+      max-width: 680px;
       width: 100%;
-      padding: 20px;
+      max-height: 90vh;
+      overflow-y: auto;
+      padding: 22px;
       display: flex;
       flex-direction: column;
-      gap: 12px;
-      box-shadow: var(--shadow);
+      gap: 14px;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.5);
     }
+
+    .sheet-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 12px;
+      border-bottom: 1px solid var(--hairline);
+      padding-bottom: 12px;
+    }
+
+    .sheet-close {
+      min-height: 32px;
+      width: 32px;
+      padding: 0;
+      border-radius: 999px;
+      flex-shrink: 0;
+    }
+
+    .sheet-section {
+      background: var(--elevated-2);
+      border-radius: 14px;
+      padding: 12px 14px;
+      font-size: 0.84rem;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .sheet-section h4 {
+      margin: 0 0 2px;
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--tertiary);
+    }
+
+    .agency-offer-item {
+      border: 1px solid var(--hairline);
+      background: var(--elevated);
+      border-radius: 14px;
+      padding: 12px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      cursor: pointer;
+    }
+    .agency-offer-item:hover { border-color: var(--accent); }
 
     .health-table { width: 100%; border-collapse: collapse; font-size: 0.82rem; }
     .health-table th, .health-table td { border-bottom: 1px solid var(--hairline); padding: 9px 8px; text-align: left; }
@@ -1022,6 +1106,8 @@ PWA_HTML = """<!DOCTYPE html>
       .grid { grid-template-columns: 1fr; }
       .filters-panel { display: none; }
       .filters-panel.open { display: grid; }
+      .modal-backdrop { align-items: flex-end; padding: 0; }
+      .sheet { border-radius: 22px 22px 0 0; max-height: 88vh; }
       .mobile-bottom-nav {
         display: grid;
         grid-template-columns: repeat(4, 1fr);
@@ -1053,6 +1139,7 @@ PWA_HTML = """<!DOCTYPE html>
       </div>
     </div>
     <div class="meta-bar">
+      <button id="btn-theme" title="Переключить тему">🌙</button>
       <button class="btn-live" id="btn-auto5">Auto 5s</button>
       <button id="btn-lang">EN / RU</button>
       <button id="btn-reload"></button>
@@ -1110,8 +1197,19 @@ PWA_HTML = """<!DOCTYPE html>
     <button class="btn-primary" id="btn-undo">Undo</button>
   </div>
 
+  <!-- iOS Contract Detail Sheet Modal -->
+  <div class="modal-backdrop" id="detail-modal">
+    <div class="sheet" id="detail-sheet"></div>
+  </div>
+
+  <!-- Agency Offers Sheet Modal -->
+  <div class="modal-backdrop" id="agency-modal">
+    <div class="sheet" id="agency-sheet"></div>
+  </div>
+
+  <!-- Profile Modal -->
   <div class="modal-backdrop" id="profile-modal">
-    <div class="modal">
+    <div class="sheet" style="max-width:480px;">
       <h3 id="pm-title" style="margin:0;font-size:1.05rem;font-weight:700;"></h3>
       <label class="field"><span id="pm-genres-lbl"></span><input id="p-genres" placeholder="latin, standard, ballroom" /></label>
       <label class="field"><span id="pm-height-lbl"></span><input id="p-height" type="number" placeholder="170" /></label>
@@ -1153,6 +1251,8 @@ PWA_HTML = """<!DOCTYPE html>
         tvsLabel: "Total Value Score", dossierTitle: "Досье работодателя", noReviews: "— (источники не найдены)",
         posReviews: "Положительные", negReviews: "Отрицательные",
         trackerSelect: "Трекер статуса...", hideBtn: "Скрыть", statusUpdated: "Статус обновлён", hiddenMsg: "Скрыто",
+        agencyOffersBtn: (n) => `Все предложения агентства (${n})`,
+        detailReq: "Требования", detailDates: "Даты и дедлайн", detailContacts: "Контакты и ссылки", detailBenefits: "Компенсация и бонусы",
         trackerEmpty: "В трекере пока нет записей.",
         thSource: "Источник", thLang: "Яз.", thStatus: "Статус", thOffers: "Предложений", thUpdated: "Обновлено", thLink: "Ссылка", findings: "находок", hoursShort: "ч",
         mobContracts: "Контракты", mobFilters: "Фильтры", mobTracker: "Трекер",
@@ -1199,6 +1299,8 @@ PWA_HTML = """<!DOCTYPE html>
         tvsLabel: "Total Value Score", dossierTitle: "Employer dossier", noReviews: "— (no sources found)",
         posReviews: "Positive", negReviews: "Negative",
         trackerSelect: "Tracker status...", hideBtn: "Hide", statusUpdated: "Status updated", hiddenMsg: "Hidden",
+        agencyOffersBtn: (n) => `All agency offers (${n})`,
+        detailReq: "Requirements", detailDates: "Dates & Deadline", detailContacts: "Contacts & Links", detailBenefits: "Compensation & Benefits",
         trackerEmpty: "No tracked contracts yet.",
         thSource: "Source", thLang: "Lang", thStatus: "Status", thOffers: "Offers", thUpdated: "Updated", thLink: "Link", findings: "found", hoursShort: "h",
         mobContracts: "Contracts", mobFilters: "Filters", mobTracker: "Tracker",
@@ -1244,6 +1346,7 @@ PWA_HTML = """<!DOCTYPE html>
     const STATUSES = ["saved", "applied", "audition", "offer", "rejected"];
 
     let state = {
+      theme: localStorage.getItem("dcr_theme") || (window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark"),
       lang: localStorage.getItem("dcr_lang") || "ru", contracts: [], employers: {}, health: [], meta: {},
       tracker: JSON.parse(localStorage.getItem("dcr_tracker") || "{}"),
       hidden: JSON.parse(localStorage.getItem("dcr_hidden") || "[]"),
@@ -1252,6 +1355,12 @@ PWA_HTML = """<!DOCTYPE html>
       seenIds: new Set(JSON.parse(localStorage.getItem("dcr_seen_ids") || "[]")),
       selectedGenres: new Set(),
       activePreset: "all_contracts", lastAction: null, auto5Timer: null, auto5On: false,
+    };
+
+    const applyTheme = () => {
+      document.documentElement.setAttribute("data-theme", state.theme);
+      document.getElementById("btn-theme").textContent = state.theme === "dark" ? "☀️" : "🌙";
+      localStorage.setItem("dcr_theme", state.theme);
     };
 
     const L = () => I18N[state.lang] || I18N.ru;
@@ -1340,6 +1449,16 @@ PWA_HTML = """<!DOCTYPE html>
       renderAll();
     };
 
+    const getEmployerCounts = () => {
+      const counts = new Map();
+      for (const c of state.contracts) {
+        if (state.hidden.includes(c.id)) continue;
+        const eid = c.employer_canonical || c.employer;
+        counts.set(eid, (counts.get(eid) || 0) + 1);
+      }
+      return counts;
+    };
+
     const getSourceOfferCounts = () => {
       const counts = new Map();
       for (const c of state.contracts) {
@@ -1366,6 +1485,141 @@ PWA_HTML = """<!DOCTYPE html>
         `<option value="${name.replace(/"/g, "&quot;")}" ${prev === name ? "selected" : ""}>${name} (${cnt})</option>`
       ).join("");
     };
+
+    window.openDetailSheet = (id) => {
+      const c = state.contracts.find(x => x.id === id);
+      if (!c) return;
+      const d = L();
+      const title = (state.lang === "ru" ? c.title?.ru : c.title?.en) || c.title?.en || c.title?.ru;
+      const emp = state.employers[c.employer_canonical] || { positive_reviews: [], negative_reviews: [] };
+      const basePay = c.compensation?.usd_month_base || 0;
+      const curStatus = state.tracker[c.id] || "";
+      const stLabels = d.statuses;
+      const empOffersCount = getEmployerCounts().get(c.employer_canonical || c.employer) || 1;
+
+      const srcLinks = (c.sources || []).map(s => `<a href="${s.url}" target="_blank" rel="noopener" style="color:var(--accent);text-decoration:none;word-break:break-all;">${s.name}</a>`).join("<br/>");
+      const req = c.requirements || {};
+      const dt = c.dates || {};
+      const cnt = c.contacts || {};
+
+      document.getElementById("detail-sheet").innerHTML = `
+        <div class="sheet-header">
+          <div>
+            <div class="badges" style="margin-bottom:6px;">
+              ${(c.badges || []).map(b => `<span class="badge ${b === "Verified" ? "ok" : (b === "Caution" ? "warn" : "accent")}">${b}</span>`).join("")}
+            </div>
+            <h2 style="margin:0;font-size:1.2rem;letter-spacing:-0.02em;">${title}</h2>
+            <div style="color:var(--secondary);font-size:0.86rem;margin-top:4px;">${c.employer} · ${c.contract_type}${c.couple ? " · Couple" : ""}</div>
+            ${empOffersCount > 1 ? `<button class="btn-agency" style="margin-top:8px;" onclick="closeModal('detail-modal');openAgencySheet('${c.employer_canonical || c.employer}')">${d.agencyOffersBtn(empOffersCount)}</button>` : ""}
+          </div>
+          <button class="sheet-close" onclick="closeModal('detail-modal')">✕</button>
+        </div>
+
+        <div class="sheet-section">
+          <h4>${d.detailBenefits}</h4>
+          <div style="display:flex;justify-content:space-between;align-items:baseline;">
+            <span>${d.tvsLabel}</span>
+            <strong class="score-val num">~$${Math.round(c.total_value_score || 0)}/mo</strong>
+          </div>
+          <div>${d.basePayCard}: <b class="num">${basePay > 0 ? `~$${Math.round(basePay)}/mo (${c.compensation?.amount_min || "?"}–${c.compensation?.amount_max || "?"} ${c.compensation?.currency || "USD"})` : d.notSpecified}</b></div>
+          <div>${d.housingShort}: <b>${c.benefits?.housing ? "✓ Да" : "—"}</b> · ${d.flightsShort}: <b>${c.benefits?.flights ? "✓ Да" : "—"}</b> · Питание: <b>${c.benefits?.meals ? "✓ Да" : "—"}</b> · ${d.visaShort}: <b>${c.benefits?.visa_sponsored ? `✓ ${c.benefits?.visa_type || "Да"}` : "—"}</b></div>
+        </div>
+
+        <div class="sheet-section">
+          <h4>${d.detailDates}</h4>
+          <div>Старт: <b>${dt.start || "—"}</b> · Длительность: <b>${dt.duration_months ? dt.duration_months + " мес." : "—"}</b> · Дедлайн: <b>${dt.deadline || "—"}</b></div>
+          <div>${d.locCard}: <b>${[c.location?.city, c.location?.country].filter(Boolean).join(", ") || c.location?.region || "—"}</b></div>
+        </div>
+
+        <div class="sheet-section">
+          <h4>${d.detailReq}</h4>
+          <div>Рост: <b>${req.height || "—"}</b> · Возраст: <b>${req.age || "—"}</b> · Языки: <b>${(req.languages || []).join(", ") || "—"}</b></div>
+          <div>Опыт: <b>${req.experience || "—"}</b></div>
+          <div>${d.genresCard}: <b>${(c.genres || []).map(g => d.genreNames[g] || g).join(", ") || "—"}</b></div>
+        </div>
+
+        <div class="sheet-section">
+          <h4>${d.detailContacts}</h4>
+          ${cnt.website ? `<div>Сайт: <a href="${cnt.website}" target="_blank" style="color:var(--accent)">${cnt.website}</a></div>` : ""}
+          ${cnt.email ? `<div>Email: <a href="mailto:${cnt.email}" style="color:var(--accent)">${cnt.email}</a></div>` : ""}
+          ${cnt.phone ? `<div>Телефон: <b>${cnt.phone}</b></div>` : ""}
+          ${cnt.director ? `<div>Контакт / директор: <b>${cnt.director}</b></div>` : ""}
+          <div>Источники:<br/>${srcLinks || "—"}</div>
+        </div>
+
+        <div class="sheet-section">
+          <h4>${d.dossierTitle}</h4>
+          <div class="dossier-cols">
+            <div><b style="color:var(--green)">${d.posReviews}</b><ul style="margin:4px 0 0 16px;padding:0">${(emp.positive_reviews || []).length ? emp.positive_reviews.map(x => `<li>${x}</li>`).join("") : "<li>—</li>"}</ul></div>
+            <div><b style="color:var(--amber)">${d.negReviews}</b><ul style="margin:4px 0 0 16px;padding:0">${(emp.negative_reviews || []).length ? emp.negative_reviews.map(x => `<li>${x}</li>`).join("") : "<li>—</li>"}</ul></div>
+          </div>
+          ${(c.red_flags || []).length ? `<div style="color:var(--red);margin-top:4px">Red flags: ${c.red_flags.join(", ")}</div>` : ""}
+        </div>
+
+        <div class="actions" style="justify-content:space-between;">
+          <select onchange="setTrackerStatus('${c.id}', this.value)">
+            <option value="">${d.trackerSelect}</option>
+            ${STATUSES.map(st => `<option value="${st}" ${curStatus === st ? "selected" : ""}>${stLabels[st]}</option>`).join("")}
+          </select>
+          <div style="display:flex;gap:8px;">
+            <button onclick="icsById('${c.id}')">.ics</button>
+            <button onclick="hideById('${c.id}');closeModal('detail-modal')">${d.hideBtn}</button>
+          </div>
+        </div>`;
+      document.getElementById("detail-modal").style.display = "flex";
+    };
+
+    window.openAgencySheet = (empKey) => {
+      const d = L();
+      const offers = state.contracts.filter(c => !state.hidden.includes(c.id) && (c.employer_canonical === empKey || c.employer === empKey));
+      if (!offers.length) return;
+      const empName = offers[0].employer || empKey;
+      const emp = state.employers[empKey] || { positive_reviews: [], negative_reviews: [], website: "" };
+
+      document.getElementById("agency-sheet").innerHTML = `
+        <div class="sheet-header">
+          <div>
+            <span class="badge accent">Агентство · ${offers.length} предл.</span>
+            <h2 style="margin:6px 0 2px;font-size:1.2rem;letter-spacing:-0.02em;">${empName}</h2>
+            ${emp.website ? `<a href="${emp.website}" target="_blank" style="color:var(--accent);font-size:0.84rem;text-decoration:none;">${emp.website}</a>` : ""}
+          </div>
+          <button class="sheet-close" onclick="closeModal('agency-modal')">✕</button>
+        </div>
+
+        <div class="sheet-section">
+          <h4>${d.dossierTitle}</h4>
+          <div class="dossier-cols">
+            <div><b style="color:var(--green)">${d.posReviews}</b><ul style="margin:4px 0 0 16px;padding:0">${(emp.positive_reviews || []).length ? emp.positive_reviews.map(x => `<li>${x}</li>`).join("") : "<li>—</li>"}</ul></div>
+            <div><b style="color:var(--amber)">${d.negReviews}</b><ul style="margin:4px 0 0 16px;padding:0">${(emp.negative_reviews || []).length ? emp.negative_reviews.map(x => `<li>${x}</li>`).join("") : "<li>—</li>"}</ul></div>
+          </div>
+        </div>
+
+        <div class="sheet-section">
+          <h4>Все предложения (${offers.length})</h4>
+          <div style="display:flex;flex-direction:column;gap:8px;">
+            ${offers.map(c => {
+              const t = (state.lang === "ru" ? c.title?.ru : c.title?.en) || c.title?.en || c.title?.ru;
+              return `
+                <div class="agency-offer-item" onclick="closeModal('agency-modal');openDetailSheet('${c.id}')">
+                  <div>
+                    <div style="font-weight:600;font-size:0.9rem;">${t}</div>
+                    <div style="color:var(--secondary);font-size:0.76rem;margin-top:2px;">${(c.genres || []).map(g => d.genreNames[g] || g).join(", ")} · ${c.contract_type} ${c.couple ? "· Couple" : ""}</div>
+                  </div>
+                  <div class="num" style="font-weight:700;color:var(--green);white-space:nowrap;">~$${Math.round(c.total_value_score || 0)}/mo</div>
+                </div>`;
+            }).join("")}
+          </div>
+        </div>`;
+      document.getElementById("agency-modal").style.display = "flex";
+    };
+
+    window.closeModal = (id) => { document.getElementById(id).style.display = "none"; };
+
+    ["detail-modal", "agency-modal", "profile-modal"].forEach(id => {
+      document.getElementById(id).addEventListener("click", (e) => {
+        if (e.target.id === id) closeModal(id);
+      });
+    });
 
     window.switchView = (v) => {
       document.querySelectorAll(".nav-btn").forEach(b => b.classList.toggle("active", b.dataset.view === v));
@@ -1562,6 +1816,7 @@ PWA_HTML = """<!DOCTYPE html>
       document.getElementById("t-new-count").textContent = d.newSinceVisit(newlyAdded.length);
       const stLabels = d.statuses;
       const counts = getSourceOfferCounts();
+      const empCounts = getEmployerCounts();
 
       wrap.innerHTML = items.map(c => {
         const isNew = !state.seenIds.has(c.id);
@@ -1575,12 +1830,18 @@ PWA_HTML = """<!DOCTYPE html>
         const negList = (emp.negative_reviews || []).length ? emp.negative_reviews.map(x => `<li>${x}</li>`).join("") : "<li>—</li>";
         const hasAnyRev = (emp.positive_reviews || []).length || (emp.negative_reviews || []).length;
         const pct = matchScore(c), curStatus = state.tracker[c.id] || "";
-        const srcLinks = (c.sources || []).map(s => `<a href="${s.url}" target="_blank" rel="noopener" style="color:var(--accent);text-decoration:none;">${s.name} (${counts.get(s.name) ?? 1})</a>`).join(" · ");
+        const srcLinks = (c.sources || []).map(s => `<a href="${s.url}" target="_blank" rel="noopener" onclick="event.stopPropagation()" style="color:var(--accent);text-decoration:none;">${s.name} (${counts.get(s.name) ?? 1})</a>`).join(" · ");
+        const empKey = c.employer_canonical || c.employer;
+        const empN = empCounts.get(empKey) || 1;
 
         return `
-          <article class="card ${isNew ? "is-new" : ""}">
+          <article class="card ${isNew ? "is-new" : ""}" onclick="openDetailSheet('${c.id}')">
             <div class="badges">${isNew ? `<span class="badge accent">NEW</span>` : ""}${pct !== null ? `<span class="badge ok">${pct}% match</span>` : ""}${badgesHtml}</div>
-            <div><div style="font-size:1.03rem;font-weight:650;letter-spacing:-0.015em;">${title}</div><div style="color:var(--secondary);font-size:0.83rem;margin-top:2px;">${c.employer} · ${c.contract_type} ${c.couple ? "· Couple" : ""}</div></div>
+            <div>
+              <div style="font-size:1.03rem;font-weight:650;letter-spacing:-0.015em;">${title}</div>
+              <div style="color:var(--secondary);font-size:0.83rem;margin-top:2px;">${c.employer} · ${c.contract_type} ${c.couple ? "· Couple" : ""}</div>
+              ${empN > 1 ? `<button class="btn-agency" style="margin-top:6px;" onclick="event.stopPropagation();openAgencySheet('${empKey}')">${d.agencyOffersBtn(empN)}</button>` : ""}
+            </div>
             <div class="info-grid">
               <div class="info-cell"><span>${d.genresCard}</span>${(c.genres || []).map(g => d.genreNames[g] || g).join(", ") || "—"}</div>
               <div class="info-cell"><span>${d.locCard}</span>${[c.location?.city, c.location?.country].filter(Boolean).join(", ") || c.location?.region || "—"}</div>
@@ -1599,7 +1860,7 @@ PWA_HTML = """<!DOCTYPE html>
               </div>
               ${(c.red_flags || []).length ? `<div style="color:var(--red);margin-top:6px">Red flags: ${c.red_flags.join(", ")}</div>` : ""}
             </div>
-            <div class="actions">
+            <div class="actions" onclick="event.stopPropagation()">
               <select onchange="setTrackerStatus('${c.id}', this.value)">
                 <option value="">${d.trackerSelect}</option>
                 ${STATUSES.map(st => `<option value="${st}" ${curStatus === st ? "selected" : ""}>${stLabels[st]}</option>`).join("")}
@@ -1622,7 +1883,7 @@ PWA_HTML = """<!DOCTYPE html>
       const wrap = document.getElementById("view-tracker"), entries = Object.entries(state.tracker), stLabels = d.statuses;
       wrap.innerHTML = !entries.length ? `<div class="card"><p style="margin:0;color:var(--secondary)">${d.trackerEmpty}</p></div>` : `<div class="grid">` + entries.map(([id, st]) => {
         const c = state.contracts.find(x => x.id === id), title = c ? ((state.lang === "ru" ? c.title?.ru : c.title?.en) || c.title?.en) : id;
-        return `<div class="card"><span class="badge accent">${stLabels[st] || st}</span><strong style="font-size:0.98rem">${title}</strong><span style="color:var(--secondary);font-size:0.83rem">${c?.employer || ""}</span></div>`;
+        return `<div class="card" onclick="openDetailSheet('${id}')"><span class="badge accent">${stLabels[st] || st}</span><strong style="font-size:0.98rem">${title}</strong><span style="color:var(--secondary);font-size:0.83rem">${c?.employer || ""}</span></div>`;
       }).join("") + `</div>`;
     };
 
@@ -1669,6 +1930,8 @@ PWA_HTML = """<!DOCTYPE html>
       renderAll();
     }
 
+    applyTheme();
+    document.getElementById("btn-theme").onclick = () => { state.theme = state.theme === "dark" ? "light" : "dark"; applyTheme(); };
     applyStaticTranslations();
     initGenreCheckboxes();
     document.getElementById("btn-auto5").onclick = toggleAuto5;
@@ -1720,7 +1983,7 @@ PWA_MANIFEST = json.dumps({
     "display": "standalone", "background_color": "#000000", "theme_color": "#000000", "icons": []
 }, indent=2)
 
-PWA_SW = """const CACHE_NAME = 'dcr-v6';
+PWA_SW = """const CACHE_NAME = 'dcr-v7';
 self.addEventListener('install', e => e.waitUntil(caches.open(CACHE_NAME).then(c => c.addAll(['./', './index.html', './manifest.json']))));
 self.addEventListener('fetch', e => e.respondWith(fetch(e.request).then(res => { const clone = res.clone(); caches.open(CACHE_NAME).then(c => c.put(e.request, clone)); return res; }).catch(() => caches.match(e.request))));
 """
@@ -1770,6 +2033,12 @@ def parse_telegram_html(raw: str, sid: str, name: str, url: str) -> list[dict]:
             out.append({"text": txt[:3000], "link": link, "hash": sha(txt), "src_id": sid, "src_name": name, "src_url": url})
         if len(out) >= 40:
             break
+    if not out and "t.me" not in raw[:80] and len(raw) > 200:
+        # Fallback for plain/markdown mirror responses from r.jina.ai
+        blocks = [b.strip() for b in re.split(r"\n{2,}", raw) if len(b.strip()) > 60]
+        for b in blocks[:25]:
+            if not is_expired_text(b.lower()) and not is_junk_page_text(b.lower()):
+                out.append({"text": b[:2000], "link": url, "hash": sha(b), "src_id": sid, "src_name": name, "src_url": url})
     return out
 
 
@@ -1808,6 +2077,25 @@ async def fetch_source(client: httpx.AsyncClient, src: tuple) -> list[dict]:
         "Accept-Language": "ru-RU,ru;q=0.9,en-US;q=0.8,en;q=0.7",
         "Referer": "https://t.me/" if kind == "telegram" else f"{parsed.scheme}://{parsed.netloc}/",
     }
+
+    if kind == "telegram":
+        out = []
+        try:
+            resp = await client.get(url, headers=extra_headers, follow_redirects=True, timeout=10.0)
+            if resp.status_code == 200:
+                out = parse_telegram_html(resp.text, sid, name, url)
+        except Exception:
+            pass
+        if not out:
+            try:
+                clean_u = url.replace("https://", "").replace("http://", "")
+                r_mirror = await client.get(f"https://r.jina.ai/http://{clean_u}", headers={"User-Agent": extra_headers["User-Agent"]}, timeout=12.0)
+                if r_mirror.status_code == 200 and len(r_mirror.text) > 80:
+                    out = parse_telegram_html(r_mirror.text, sid, name, url)
+            except Exception:
+                pass
+        return out
+
     resp = await client.get(url, headers=extra_headers, follow_redirects=True)
     resp.raise_for_status()
     raw = resp.text
@@ -1817,19 +2105,6 @@ async def fetch_source(client: httpx.AsyncClient, src: tuple) -> list[dict]:
         return [{"text": f"{e.get('title','')}\n{BeautifulSoup(e.get('summary',''), 'html.parser').get_text(' ', strip=True)}"[:3000],
                  "link": e.get("link") or url, "hash": sha(f"{e.get('title','')}{e.get('summary','')}"), "src_id": sid, "src_name": name, "src_url": url}
                 for e in feed.entries[:40] if len((e.get("title", "") + e.get("summary", "")).strip()) > 30]
-
-    if kind == "telegram":
-        out = parse_telegram_html(raw, sid, name, url)
-        if not out:
-            try:
-                r_mirror = await client.get(f"https://r.jina.ai/http://{url.replace('https://', '').replace('http://', '')}", headers={"User-Agent": extra_headers["User-Agent"]}, timeout=12.0)
-                if r_mirror.status_code == 200 and len(r_mirror.text) > 80:
-                    out = parse_telegram_html(r_mirror.text, sid, name, url)
-            except Exception:
-                pass
-        if not out and "tgme_page_title" not in raw:
-            raise RuntimeError("Telegram preview empty or channel private")
-        return out
 
     soup = BeautifulSoup(raw, "html.parser")
     for bad in soup(["script", "style", "noscript", "svg"]): bad.decompose()
@@ -2045,7 +2320,9 @@ async def main():
         async with sem:
             try:
                 rows = await fetch_source(client, src)
-                return rows, {"id": sid, "name": name, "url": url, "lang": lang, "status": "online", "count": len(rows), "updated_at": now_iso, "note": ""}
+                st = "online" if (rows or kind != "telegram") else "requires-setup"
+                note = "" if rows else ("Telegram preview unavailable / empty" if kind == "telegram" else "")
+                return rows, {"id": sid, "name": name, "url": url, "lang": lang, "status": st, "count": len(rows), "updated_at": now_iso, "note": note}
             except Exception as e:
                 st = "requires-setup" if "requires-setup" in str(e) or req_setup else "error"
                 return [], {"id": sid, "name": name, "url": url, "lang": lang, "status": st, "count": 0, "updated_at": now_iso, "note": str(e)[:150]}
