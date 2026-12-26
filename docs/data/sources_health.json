@@ -6,7 +6,7 @@
     "lang": "EN",
     "status": "online",
     "count": 4,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": ""
   },
   {
@@ -16,7 +16,7 @@
     "lang": "EN",
     "status": "online",
     "count": 4,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": ""
   },
   {
@@ -26,7 +26,7 @@
     "lang": "EN",
     "status": "online",
     "count": 5,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": ""
   },
   {
@@ -36,7 +36,7 @@
     "lang": "EN/RU",
     "status": "online",
     "count": 39,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": ""
   },
   {
@@ -46,7 +46,7 @@
     "lang": "EN",
     "status": "online",
     "count": 9,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": ""
   },
   {
@@ -56,7 +56,7 @@
     "lang": "EN",
     "status": "online",
     "count": 35,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": ""
   },
   {
@@ -66,7 +66,7 @@
     "lang": "EN",
     "status": "online",
     "count": 9,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": ""
   },
   {
@@ -76,7 +76,7 @@
     "lang": "EN",
     "status": "online",
     "count": 27,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": ""
   },
   {
@@ -86,7 +86,7 @@
     "lang": "EN",
     "status": "online",
     "count": 7,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": ""
   },
   {
@@ -96,7 +96,7 @@
     "lang": "EN",
     "status": "online",
     "count": 7,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": ""
   },
   {
@@ -106,7 +106,7 @@
     "lang": "EN",
     "status": "online",
     "count": 7,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": ""
   },
   {
@@ -116,7 +116,7 @@
     "lang": "EN",
     "status": "error",
     "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": "Client error '403 Forbidden' for url 'https://www.backstage.com/casting/open-casting-calls/dance-auditions/'\nFor more information check: https://devel"
   },
   {
@@ -126,7 +126,7 @@
     "lang": "EN",
     "status": "online",
     "count": 40,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": ""
   },
   {
@@ -136,7 +136,7 @@
     "lang": "EN",
     "status": "online",
     "count": 25,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": ""
   },
   {
@@ -146,7 +146,7 @@
     "lang": "EN",
     "status": "error",
     "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": ""
   },
   {
@@ -156,7 +156,7 @@
     "lang": "EN",
     "status": "online",
     "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": ""
   },
   {
@@ -166,7 +166,7 @@
     "lang": "EN",
     "status": "online",
     "count": 11,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": ""
   },
   {
@@ -176,7 +176,7 @@
     "lang": "EN",
     "status": "error",
     "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": "Client error '404 Not Found' for url 'https://www.ncl.com/about/careers/entertainment'\nFor more information check: https://developer.mozilla.org/en-US"
   },
   {
@@ -186,7 +186,7 @@
     "lang": "EN/IT",
     "status": "error",
     "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": "Client error '401 Unauthorized' for url 'https://www.careers.msccruises.com/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web"
   },
   {
@@ -196,7 +196,7 @@
     "lang": "EN",
     "status": "online",
     "count": 1,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": ""
   },
   {
@@ -205,8 +205,8 @@
     "url": "https://www.princesscruisesentertainment.com/auditions",
     "lang": "EN",
     "status": "online",
-    "count": 5,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "count": 6,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": ""
   },
   {
@@ -216,7 +216,7 @@
     "lang": "EN",
     "status": "online",
     "count": 23,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": ""
   },
   {
@@ -226,7 +226,7 @@
     "lang": "EN",
     "status": "error",
     "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": "Client error '404 Not Found' for url 'https://www.hollandamerica.com/en/us/careers'\nFor more information check: https://developer.mozilla.org/en-US/do"
   },
   {
@@ -236,7 +236,7 @@
     "lang": "EN",
     "status": "error",
     "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": "Client error '403 Forbidden' for url 'https://www.cunard.com/en-gb/about-us/careers'\nFor more information check: https://developer.mozilla.org/en-US/d"
   },
   {
@@ -246,7 +246,7 @@
     "lang": "IT/EN",
     "status": "error",
     "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": "Client error '404 Not Found' for url 'https://www.costacruises.com/about-us/careers.html'\nFor more information check: https://developer.mozilla.org/en"
   },
   {
@@ -256,7 +256,7 @@
     "lang": "DE",
     "status": "error",
     "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": "Client error '403 Forbidden' for url 'https://www.aida.de/karriere'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Stat"
   },
   {
@@ -266,7 +266,7 @@
     "lang": "DE",
     "status": "error",
     "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.tuicruises.com'. (_ssl.c:1011)"
   },
   {
@@ -276,7 +276,7 @@
     "lang": "EN",
     "status": "error",
     "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": "Client error '403 Forbidden' for url 'https://www.virginvoyages.com/careers'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/"
   },
   {
@@ -286,7 +286,7 @@
     "lang": "EN",
     "status": "online",
     "count": 9,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": ""
   },
   {
@@ -296,7 +296,7 @@
     "lang": "EN",
     "status": "error",
     "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": "Client error '403 Forbidden' for url 'https://www.oceaniacruises.com/careers'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web"
   },
   {
@@ -306,7 +306,7 @@
     "lang": "EN",
     "status": "error",
     "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": "Client error '403 Forbidden' for url 'https://www.rssc.com/careers'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Stat"
   },
   {
@@ -316,7 +316,7 @@
     "lang": "EN",
     "status": "online",
     "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": ""
   },
   {
@@ -326,7 +326,7 @@
     "lang": "EN",
     "status": "error",
     "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": "Client error '404 Not Found' for url 'https://www.fredolsencruises.com/about-us/careers'\nFor more information check: https://developer.mozilla.org/en-"
   },
   {
@@ -336,7 +336,7 @@
     "lang": "EN",
     "status": "error",
     "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": "Client error '403 Forbidden' for url 'https://www.pocruises.com/about-us/careers'\nFor more information check: https://developer.mozilla.org/en-US/docs"
   },
   {
@@ -346,7 +346,7 @@
     "lang": "EN",
     "status": "error",
     "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": "Client error '404 Not Found' for url 'https://www.tui.co.uk/destinations/cruises/careers'\nFor more information check: https://developer.mozilla.org/en"
   },
   {
@@ -356,7 +356,7 @@
     "lang": "EN",
     "status": "online",
     "count": 1,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": ""
   },
   {
@@ -366,7 +366,7 @@
     "lang": "EN",
     "status": "online",
     "count": 2,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": ""
   },
   {
@@ -376,7 +376,7 @@
     "lang": "EN",
     "status": "error",
     "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": "[Errno -2] Name or service not known"
   },
   {
@@ -386,7 +386,7 @@
     "lang": "EN",
     "status": "online",
     "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": ""
   },
   {
@@ -396,7 +396,7 @@
     "lang": "EN/FR",
     "status": "online",
     "count": 17,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": ""
   },
   {
@@ -406,7 +406,7 @@
     "lang": "JA",
     "status": "error",
     "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": ""
   },
   {
@@ -416,7 +416,7 @@
     "lang": "EN",
     "status": "online",
     "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": ""
   },
   {
@@ -426,7 +426,7 @@
     "lang": "EN",
     "status": "online",
     "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": ""
   },
   {
@@ -436,7 +436,7 @@
     "lang": "JA",
     "status": "error",
     "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": ""
   },
   {
@@ -446,7 +446,7 @@
     "lang": "ZH/EN",
     "status": "error",
     "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": ""
   },
   {
@@ -456,7 +456,7 @@
     "lang": "EN/FR",
     "status": "online",
     "count": 12,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": ""
   },
   {
@@ -466,7 +466,7 @@
     "lang": "EN",
     "status": "error",
     "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": "Client error '404 Not Found' for url 'https://jobs.thestage.co.uk/jobs/dance/'\nFor more information check: https://developer.mozilla.org/en-US/docs/We"
   },
   {
@@ -476,7 +476,7 @@
     "lang": "EN",
     "status": "online",
     "count": 16,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": ""
   },
   {
@@ -486,7 +486,7 @@
     "lang": "EN",
     "status": "error",
     "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": "Client error '403 Forbidden' for url 'https://www.mandy.com/aa/jobs/dance'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HT"
   },
   {
@@ -496,7 +496,7 @@
     "lang": "EN",
     "status": "error",
     "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": "Client error '403 Forbidden' for url 'https://www.starnow.com/casting-calls/dancers/'\nFor more information check: https://developer.mozilla.org/en-US/"
   },
   {
@@ -506,7 +506,7 @@
     "lang": "EN",
     "status": "requires-setup",
     "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": "Client error '403 Forbidden' for url 'https://www.castingnetworks.com/casting-calls/'\nFor more information check: https://developer.mozilla.org/en-US/"
   },
   {
@@ -516,7 +516,7 @@
     "lang": "EN",
     "status": "online",
     "count": 13,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": ""
   },
   {
@@ -526,7 +526,7 @@
     "lang": "EN",
     "status": "online",
     "count": 15,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": ""
   },
   {
@@ -536,7 +536,7 @@
     "lang": "EN",
     "status": "online",
     "count": 2,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": ""
   },
   {
@@ -546,7 +546,7 @@
     "lang": "EN",
     "status": "error",
     "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": "Client error '404 Not Found' for url 'https://www.danceinforma.com/category/auditions/'\nFor more information check: https://developer.mozilla.org/en-U"
   },
   {
@@ -556,7 +556,7 @@
     "lang": "EN",
     "status": "online",
     "count": 5,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": ""
   },
   {
@@ -566,7 +566,7 @@
     "lang": "EN",
     "status": "online",
     "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": ""
   },
   {
@@ -576,7 +576,7 @@
     "lang": "EN",
     "status": "error",
     "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": "Client error '403 Forbidden' for url 'https://www.broadwayworld.com/auditions/'\nFor more information check: https://developer.mozilla.org/en-US/docs/W"
   },
   {
@@ -586,7 +586,7 @@
     "lang": "EN",
     "status": "online",
     "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": ""
   },
   {
@@ -596,7 +596,7 @@
     "lang": "EN",
     "status": "online",
     "count": 10,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": ""
   },
   {
@@ -606,7 +606,7 @@
     "lang": "EN",
     "status": "online",
     "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": ""
   },
   {
@@ -616,7 +616,7 @@
     "lang": "EN",
     "status": "online",
     "count": 3,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": ""
   },
   {
@@ -626,7 +626,7 @@
     "lang": "EN",
     "status": "online",
     "count": 2,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": ""
   },
   {
@@ -636,7 +636,7 @@
     "lang": "EN",
     "status": "online",
     "count": 5,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": ""
   },
   {
@@ -646,7 +646,7 @@
     "lang": "DE",
     "status": "error",
     "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": "Client error '404 Not Found' for url 'https://www.tanznetz.de/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Stat"
   },
   {
@@ -656,7 +656,7 @@
     "lang": "DE/EN",
     "status": "error",
     "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": "Client error '404 Not Found' for url 'https://www.theapolis.de/en/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/"
   },
   {
@@ -666,7 +666,7 @@
     "lang": "DE",
     "status": "online",
     "count": 3,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": ""
   },
   {
@@ -676,7 +676,7 @@
     "lang": "FR",
     "status": "error",
     "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": "Client error '404 Not Found' for url 'https://www.cnd.fr/fr/page/103-auditions'\nFor more information check: https://developer.mozilla.org/en-US/docs/W"
   },
   {
@@ -686,7 +686,7 @@
     "lang": "FR/EN",
     "status": "error",
     "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": "Client error '404 Not Found' for url 'https://www.operadeparis.fr/en/auditions'\nFor more information check: https://developer.mozilla.org/en-US/docs/W"
   },
   {
@@ -696,7 +696,7 @@
     "lang": "ES",
     "status": "online",
     "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": ""
   },
   {
@@ -706,7 +706,7 @@
     "lang": "PT",
     "status": "error",
     "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": "Disallowed by robots.txt"
   },
   {
@@ -716,7 +716,7 @@
     "lang": "EN/AR",
     "status": "error",
     "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": "Client error '404 Not Found' for url 'https://mixfame.com/casting-calls/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTT"
   },
   {
@@ -726,7 +726,7 @@
     "lang": "Multi",
     "status": "requires-setup",
     "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": "requires-setup: META_ACCESS_TOKEN / META_PAGE_IDS not set"
   },
   {
@@ -736,7 +736,7 @@
     "lang": "Multi",
     "status": "requires-setup",
     "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": "requires-setup: META_ACCESS_TOKEN / META_PAGE_IDS not set"
   },
   {
@@ -746,7 +746,7 @@
     "lang": "RU/EN",
     "status": "online",
     "count": 20,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": ""
   },
   {
@@ -756,7 +756,7 @@
     "lang": "RU/EN",
     "status": "online",
     "count": 20,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": ""
   },
   {
@@ -764,2520 +764,2520 @@
     "name": "TG: Dance Castings",
     "url": "https://t.me/s/dance_castings",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 11,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_dancers_work_abroad",
     "name": "TG: Dancers Work Abroad",
     "url": "https://t.me/s/dancers_work_abroad",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 11,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_casting_ballroom_latin",
     "name": "TG: Ballroom & Latin Casting",
     "url": "https://t.me/s/casting_ballroom_latin",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 11,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_cruise_dancers_jobs",
     "name": "TG: Cruise Dancers Jobs",
     "url": "https://t.me/s/cruise_dancers_jobs",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 11,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_showballet_castings",
     "name": "TG: Showballet Castings",
     "url": "https://t.me/s/showballet_castings",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 10,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_circus_acro_casting",
     "name": "TG: Circus & Acro Casting",
     "url": "https://t.me/s/circus_acro_casting",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 11,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_asia_dance_contracts",
     "name": "TG: Asia Dance Contracts",
     "url": "https://t.me/s/asia_dance_contracts",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 11,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_middle_east_dancers",
     "name": "TG: Middle East Dancers",
     "url": "https://t.me/s/middle_east_dancers",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 11,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_musical_auditions_ru",
     "name": "TG: Musical Auditions RU/EN",
     "url": "https://t.me/s/musical_auditions_ru",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 10,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_contemp_auditions",
     "name": "TG: Contemporary Auditions",
     "url": "https://t.me/s/contemp_auditions",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 11,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_commercial_dance_jobs",
     "name": "TG: Commercial Dance Jobs",
     "url": "https://t.me/s/commercial_dance_jobs",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 11,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_urgent_dancer_casting",
     "name": "TG: Urgent Dancer Casting",
     "url": "https://t.me/s/urgent_dancer_casting",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 11,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_choreographer_jobs",
     "name": "TG: Choreographer Jobs",
     "url": "https://t.me/s/choreographer_jobs",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 11,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_resort_animation_jobs",
     "name": "TG: Resort & Animation Jobs",
     "url": "https://t.me/s/resort_animation_jobs",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 10,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_eu_dance_residencies",
     "name": "TG: EU Dance Residencies",
     "url": "https://t.me/s/eu_dance_residencies",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 11,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_kpop_dancer_auditions",
     "name": "TG: K-pop Dancer Auditions",
     "url": "https://t.me/s/kpop_dancer_auditions",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 11,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_folk_dance_castings",
     "name": "TG: Folk Dance Castings",
     "url": "https://t.me/s/folk_dance_castings",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 11,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_talent_agency_calls",
     "name": "TG: Talent Agency Calls",
     "url": "https://t.me/s/talent_agency_calls",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 11,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_dance_jobs_world",
     "name": "TG: Dance Jobs World",
     "url": "https://t.me/s/dance_jobs_world",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 11,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_dancer_auditions_ru",
     "name": "TG: Dancer Auditions RU",
     "url": "https://t.me/s/dancer_auditions_ru",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 11,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_cruise_contracts_dance",
     "name": "TG: Cruise Contracts Dance",
     "url": "https://t.me/s/cruise_contracts_dance",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 11,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_show_dancers_casting",
     "name": "TG: Show Dancers Casting",
     "url": "https://t.me/s/show_dancers_casting",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 10,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_ballroom_contracts",
     "name": "TG: Ballroom Contracts",
     "url": "https://t.me/s/ballroom_contracts",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 11,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_latin_dancers_abroad",
     "name": "TG: Latin Dancers Abroad",
     "url": "https://t.me/s/latin_dancers_abroad",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 11,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_contemporary_jobs",
     "name": "TG: Contemporary Jobs",
     "url": "https://t.me/s/contemporary_jobs",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 11,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_ballet_auditions_hub",
     "name": "TG: Ballet Auditions Hub",
     "url": "https://t.me/s/ballet_auditions_hub",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 11,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_musical_casting_calls",
     "name": "TG: Musical Casting Calls",
     "url": "https://t.me/s/musical_casting_calls",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 11,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_resort_dancers_jobs",
     "name": "TG: Resort Dancers Jobs",
     "url": "https://t.me/s/resort_dancers_jobs",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 11,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_club_show_dancers",
     "name": "TG: Club Show Dancers",
     "url": "https://t.me/s/club_show_dancers",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 10,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_asia_show_contracts",
     "name": "TG: Asia Show Contracts",
     "url": "https://t.me/s/asia_show_contracts",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 11,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_europe_dance_jobs",
     "name": "TG: Europe Dance Jobs",
     "url": "https://t.me/s/europe_dance_jobs",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 11,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_dubai_dancer_casting",
     "name": "TG: Dubai Dancer Casting",
     "url": "https://t.me/s/dubai_dancer_casting",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 11,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_turkey_show_contracts",
     "name": "TG: Turkey Show Contracts",
     "url": "https://t.me/s/turkey_show_contracts",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 11,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_circus_performers_jobs",
     "name": "TG: Circus Performers Jobs",
     "url": "https://t.me/s/circus_performers_jobs",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 11,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_choreographers_castings",
     "name": "TG: Choreographers Castings",
     "url": "https://t.me/s/choreographers_castings",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 11,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_dancers_portfolio_jobs",
     "name": "TG: Dancers Portfolio Jobs",
     "url": "https://t.me/s/dancers_portfolio_jobs",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 11,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_commercial_dancers_hub",
     "name": "TG: Commercial Dancers Hub",
     "url": "https://t.me/s/commercial_dancers_hub",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 11,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_kpop_trainee_auditions",
     "name": "TG: K-pop Trainee Auditions",
     "url": "https://t.me/s/kpop_trainee_auditions",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 11,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_folk_ensembles_jobs",
     "name": "TG: Folk Ensembles Jobs",
     "url": "https://t.me/s/folk_ensembles_jobs",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 11,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_cabaret_dancers_world",
     "name": "TG: Cabaret Dancers World",
     "url": "https://t.me/s/cabaret_dancers_world",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 11,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_theme_park_dancers",
     "name": "TG: Theme Park Dancers",
     "url": "https://t.me/s/theme_park_dancers",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 11,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_hotel_entertainment_jobs",
     "name": "TG: Hotel Entertainment Jobs",
     "url": "https://t.me/s/hotel_entertainment_jobs",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 11,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_animation_team_contracts",
     "name": "TG: Animation Team Contracts",
     "url": "https://t.me/s/animation_team_contracts",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 11,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_latin_dance_couples",
     "name": "TG: Latin Dance Couples",
     "url": "https://t.me/s/latin_dance_couples",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 11,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_standard_dance_couples",
     "name": "TG: Standard Dance Couples",
     "url": "https://t.me/s/standard_dance_couples",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 11,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_dancers_visa_jobs",
     "name": "TG: Dancers Visa Jobs",
     "url": "https://t.me/s/dancers_visa_jobs",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 11,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_seasonal_dance_contracts",
     "name": "TG: Seasonal Dance Contracts",
     "url": "https://t.me/s/seasonal_dance_contracts",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 11,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_touring_dance_companies",
     "name": "TG: Touring Dance Companies",
     "url": "https://t.me/s/touring_dance_companies",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 11,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_stage_performers_casting",
     "name": "TG: Stage Performers Casting",
     "url": "https://t.me/s/stage_performers_casting",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 11,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_dancers_network_ru",
     "name": "TG: Dancers Network RU",
     "url": "https://t.me/s/dancers_network_ru",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 11,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_dancers_network_en",
     "name": "TG: Dancers Network EN",
     "url": "https://t.me/s/dancers_network_en",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 11,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_dance_auditions_eu",
     "name": "TG: Dance Auditions EU",
     "url": "https://t.me/s/dance_auditions_eu",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 10,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_dance_auditions_us",
     "name": "TG: Dance Auditions US",
     "url": "https://t.me/s/dance_auditions_us",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 11,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_dance_auditions_asia",
     "name": "TG: Dance Auditions Asia",
     "url": "https://t.me/s/dance_auditions_asia",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 11,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_dance_auditions_latam",
     "name": "TG: Dance Auditions LatAm",
     "url": "https://t.me/s/dance_auditions_latam",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 11,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_dance_auditions_mena",
     "name": "TG: Dance Auditions MENA",
     "url": "https://t.me/s/dance_auditions_mena",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 11,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_showballet_abroad",
     "name": "TG: Showballet Abroad",
     "url": "https://t.me/s/showballet_abroad",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 11,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_dancer_vacancies_daily",
     "name": "TG: Dancer Vacancies Daily",
     "url": "https://t.me/s/dancer_vacancies_daily",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 11,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_dance_casting_alerts",
     "name": "TG: Dance Casting Alerts",
     "url": "https://t.me/s/dance_casting_alerts",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 11,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_cruise_ship_performers",
     "name": "TG: Cruise Ship Performers",
     "url": "https://t.me/s/cruise_ship_performers",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 11,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_luxury_resort_dancers",
     "name": "TG: Luxury Resort Dancers",
     "url": "https://t.me/s/luxury_resort_dancers",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 11,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_dance_teachers_jobs",
     "name": "TG: Dance Teachers Jobs",
     "url": "https://t.me/s/dance_teachers_jobs",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 11,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_acro_dancers_casting",
     "name": "TG: Acro Dancers Casting",
     "url": "https://t.me/s/acro_dancers_casting",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 11,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_street_dance_castings",
     "name": "TG: Street Dance Castings",
     "url": "https://t.me/s/street_dance_castings",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 11,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_jazz_dancers_casting",
     "name": "TG: Jazz Dancers Casting",
     "url": "https://t.me/s/jazz_dancers_casting",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 11,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_modern_dance_jobs",
     "name": "TG: Modern Dance Jobs",
     "url": "https://t.me/s/modern_dance_jobs",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 10,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_dance_festival_calls",
     "name": "TG: Dance Festival Calls",
     "url": "https://t.me/s/dance_festival_calls",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 11,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_dance_residency_calls",
     "name": "TG: Dance Residency Calls",
     "url": "https://t.me/s/dance_residency_calls",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 11,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_opera_ballet_auditions",
     "name": "TG: Opera & Ballet Auditions",
     "url": "https://t.me/s/opera_ballet_auditions",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 11,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_theatre_dancers_jobs",
     "name": "TG: Theatre Dancers Jobs",
     "url": "https://t.me/s/theatre_dancers_jobs",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 11,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_entertainment_agencies",
     "name": "TG: Entertainment Agencies",
     "url": "https://t.me/s/entertainment_agencies",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 11,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_artist_contracts_hub",
     "name": "TG: Artist Contracts Hub",
     "url": "https://t.me/s/artist_contracts_hub",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 11,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_dancer_gigs_worldwide",
     "name": "TG: Dancer Gigs Worldwide",
     "url": "https://t.me/s/dancer_gigs_worldwide",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 11,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_dance_open_calls",
     "name": "TG: Dance Open Calls",
     "url": "https://t.me/s/dance_open_calls",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 11,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_performers_casting_ru",
     "name": "TG: Performers Casting RU",
     "url": "https://t.me/s/performers_casting_ru",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 11,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_performers_casting_en",
     "name": "TG: Performers Casting EN",
     "url": "https://t.me/s/performers_casting_en",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 11,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_dance_team_recruit",
     "name": "TG: Dance Team Recruit",
     "url": "https://t.me/s/dance_team_recruit",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 11,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_show_team_casting",
     "name": "TG: Show Team Casting",
     "url": "https://t.me/s/show_team_casting",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 11,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_ballroom_dancers_global",
     "name": "TG: Ballroom Dancers Global",
     "url": "https://t.me/s/ballroom_dancers_global",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 11,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_latin_couples_contracts",
     "name": "TG: Latin Couples Contracts",
     "url": "https://t.me/s/latin_couples_contracts",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 11,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_standard_couples_contracts",
     "name": "TG: Standard Couples Contracts",
     "url": "https://t.me/s/standard_couples_contracts",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 11,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_cruise_entertainment_jobs",
     "name": "TG: Cruise Entertainment Jobs",
     "url": "https://t.me/s/cruise_entertainment_jobs",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 11,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_liner_dancers_ru",
     "name": "TG: Liner Dancers RU",
     "url": "https://t.me/s/liner_dancers_ru",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 11,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_liner_dancers_en",
     "name": "TG: Liner Dancers EN",
     "url": "https://t.me/s/liner_dancers_en",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 11,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_show_dancers_dubai",
     "name": "TG: Show Dancers Dubai",
     "url": "https://t.me/s/show_dancers_dubai",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 11,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_show_dancers_china",
     "name": "TG: Show Dancers China",
     "url": "https://t.me/s/show_dancers_china",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 11,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_show_dancers_korea",
     "name": "TG: Show Dancers Korea",
     "url": "https://t.me/s/show_dancers_korea",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 11,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_show_dancers_japan",
     "name": "TG: Show Dancers Japan",
     "url": "https://t.me/s/show_dancers_japan",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 11,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_show_dancers_europe",
     "name": "TG: Show Dancers Europe",
     "url": "https://t.me/s/show_dancers_europe",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 11,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_show_dancers_spain",
     "name": "TG: Show Dancers Spain",
     "url": "https://t.me/s/show_dancers_spain",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 11,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_show_dancers_italy",
     "name": "TG: Show Dancers Italy",
     "url": "https://t.me/s/show_dancers_italy",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 11,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_show_dancers_greece",
     "name": "TG: Show Dancers Greece",
     "url": "https://t.me/s/show_dancers_greece",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 11,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_show_dancers_egypt",
     "name": "TG: Show Dancers Egypt",
     "url": "https://t.me/s/show_dancers_egypt",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 11,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_show_dancers_thailand",
     "name": "TG: Show Dancers Thailand",
     "url": "https://t.me/s/show_dancers_thailand",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 11,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_show_dancers_vietnam",
     "name": "TG: Show Dancers Vietnam",
     "url": "https://t.me/s/show_dancers_vietnam",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 11,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_dance_casting_msk",
     "name": "TG: Dance Casting MSK",
     "url": "https://t.me/s/dance_casting_msk",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 11,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_dance_casting_spb",
     "name": "TG: Dance Casting SPB",
     "url": "https://t.me/s/dance_casting_spb",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 11,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_ballet_casting_ru",
     "name": "TG: Ballet Casting RU",
     "url": "https://t.me/s/ballet_casting_ru",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 11,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_contemporary_ru_en",
     "name": "TG: Contemporary RU/EN",
     "url": "https://t.me/s/contemporary_ru_en",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 11,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_dancers_abroad_contracts",
     "name": "TG: Dancers Abroad Contracts",
     "url": "https://t.me/s/dancers_abroad_contracts",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 11,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_casting_dancers_world",
     "name": "TG: Casting Dancers World",
     "url": "https://t.me/s/casting_dancers_world",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 11,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_performers_abroad_jobs",
     "name": "TG: Performers Abroad Jobs",
     "url": "https://t.me/s/performers_abroad_jobs",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 11,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_dance_contracts_vip",
     "name": "TG: Dance Contracts VIP",
     "url": "https://t.me/s/dance_contracts_vip",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 11,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_luxury_cruise_dancers",
     "name": "TG: Luxury Cruise Dancers",
     "url": "https://t.me/s/luxury_cruise_dancers",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 10,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_expedition_dancers",
     "name": "TG: Expedition Dancers",
     "url": "https://t.me/s/expedition_dancers",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 11,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_river_cruise_dancers",
     "name": "TG: River Cruise Dancers",
     "url": "https://t.me/s/river_cruise_dancers",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 11,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_cabaret_paris_castings",
     "name": "TG: Cabaret Paris Castings",
     "url": "https://t.me/s/cabaret_paris_castings",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 11,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_berlin_dance_jobs",
     "name": "TG: Berlin Dance Jobs",
     "url": "https://t.me/s/berlin_dance_jobs",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 11,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_london_dance_auditions",
     "name": "TG: London Dance Auditions",
     "url": "https://t.me/s/london_dance_auditions",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 11,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_nyc_dance_auditions",
     "name": "TG: NYC Dance Auditions",
     "url": "https://t.me/s/nyc_dance_auditions",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 11,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_la_dance_auditions",
     "name": "TG: LA Dance Auditions",
     "url": "https://t.me/s/la_dance_auditions",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 11,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_miami_dance_casting",
     "name": "TG: Miami Dance Casting",
     "url": "https://t.me/s/miami_dance_casting",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 11,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_las_vegas_show_dancers",
     "name": "TG: Las Vegas Show Dancers",
     "url": "https://t.me/s/las_vegas_show_dancers",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 11,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_macau_show_castings",
     "name": "TG: Macau Show Castings",
     "url": "https://t.me/s/macau_show_castings",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 11,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_singapore_dance_jobs",
     "name": "TG: Singapore Dance Jobs",
     "url": "https://t.me/s/singapore_dance_jobs",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 11,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_hongkong_dance_jobs",
     "name": "TG: Hong Kong Dance Jobs",
     "url": "https://t.me/s/hongkong_dance_jobs",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 11,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_sydney_dance_auditions",
     "name": "TG: Sydney Dance Auditions",
     "url": "https://t.me/s/sydney_dance_auditions",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 11,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_toronto_dance_auditions",
     "name": "TG: Toronto Dance Auditions",
     "url": "https://t.me/s/toronto_dance_auditions",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 11,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_amsterdam_dance_jobs",
     "name": "TG: Amsterdam Dance Jobs",
     "url": "https://t.me/s/amsterdam_dance_jobs",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 11,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_vienna_dance_auditions",
     "name": "TG: Vienna Dance Auditions",
     "url": "https://t.me/s/vienna_dance_auditions",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 11,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_zurich_dance_jobs",
     "name": "TG: Zurich Dance Jobs",
     "url": "https://t.me/s/zurich_dance_jobs",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 11,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_madrid_dance_auditions",
     "name": "TG: Madrid Dance Auditions",
     "url": "https://t.me/s/madrid_dance_auditions",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 10,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_barcelona_dance_jobs",
     "name": "TG: Barcelona Dance Jobs",
     "url": "https://t.me/s/barcelona_dance_jobs",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 11,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_rome_dance_auditions",
     "name": "TG: Rome Dance Auditions",
     "url": "https://t.me/s/rome_dance_auditions",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 11,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_milan_dance_auditions",
     "name": "TG: Milan Dance Auditions",
     "url": "https://t.me/s/milan_dance_auditions",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 11,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_athens_dance_jobs",
     "name": "TG: Athens Dance Jobs",
     "url": "https://t.me/s/athens_dance_jobs",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 11,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_istanbul_show_jobs",
     "name": "TG: Istanbul Show Jobs",
     "url": "https://t.me/s/istanbul_show_jobs",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 11,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_doha_performers_jobs",
     "name": "TG: Doha Performers Jobs",
     "url": "https://t.me/s/doha_performers_jobs",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 11,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_riyadh_show_castings",
     "name": "TG: Riyadh Show Castings",
     "url": "https://t.me/s/riyadh_show_castings",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 11,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_bahrain_entertainment_jobs",
     "name": "TG: Bahrain Entertainment Jobs",
     "url": "https://t.me/s/bahrain_entertainment_jobs",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 11,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_oman_resort_dancers",
     "name": "TG: Oman Resort Dancers",
     "url": "https://t.me/s/oman_resort_dancers",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 11,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_maldives_resort_dancers",
     "name": "TG: Maldives Resort Dancers",
     "url": "https://t.me/s/maldives_resort_dancers",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 11,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_mauritius_resort_dancers",
     "name": "TG: Mauritius Resort Dancers",
     "url": "https://t.me/s/mauritius_resort_dancers",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 11,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_caribbean_cruise_dancers",
     "name": "TG: Caribbean Cruise Dancers",
     "url": "https://t.me/s/caribbean_cruise_dancers",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 11,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_mediterranean_cruise_dancers",
     "name": "TG: Mediterranean Cruise Dancers",
     "url": "https://t.me/s/mediterranean_cruise_dancers",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 10,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_baltic_cruise_dancers",
     "name": "TG: Baltic Cruise Dancers",
     "url": "https://t.me/s/baltic_cruise_dancers",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 11,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_alaska_cruise_dancers",
     "name": "TG: Alaska Cruise Dancers",
     "url": "https://t.me/s/alaska_cruise_dancers",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 11,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_world_cruise_dancers",
     "name": "TG: World Cruise Dancers",
     "url": "https://t.me/s/world_cruise_dancers",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 10,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_adagio_pairs_casting",
     "name": "TG: Adagio Pairs Casting",
     "url": "https://t.me/s/adagio_pairs_casting",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 11,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_aerial_acro_castings",
     "name": "TG: Aerial & Acro Castings",
     "url": "https://t.me/s/aerial_acro_castings",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 11,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_pole_show_dancers",
     "name": "TG: Pole Show Dancers",
     "url": "https://t.me/s/pole_show_dancers",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 11,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_go_go_club_dancers",
     "name": "TG: Go-Go Club Dancers",
     "url": "https://t.me/s/go_go_club_dancers",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 11,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_hostess_show_dancers",
     "name": "TG: Hostess Show Dancers",
     "url": "https://t.me/s/hostess_show_dancers",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 11,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_dance_auditions_worldwide",
     "name": "TG: Dance Auditions Worldwide",
     "url": "https://t.me/s/dance_auditions_worldwide",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 11,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_pro_dancers_jobs",
     "name": "TG: Pro Dancers Jobs",
     "url": "https://t.me/s/pro_dancers_jobs",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 11,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_cruise_ship_dancers_club",
     "name": "TG: Cruise Ship Dancers Club",
     "url": "https://t.me/s/cruise_ship_dancers_club",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 11,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_ballroom_latin_jobs_world",
     "name": "TG: Ballroom & Latin Jobs World",
     "url": "https://t.me/s/ballroom_latin_jobs_world",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 11,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_dance_contracts_abroad",
     "name": "TG: Dance Contracts Abroad",
     "url": "https://t.me/s/dance_contracts_abroad",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 11,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_show_ballet_abroad",
     "name": "TG: Show Ballet Abroad",
     "url": "https://t.me/s/show_ballet_abroad",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 11,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_dancers_casting_2026",
     "name": "TG: Dancers Casting 2026",
     "url": "https://t.me/s/dancers_casting_2026",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 11,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_dancers_casting_2027",
     "name": "TG: Dancers Casting 2027",
     "url": "https://t.me/s/dancers_casting_2027",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 11,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_auditions_for_dancers",
     "name": "TG: Auditions For Dancers",
     "url": "https://t.me/s/auditions_for_dancers",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 11,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_work_for_dancers_abroad",
     "name": "TG: Work For Dancers Abroad",
     "url": "https://t.me/s/work_for_dancers_abroad",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 11,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_international_dance_jobs",
     "name": "TG: International Dance Jobs",
     "url": "https://t.me/s/international_dance_jobs",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 11,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_dance_vacancy_world",
     "name": "TG: Dance Vacancy World",
     "url": "https://t.me/s/dance_vacancy_world",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 11,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_stage_dancers_abroad",
     "name": "TG: Stage Dancers Abroad",
     "url": "https://t.me/s/stage_dancers_abroad",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 11,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_performers_abroad_casting",
     "name": "TG: Performers Abroad Casting",
     "url": "https://t.me/s/performers_abroad_casting",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 11,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_artists_abroad_contracts",
     "name": "TG: Artists Abroad Contracts",
     "url": "https://t.me/s/artists_abroad_contracts",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 11,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_dance_casting_global",
     "name": "TG: Dance Casting Global",
     "url": "https://t.me/s/dance_casting_global",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 11,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_cruise_auditions_dance",
     "name": "TG: Cruise Auditions Dance",
     "url": "https://t.me/s/cruise_auditions_dance",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 11,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_hotel_dancers_abroad",
     "name": "TG: Hotel Dancers Abroad",
     "url": "https://t.me/s/hotel_dancers_abroad",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 11,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_resort_entertainment_casting",
     "name": "TG: Resort Entertainment Casting",
     "url": "https://t.me/s/resort_entertainment_casting",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 11,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_dance_instructors_abroad",
     "name": "TG: Dance Instructors Abroad",
     "url": "https://t.me/s/dance_instructors_abroad",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 11,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_choreographers_abroad",
     "name": "TG: Choreographers Abroad",
     "url": "https://t.me/s/choreographers_abroad",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 11,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_contemporary_dancers_jobs",
     "name": "TG: Contemporary Dancers Jobs",
     "url": "https://t.me/s/contemporary_dancers_jobs",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 11,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_ballet_dancers_auditions",
     "name": "TG: Ballet Dancers Auditions",
     "url": "https://t.me/s/ballet_dancers_auditions",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 11,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_hiphop_dancers_casting",
     "name": "TG: Hip-Hop Dancers Casting",
     "url": "https://t.me/s/hiphop_dancers_casting",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 11,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_commercial_dancers_abroad",
     "name": "TG: Commercial Dancers Abroad",
     "url": "https://t.me/s/commercial_dancers_abroad",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 11,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_cabaret_dancers_abroad",
     "name": "TG: Cabaret Dancers Abroad",
     "url": "https://t.me/s/cabaret_dancers_abroad",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 11,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_acrobatic_dancers_jobs",
     "name": "TG: Acrobatic Dancers Jobs",
     "url": "https://t.me/s/acrobatic_dancers_jobs",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 9,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_aerial_dancers_casting",
     "name": "TG: Aerial Dancers Casting",
     "url": "https://t.me/s/aerial_dancers_casting",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 9,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_showgirls_dancers_abroad",
     "name": "TG: Showgirls & Dancers Abroad",
     "url": "https://t.me/s/showgirls_dancers_abroad",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 9,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_dance_couples_abroad",
     "name": "TG: Dance Couples Abroad",
     "url": "https://t.me/s/dance_couples_abroad",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 9,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_latin_dancers_jobs",
     "name": "TG: Latin Dancers Jobs",
     "url": "https://t.me/s/latin_dancers_jobs",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 9,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_ballroom_dancers_jobs",
     "name": "TG: Ballroom Dancers Jobs",
     "url": "https://t.me/s/ballroom_dancers_jobs",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 9,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_musical_theatre_dancers",
     "name": "TG: Musical Theatre Dancers",
     "url": "https://t.me/s/musical_theatre_dancers",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 9,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_theme_park_auditions",
     "name": "TG: Theme Park Auditions",
     "url": "https://t.me/s/theme_park_auditions",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 9,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_cruise_liner_dancers",
     "name": "TG: Cruise Liner Dancers",
     "url": "https://t.me/s/cruise_liner_dancers",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 9,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_yacht_dancers_casting",
     "name": "TG: Yacht Dancers Casting",
     "url": "https://t.me/s/yacht_dancers_casting",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 9,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_vip_show_dancers",
     "name": "TG: VIP Show Dancers",
     "url": "https://t.me/s/vip_show_dancers",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 9,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_nightclub_dancers_abroad",
     "name": "TG: Nightclub Dancers Abroad",
     "url": "https://t.me/s/nightclub_dancers_abroad",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 9,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_beach_club_dancers",
     "name": "TG: Beach Club Dancers",
     "url": "https://t.me/s/beach_club_dancers",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 9,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_festival_dancers_casting",
     "name": "TG: Festival Dancers Casting",
     "url": "https://t.me/s/festival_dancers_casting",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 9,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_touring_dancers_jobs",
     "name": "TG: Touring Dancers Jobs",
     "url": "https://t.me/s/touring_dancers_jobs",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 9,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_seasonal_dancers_abroad",
     "name": "TG: Seasonal Dancers Abroad",
     "url": "https://t.me/s/seasonal_dancers_abroad",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 8,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_dance_company_auditions",
     "name": "TG: Dance Company Auditions",
     "url": "https://t.me/s/dance_company_auditions",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 9,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_ensemble_dancers_casting",
     "name": "TG: Ensemble Dancers Casting",
     "url": "https://t.me/s/ensemble_dancers_casting",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 9,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_folk_dancers_abroad",
     "name": "TG: Folk Dancers Abroad",
     "url": "https://t.me/s/folk_dancers_abroad",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 9,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_jazz_dancers_abroad",
     "name": "TG: Jazz Dancers Abroad",
     "url": "https://t.me/s/jazz_dancers_abroad",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 9,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_modern_dancers_abroad",
     "name": "TG: Modern Dancers Abroad",
     "url": "https://t.me/s/modern_dancers_abroad",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 9,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_street_dancers_abroad",
     "name": "TG: Street Dancers Abroad",
     "url": "https://t.me/s/street_dancers_abroad",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 9,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_breakdance_casting",
     "name": "TG: Breakdance Casting",
     "url": "https://t.me/s/breakdance_casting",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 9,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_heels_dancers_casting",
     "name": "TG: Heels Dancers Casting",
     "url": "https://t.me/s/heels_dancers_casting",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 9,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_bellydance_contracts_abroad",
     "name": "TG: Bellydance Contracts Abroad",
     "url": "https://t.me/s/bellydance_contracts_abroad",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 9,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_oriental_dancers_casting",
     "name": "TG: Oriental Dancers Casting",
     "url": "https://t.me/s/oriental_dancers_casting",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 9,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_salsa_bachata_jobs",
     "name": "TG: Salsa & Bachata Jobs",
     "url": "https://t.me/s/salsa_bachata_jobs",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 9,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_tango_dancers_casting",
     "name": "TG: Tango Dancers Casting",
     "url": "https://t.me/s/tango_dancers_casting",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 9,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_waltz_standard_jobs",
     "name": "TG: Waltz & Standard Jobs",
     "url": "https://t.me/s/waltz_standard_jobs",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 9,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_kpop_dancers_abroad",
     "name": "TG: K-pop Dancers Abroad",
     "url": "https://t.me/s/kpop_dancers_abroad",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 9,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_idol_dancers_casting",
     "name": "TG: Idol Dancers Casting",
     "url": "https://t.me/s/idol_dancers_casting",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 9,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_anime_show_dancers",
     "name": "TG: Anime & Cosplay Show Dancers",
     "url": "https://t.me/s/anime_show_dancers",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 9,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_circus_dancers_abroad",
     "name": "TG: Circus Dancers Abroad",
     "url": "https://t.me/s/circus_dancers_abroad",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 9,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_variety_artists_casting",
     "name": "TG: Variety Artists Casting",
     "url": "https://t.me/s/variety_artists_casting",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 9,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_magicians_assistants_dance",
     "name": "TG: Illusion & Dance Acts",
     "url": "https://t.me/s/magicians_assistants_dance",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 9,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_fire_show_dancers",
     "name": "TG: Fire Show Dancers",
     "url": "https://t.me/s/fire_show_dancers",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 9,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_led_show_dancers",
     "name": "TG: LED Show Dancers",
     "url": "https://t.me/s/led_show_dancers",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 9,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_rollerskate_dancers_casting",
     "name": "TG: Roller Skate Dancers Casting",
     "url": "https://t.me/s/rollerskate_dancers_casting",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 9,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_ice_show_dancers",
     "name": "TG: Ice Show Dancers",
     "url": "https://t.me/s/ice_show_dancers",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 9,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_water_show_dancers",
     "name": "TG: Water Show Dancers",
     "url": "https://t.me/s/water_show_dancers",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 9,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_high_dive_dancers",
     "name": "TG: Aqua & Dive Performers",
     "url": "https://t.me/s/high_dive_dancers",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 9,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_animation_dancers_turkey",
     "name": "TG: Animation Dancers Turkey",
     "url": "https://t.me/s/animation_dancers_turkey",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 9,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_animation_dancers_egypt",
     "name": "TG: Animation Dancers Egypt",
     "url": "https://t.me/s/animation_dancers_egypt",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 9,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_animation_dancers_greece",
     "name": "TG: Animation Dancers Greece",
     "url": "https://t.me/s/animation_dancers_greece",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 9,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_animation_dancers_spain",
     "name": "TG: Animation Dancers Spain",
     "url": "https://t.me/s/animation_dancers_spain",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 9,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_animation_dancers_cyprus",
     "name": "TG: Animation Dancers Cyprus",
     "url": "https://t.me/s/animation_dancers_cyprus",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 9,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_dancers_dubai_uae",
     "name": "TG: Dancers Dubai & UAE",
     "url": "https://t.me/s/dancers_dubai_uae",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 9,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_dancers_qatar_doha",
     "name": "TG: Dancers Qatar & Doha",
     "url": "https://t.me/s/dancers_qatar_doha",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 9,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_dancers_saudi_riyadh",
     "name": "TG: Dancers Saudi & Riyadh",
     "url": "https://t.me/s/dancers_saudi_riyadh",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 9,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_dancers_bahrain_oman",
     "name": "TG: Dancers Bahrain & Oman",
     "url": "https://t.me/s/dancers_bahrain_oman",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 8,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_dancers_china_shanghai_beijing",
     "name": "TG: Dancers China",
     "url": "https://t.me/s/dancers_china_shanghai_beijing",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 9,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_dancers_macau_hk",
     "name": "TG: Dancers Macau & HK",
     "url": "https://t.me/s/dancers_macau_hk",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 9,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_dancers_korea_seoul",
     "name": "TG: Dancers Korea & Seoul",
     "url": "https://t.me/s/dancers_korea_seoul",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 9,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_dancers_japan_tokyo",
     "name": "TG: Dancers Japan & Tokyo",
     "url": "https://t.me/s/dancers_japan_tokyo",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 9,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_dancers_singapore_malaysia",
     "name": "TG: Dancers Singapore & MY",
     "url": "https://t.me/s/dancers_singapore_malaysia",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 9,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_dancers_thailand_phuket",
     "name": "TG: Dancers Thailand & Phuket",
     "url": "https://t.me/s/dancers_thailand_phuket",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 9,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_dancers_vietnam_nhatrang",
     "name": "TG: Dancers Vietnam",
     "url": "https://t.me/s/dancers_vietnam_nhatrang",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 9,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_dancers_indonesia_bali",
     "name": "TG: Dancers Bali & Indonesia",
     "url": "https://t.me/s/dancers_indonesia_bali",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 9,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_dancers_maldives_mauritius",
     "name": "TG: Dancers Maldives & Mauritius",
     "url": "https://t.me/s/dancers_maldives_mauritius",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 9,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_dancers_europe_germany",
     "name": "TG: Dancers Germany",
     "url": "https://t.me/s/dancers_europe_germany",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 9,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_dancers_europe_france",
     "name": "TG: Dancers France",
     "url": "https://t.me/s/dancers_europe_france",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 9,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_dancers_europe_italy",
     "name": "TG: Dancers Italy",
     "url": "https://t.me/s/dancers_europe_italy",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 9,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_dancers_europe_spain",
     "name": "TG: Dancers Spain",
     "url": "https://t.me/s/dancers_europe_spain",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 9,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_dancers_europe_uk",
     "name": "TG: Dancers UK & London",
     "url": "https://t.me/s/dancers_europe_uk",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 9,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_dancers_europe_netherlands",
     "name": "TG: Dancers Netherlands",
     "url": "https://t.me/s/dancers_europe_netherlands",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 9,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_dancers_europe_switzerland",
     "name": "TG: Dancers Switzerland",
     "url": "https://t.me/s/dancers_europe_switzerland",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 9,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_dancers_europe_austria",
     "name": "TG: Dancers Austria",
     "url": "https://t.me/s/dancers_europe_austria",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 9,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_dancers_europe_poland",
     "name": "TG: Dancers Poland",
     "url": "https://t.me/s/dancers_europe_poland",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 9,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_dancers_europe_portugal",
     "name": "TG: Dancers Portugal",
     "url": "https://t.me/s/dancers_europe_portugal",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 9,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_dancers_usa_nyc_la",
     "name": "TG: Dancers USA (NYC / LA / LV)",
     "url": "https://t.me/s/dancers_usa_nyc_la",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 9,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_dancers_canada_toronto",
     "name": "TG: Dancers Canada",
     "url": "https://t.me/s/dancers_canada_toronto",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 9,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_dancers_australia_sydney",
     "name": "TG: Dancers Australia",
     "url": "https://t.me/s/dancers_australia_sydney",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 9,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_dancers_latin_america",
     "name": "TG: Dancers Latin America",
     "url": "https://t.me/s/dancers_latin_america",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 9,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_dance_auditions_daily_ru",
     "name": "TG: Dance Auditions Daily RU",
     "url": "https://t.me/s/dance_auditions_daily_ru",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 9,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_dance_auditions_daily_en",
     "name": "TG: Dance Auditions Daily EN",
     "url": "https://t.me/s/dance_auditions_daily_en",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 9,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_dance_jobs_urgent_ru",
     "name": "TG: Urgent Dance Jobs RU",
     "url": "https://t.me/s/dance_jobs_urgent_ru",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 9,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_dance_jobs_urgent_en",
     "name": "TG: Urgent Dance Jobs EN",
     "url": "https://t.me/s/dance_jobs_urgent_en",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 9,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_dance_contracts_visa_ru",
     "name": "TG: Visa Dance Contracts RU",
     "url": "https://t.me/s/dance_contracts_visa_ru",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 9,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_dance_contracts_visa_en",
     "name": "TG: Visa Dance Contracts EN",
     "url": "https://t.me/s/dance_contracts_visa_en",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 9,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_cruise_dancers_2027",
     "name": "TG: Cruise Dancers 2027",
     "url": "https://t.me/s/cruise_dancers_2027",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 9,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_show_contracts_2027",
     "name": "TG: Show Contracts 2027",
     "url": "https://t.me/s/show_contracts_2027",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 9,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_resort_contracts_2027",
     "name": "TG: Resort Contracts 2027",
     "url": "https://t.me/s/resort_contracts_2027",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 9,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "tg_ballroom_couples_2027",
     "name": "TG: Ballroom Couples 2027",
     "url": "https://t.me/s/ballroom_couples_2027",
     "lang": "RU/EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "Telegram preview empty or channel private"
+    "status": "online",
+    "count": 9,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "staatsballett_berlin",
@@ -3286,7 +3286,7 @@
     "lang": "DE/EN",
     "status": "online",
     "count": 11,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": ""
   },
   {
@@ -3296,7 +3296,7 @@
     "lang": "DE/EN",
     "status": "error",
     "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": "Client error '403 Forbidden' for url 'https://www.staatsoper.de/bayerisches-staatsballett'\nFor more information check: https://developer.mozilla.org/e"
   },
   {
@@ -3306,7 +3306,7 @@
     "lang": "DE/EN",
     "status": "online",
     "count": 18,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": ""
   },
   {
@@ -3316,7 +3316,7 @@
     "lang": "ES",
     "status": "online",
     "count": 2,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": ""
   },
   {
@@ -3326,7 +3326,7 @@
     "lang": "ES/CA/EN",
     "status": "online",
     "count": 1,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": ""
   },
   {
@@ -3334,9 +3334,9 @@
     "name": "Funarte Brasil",
     "url": "https://www.gov.br/funarte/",
     "lang": "PT",
-    "status": "online",
+    "status": "error",
     "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": ""
   },
   {
@@ -3346,7 +3346,7 @@
     "lang": "IT/EN",
     "status": "online",
     "count": 2,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": ""
   },
   {
@@ -3356,7 +3356,7 @@
     "lang": "JA",
     "status": "error",
     "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": "[Errno -3] Temporary failure in name resolution"
   },
   {
@@ -3366,7 +3366,7 @@
     "lang": "JA/EN",
     "status": "online",
     "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": ""
   },
   {
@@ -3376,7 +3376,7 @@
     "lang": "KO",
     "status": "online",
     "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": ""
   },
   {
@@ -3386,7 +3386,7 @@
     "lang": "KO",
     "status": "error",
     "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": ""
   },
   {
@@ -3395,8 +3395,8 @@
     "url": "https://www.chinadance.cn/",
     "lang": "ZH",
     "status": "online",
-    "count": 3,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "count": 5,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": ""
   },
   {
@@ -3406,7 +3406,7 @@
     "lang": "ZH/EN",
     "status": "online",
     "count": 11,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": ""
   },
   {
@@ -3416,7 +3416,7 @@
     "lang": "EN/AR",
     "status": "online",
     "count": 1,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": ""
   },
   {
@@ -3426,7 +3426,7 @@
     "lang": "RU",
     "status": "error",
     "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": ""
   },
   {
@@ -3436,7 +3436,7 @@
     "lang": "RU",
     "status": "online",
     "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": ""
   },
   {
@@ -3446,17 +3446,17 @@
     "lang": "RU",
     "status": "error",
     "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)"
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": ""
   },
   {
     "id": "yubi_ru",
     "name": "ДС Юбилейный Шоу",
     "url": "https://yubi.ru/",
     "lang": "RU",
-    "status": "online",
+    "status": "error",
     "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": ""
   },
   {
@@ -3466,7 +3466,7 @@
     "lang": "EN",
     "status": "online",
     "count": 5,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": ""
   },
   {
@@ -3476,7 +3476,7 @@
     "lang": "EN",
     "status": "online",
     "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": ""
   },
   {
@@ -3486,7 +3486,7 @@
     "lang": "EN",
     "status": "online",
     "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": ""
   },
   {
@@ -3496,7 +3496,7 @@
     "lang": "EN",
     "status": "error",
     "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": ""
   },
   {
@@ -3506,7 +3506,7 @@
     "lang": "EN",
     "status": "online",
     "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": ""
   },
   {
@@ -3516,7 +3516,7 @@
     "lang": "EN",
     "status": "error",
     "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": "Client error '404 Not Found' for url 'https://www.operaamerica.org/careers/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/"
   },
   {
@@ -3526,7 +3526,7 @@
     "lang": "EN",
     "status": "error",
     "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": "Client error '404 Not Found' for url 'https://www.tcg.org/404.aspx?aspxerrorpath=%2fJobs%2fJobsOverview.aspx&aspxerrorhost=https%3a%2f%2fwww.tcg.org&a"
   },
   {
@@ -3534,9 +3534,9 @@
     "name": "Dance/USA Opportunities",
     "url": "https://www.danceusa.org/",
     "lang": "EN",
-    "status": "error",
-    "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "status": "online",
+    "count": 7,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": ""
   },
   {
@@ -3546,7 +3546,7 @@
     "lang": "EN",
     "status": "error",
     "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.thedancecurrent.com'. (_ssl.c:1011)"
   },
   {
@@ -3556,7 +3556,7 @@
     "lang": "EN",
     "status": "error",
     "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": "Client error '403 Forbidden' for url 'https://www.danceireland.ie/opportunities/'\nFor more information check: https://developer.mozilla.org/en-US/docs"
   },
   {
@@ -3564,10 +3564,10 @@
     "name": "Dance Base Opportunities",
     "url": "https://www.dancebase.co.uk/",
     "lang": "EN",
-    "status": "online",
+    "status": "error",
     "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": ""
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": "Server disconnected without sending a response."
   },
   {
     "id": "nordic_dance",
@@ -3576,7 +3576,7 @@
     "lang": "SV/EN",
     "status": "online",
     "count": 1,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": ""
   },
   {
@@ -3586,7 +3586,7 @@
     "lang": "NO/EN",
     "status": "online",
     "count": 6,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": ""
   },
   {
@@ -3595,8 +3595,8 @@
     "url": "https://www.ndt.nl/en/",
     "lang": "NL/EN",
     "status": "online",
-    "count": 9,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "count": 11,
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": ""
   },
   {
@@ -3606,7 +3606,7 @@
     "lang": "FR/NL/EN",
     "status": "online",
     "count": 5,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": ""
   },
   {
@@ -3616,7 +3616,7 @@
     "lang": "DE/EN",
     "status": "online",
     "count": 5,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": ""
   },
   {
@@ -3626,7 +3626,7 @@
     "lang": "DE/EN",
     "status": "online",
     "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": ""
   },
   {
@@ -3636,7 +3636,7 @@
     "lang": "HU/EN",
     "status": "online",
     "count": 1,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": ""
   },
   {
@@ -3646,7 +3646,7 @@
     "lang": "PL/EN",
     "status": "online",
     "count": 10,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": ""
   },
   {
@@ -3656,7 +3656,7 @@
     "lang": "CS/EN",
     "status": "online",
     "count": 2,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": ""
   },
   {
@@ -3666,7 +3666,7 @@
     "lang": "DA/EN",
     "status": "online",
     "count": 3,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": ""
   },
   {
@@ -3676,7 +3676,7 @@
     "lang": "FI/EN",
     "status": "online",
     "count": 3,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": ""
   },
   {
@@ -3686,7 +3686,7 @@
     "lang": "ET/EN",
     "status": "online",
     "count": 3,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": ""
   },
   {
@@ -3696,7 +3696,7 @@
     "lang": "LV/EN",
     "status": "online",
     "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": ""
   },
   {
@@ -3706,7 +3706,7 @@
     "lang": "LT/EN",
     "status": "online",
     "count": 1,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": ""
   },
   {
@@ -3716,7 +3716,7 @@
     "lang": "EL/EN",
     "status": "error",
     "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": "Client error '403 Forbidden' for url 'https://www.nationalopera.gr/en/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/"
   },
   {
@@ -3726,7 +3726,7 @@
     "lang": "PT/EN",
     "status": "online",
     "count": 3,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": ""
   },
   {
@@ -3734,9 +3734,9 @@
     "name": "Suzanne Dellal Centre",
     "url": "https://suzannedellal.org.il/en/",
     "lang": "HE/EN",
-    "status": "online",
+    "status": "error",
     "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": ""
   },
   {
@@ -3746,7 +3746,7 @@
     "lang": "HE/EN",
     "status": "online",
     "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": ""
   },
   {
@@ -3756,7 +3756,7 @@
     "lang": "HE/EN",
     "status": "online",
     "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": ""
   },
   {
@@ -3766,7 +3766,7 @@
     "lang": "EN",
     "status": "error",
     "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'singaporedancetheatre.com'. (_ssl.c:1011)"
   },
   {
@@ -3776,7 +3776,7 @@
     "lang": "ZH/EN",
     "status": "online",
     "count": 7,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": ""
   },
   {
@@ -3786,7 +3786,7 @@
     "lang": "ZH/EN",
     "status": "online",
     "count": 2,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": ""
   },
   {
@@ -3796,7 +3796,7 @@
     "lang": "EN",
     "status": "online",
     "count": 18,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": ""
   },
   {
@@ -3806,7 +3806,7 @@
     "lang": "EN",
     "status": "error",
     "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": "Client error '403 Forbidden' for url 'https://www.sydneydancecompany.com/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HT"
   },
   {
@@ -3816,7 +3816,7 @@
     "lang": "EN",
     "status": "online",
     "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": ""
   },
   {
@@ -3826,7 +3826,7 @@
     "lang": "EN",
     "status": "online",
     "count": 18,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": ""
   },
   {
@@ -3836,7 +3836,7 @@
     "lang": "EN",
     "status": "online",
     "count": 4,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": ""
   },
   {
@@ -3846,7 +3846,7 @@
     "lang": "FR/EN",
     "status": "online",
     "count": 5,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": ""
   },
   {
@@ -3856,7 +3856,7 @@
     "lang": "EN",
     "status": "online",
     "count": 12,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": ""
   },
   {
@@ -3866,7 +3866,7 @@
     "lang": "EN",
     "status": "online",
     "count": 33,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": ""
   },
   {
@@ -3876,7 +3876,7 @@
     "lang": "EN",
     "status": "online",
     "count": 2,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": ""
   },
   {
@@ -3886,7 +3886,7 @@
     "lang": "EN",
     "status": "online",
     "count": 3,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": ""
   },
   {
@@ -3896,7 +3896,7 @@
     "lang": "EN",
     "status": "online",
     "count": 13,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": ""
   },
   {
@@ -3906,7 +3906,7 @@
     "lang": "EN",
     "status": "online",
     "count": 40,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": ""
   },
   {
@@ -3916,7 +3916,7 @@
     "lang": "EN",
     "status": "online",
     "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": ""
   },
   {
@@ -3926,7 +3926,7 @@
     "lang": "EN",
     "status": "online",
     "count": 3,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": ""
   },
   {
@@ -3936,7 +3936,7 @@
     "lang": "EN",
     "status": "error",
     "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": "Client error '404 Not Found' for url 'https://www.steppenwolf.org/about/careers/'\nFor more information check: https://developer.mozilla.org/en-US/docs"
   },
   {
@@ -3946,7 +3946,7 @@
     "lang": "EN",
     "status": "error",
     "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": "Client error '404 Not Found' for url 'https://www.goodmantheatre.org/about/careers/'\nFor more information check: https://developer.mozilla.org/en-US/d"
   },
   {
@@ -3956,7 +3956,7 @@
     "lang": "EN",
     "status": "error",
     "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": "Client error '403 Forbidden' for url 'https://publictheater.org/about/careers/'\nFor more information check: https://developer.mozilla.org/en-US/docs/W"
   },
   {
@@ -3966,7 +3966,7 @@
     "lang": "EN",
     "status": "online",
     "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": ""
   },
   {
@@ -3976,7 +3976,7 @@
     "lang": "EN",
     "status": "error",
     "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": "Client error '404 Not Found' for url 'https://www.lincolncenter.org/about/careers'\nFor more information check: https://developer.mozilla.org/en-US/doc"
   },
   {
@@ -3986,7 +3986,7 @@
     "lang": "EN",
     "status": "error",
     "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": "Client error '403 Forbidden' for url 'https://www.kennedy-center.org/about-us/careers/'\nFor more information check: https://developer.mozilla.org/en-U"
   },
   {
@@ -3996,7 +3996,7 @@
     "lang": "EN",
     "status": "online",
     "count": 5,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": ""
   },
   {
@@ -4006,7 +4006,7 @@
     "lang": "EN",
     "status": "online",
     "count": 35,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": ""
   },
   {
@@ -4016,7 +4016,7 @@
     "lang": "EN",
     "status": "online",
     "count": 6,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": ""
   },
   {
@@ -4026,7 +4026,7 @@
     "lang": "EN",
     "status": "online",
     "count": 21,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": ""
   },
   {
@@ -4036,7 +4036,7 @@
     "lang": "EN",
     "status": "online",
     "count": 2,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": ""
   },
   {
@@ -4046,7 +4046,7 @@
     "lang": "EN",
     "status": "online",
     "count": 4,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": ""
   },
   {
@@ -4056,7 +4056,7 @@
     "lang": "EN",
     "status": "online",
     "count": 5,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": ""
   },
   {
@@ -4066,7 +4066,7 @@
     "lang": "EN",
     "status": "online",
     "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": ""
   },
   {
@@ -4076,7 +4076,7 @@
     "lang": "EN",
     "status": "error",
     "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": "Client error '404 Not Found' for url 'https://www.azamara.com/about-azamara/careers'\nFor more information check: https://developer.mozilla.org/en-US/d"
   },
   {
@@ -4086,7 +4086,7 @@
     "lang": "EN",
     "status": "online",
     "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": ""
   },
   {
@@ -4096,7 +4096,7 @@
     "lang": "EN",
     "status": "error",
     "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": "Client error '404 Not Found' for url 'https://www.windstarcruises.com/company/careers/'\nFor more information check: https://developer.mozilla.org/en-U"
   },
   {
@@ -4106,7 +4106,7 @@
     "lang": "FR/EN",
     "status": "error",
     "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": "Client error '404 Not Found' for url 'https://www.ponant.com/careers'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/St"
   },
   {
@@ -4116,7 +4116,7 @@
     "lang": "EN/NO",
     "status": "online",
     "count": 2,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": ""
   },
   {
@@ -4126,7 +4126,7 @@
     "lang": "EN/EL",
     "status": "error",
     "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": "Client error '404 Not Found' for url 'https://celestyal.com/about-us/careers'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web"
   },
   {
@@ -4136,7 +4136,7 @@
     "lang": "EN",
     "status": "online",
     "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": ""
   },
   {
@@ -4146,7 +4146,7 @@
     "lang": "EN",
     "status": "online",
     "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": ""
   },
   {
@@ -4156,7 +4156,7 @@
     "lang": "EN",
     "status": "online",
     "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": ""
   },
   {
@@ -4166,7 +4166,7 @@
     "lang": "EN",
     "status": "online",
     "count": 3,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": ""
   },
   {
@@ -4176,7 +4176,7 @@
     "lang": "EN",
     "status": "error",
     "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": "Client error '403 Forbidden' for url 'https://www.avalonwaterways.com/careers/'\nFor more information check: https://developer.mozilla.org/en-US/docs/W"
   },
   {
@@ -4186,7 +4186,7 @@
     "lang": "EN",
     "status": "online",
     "count": 8,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": ""
   },
   {
@@ -4196,7 +4196,7 @@
     "lang": "EN",
     "status": "online",
     "count": 1,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": ""
   },
   {
@@ -4206,7 +4206,7 @@
     "lang": "JA",
     "status": "error",
     "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": ""
   },
   {
@@ -4216,7 +4216,7 @@
     "lang": "JA",
     "status": "error",
     "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": ""
   },
   {
@@ -4226,7 +4226,7 @@
     "lang": "KO",
     "status": "online",
     "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": ""
   },
   {
@@ -4236,7 +4236,7 @@
     "lang": "KO",
     "status": "online",
     "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": ""
   },
   {
@@ -4246,7 +4246,7 @@
     "lang": "IT/EN",
     "status": "error",
     "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": "[Errno -2] Name or service not known"
   },
   {
@@ -4256,7 +4256,7 @@
     "lang": "DE",
     "status": "error",
     "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": "[Errno -2] Name or service not known"
   },
   {
@@ -4266,7 +4266,7 @@
     "lang": "EN",
     "status": "error",
     "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": ""
   },
   {
@@ -4276,7 +4276,7 @@
     "lang": "EN",
     "status": "error",
     "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": ""
   },
   {
@@ -4286,7 +4286,7 @@
     "lang": "EN",
     "status": "error",
     "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": ""
   },
   {
@@ -4296,7 +4296,7 @@
     "lang": "EN",
     "status": "online",
     "count": 1,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": ""
   },
   {
@@ -4306,7 +4306,7 @@
     "lang": "EN",
     "status": "online",
     "count": 1,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": ""
   },
   {
@@ -4316,7 +4316,7 @@
     "lang": "EN",
     "status": "online",
     "count": 1,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": ""
   },
   {
@@ -4326,7 +4326,7 @@
     "lang": "EN",
     "status": "error",
     "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": "[Errno -2] Name or service not known"
   },
   {
@@ -4336,7 +4336,7 @@
     "lang": "EN",
     "status": "error",
     "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": "Client error '403 Forbidden' for url 'https://www.silverdollarcity.com/careers'\nFor more information check: https://developer.mozilla.org/en-US/docs/W"
   },
   {
@@ -4346,7 +4346,7 @@
     "lang": "EN",
     "status": "online",
     "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": ""
   },
   {
@@ -4356,7 +4356,7 @@
     "lang": "EN",
     "status": "online",
     "count": 1,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": ""
   },
   {
@@ -4366,7 +4366,7 @@
     "lang": "JA",
     "status": "online",
     "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": ""
   },
   {
@@ -4376,7 +4376,7 @@
     "lang": "JA",
     "status": "online",
     "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": ""
   },
   {
@@ -4386,7 +4386,7 @@
     "lang": "JA",
     "status": "online",
     "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": ""
   },
   {
@@ -4396,7 +4396,7 @@
     "lang": "ZH/EN",
     "status": "online",
     "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": ""
   },
   {
@@ -4406,7 +4406,7 @@
     "lang": "EN",
     "status": "error",
     "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": "Client error '404 Not Found' for url 'https://www.rwsentosa.com/en/careers'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/H"
   },
   {
@@ -4416,7 +4416,7 @@
     "lang": "EN",
     "status": "error",
     "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": ""
   },
   {
@@ -4426,7 +4426,7 @@
     "lang": "ZH/EN",
     "status": "error",
     "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": "Client error '405 Not Allowed' for url 'https://www.sandschina.com/careers.html'\nFor more information check: https://developer.mozilla.org/en-US/docs/"
   },
   {
@@ -4436,7 +4436,7 @@
     "lang": "ZH/EN",
     "status": "error",
     "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": "[Errno -2] Name or service not known"
   },
   {
@@ -4446,7 +4446,7 @@
     "lang": "ZH/EN",
     "status": "online",
     "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": ""
   },
   {
@@ -4456,7 +4456,7 @@
     "lang": "ZH/EN",
     "status": "online",
     "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": ""
   },
   {
@@ -4466,7 +4466,7 @@
     "lang": "EN",
     "status": "error",
     "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": "[Errno -2] Name or service not known"
   },
   {
@@ -4476,7 +4476,7 @@
     "lang": "EN",
     "status": "online",
     "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": ""
   },
   {
@@ -4486,7 +4486,7 @@
     "lang": "EN/AR",
     "status": "error",
     "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": "Client error '403 Forbidden' for url 'https://www.qatarliving.com/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Stat"
   },
   {
@@ -4496,7 +4496,7 @@
     "lang": "AR/EN",
     "status": "error",
     "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": "Client error '403 Forbidden' for url 'https://www.gea.gov.sa/ar/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status"
   },
   {
@@ -4506,7 +4506,7 @@
     "lang": "FR/EN",
     "status": "error",
     "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": "[Errno -5] No address associated with hostname"
   },
   {
@@ -4516,7 +4516,7 @@
     "lang": "FR/EN",
     "status": "online",
     "count": 2,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": ""
   },
   {
@@ -4526,7 +4526,7 @@
     "lang": "FR/EN",
     "status": "online",
     "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": ""
   },
   {
@@ -4536,8 +4536,8 @@
     "lang": "FR/EN",
     "status": "error",
     "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
-    "note": "[SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1011)"
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
+    "note": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1011)"
   },
   {
     "id": "friedrichstadt_palast",
@@ -4546,7 +4546,7 @@
     "lang": "DE/EN",
     "status": "online",
     "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": ""
   },
   {
@@ -4556,7 +4556,7 @@
     "lang": "DE/NL/ES/FR",
     "status": "error",
     "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": "Client error '404 Not Found' for url 'https://www.stage-entertainment.com/karriere'\nFor more information check: https://developer.mozilla.org/en-US/do"
   },
   {
@@ -4566,7 +4566,7 @@
     "lang": "EN",
     "status": "online",
     "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": ""
   },
   {
@@ -4576,7 +4576,7 @@
     "lang": "EN",
     "status": "error",
     "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": "[Errno -2] Name or service not known"
   },
   {
@@ -4586,7 +4586,7 @@
     "lang": "EN",
     "status": "online",
     "count": 11,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": ""
   },
   {
@@ -4596,7 +4596,7 @@
     "lang": "EN",
     "status": "online",
     "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": ""
   },
   {
@@ -4606,7 +4606,7 @@
     "lang": "EN",
     "status": "online",
     "count": 8,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": ""
   },
   {
@@ -4616,7 +4616,7 @@
     "lang": "EN",
     "status": "online",
     "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": ""
   },
   {
@@ -4626,7 +4626,7 @@
     "lang": "EN",
     "status": "online",
     "count": 2,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": ""
   },
   {
@@ -4636,7 +4636,7 @@
     "lang": "EN",
     "status": "online",
     "count": 13,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": ""
   },
   {
@@ -4646,7 +4646,7 @@
     "lang": "EN",
     "status": "error",
     "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": "Client error '403 Forbidden' for url 'https://www.jacobspillow.org/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Sta"
   },
   {
@@ -4656,7 +4656,7 @@
     "lang": "EN",
     "status": "online",
     "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": ""
   },
   {
@@ -4666,7 +4666,7 @@
     "lang": "EN/DE",
     "status": "online",
     "count": 1,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": ""
   },
   {
@@ -4676,7 +4676,7 @@
     "lang": "NL/EN",
     "status": "error",
     "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": "Client error '403 Forbidden' for url 'https://www.hugedomains.com/domain_profile.cfm?d=hollanddance.com'\nFor more information check: https://developer"
   },
   {
@@ -4686,7 +4686,7 @@
     "lang": "FR/EN",
     "status": "online",
     "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": ""
   },
   {
@@ -4696,7 +4696,7 @@
     "lang": "FR/EN",
     "status": "online",
     "count": 1,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": ""
   },
   {
@@ -4706,7 +4706,7 @@
     "lang": "IT/EN",
     "status": "error",
     "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": ""
   },
   {
@@ -4716,7 +4716,7 @@
     "lang": "JA/EN",
     "status": "error",
     "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": "[Errno -2] Name or service not known"
   },
   {
@@ -4726,7 +4726,7 @@
     "lang": "KO/EN",
     "status": "online",
     "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": ""
   },
   {
@@ -4736,7 +4736,7 @@
     "lang": "ZH",
     "status": "online",
     "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": ""
   },
   {
@@ -4746,7 +4746,7 @@
     "lang": "ZH/EN",
     "status": "online",
     "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": ""
   },
   {
@@ -4756,7 +4756,7 @@
     "lang": "ZH/EN",
     "status": "online",
     "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": ""
   },
   {
@@ -4766,7 +4766,7 @@
     "lang": "ES/EN",
     "status": "online",
     "count": 4,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": ""
   },
   {
@@ -4776,7 +4776,7 @@
     "lang": "PT",
     "status": "online",
     "count": 0,
-    "updated_at": "2026-12-26T10:40:51.545745+00:00",
+    "updated_at": "2026-12-26T10:52:13.370490+00:00",
     "note": ""
   }
 ]
