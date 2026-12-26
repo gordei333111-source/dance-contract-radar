@@ -250,10 +250,12 @@
   },
   "nederlands_dans_theater": {
     "name": "Nederlands Dans Theater",
-    "website": "https://www.ndt.nl/en/support/dansmee/",
+    "website": "https://www.ndt.nl/en/visit/26-27/out-of-the-stillness/",
     "positive_reviews": [],
     "negative_reviews": [],
-    "reviews_status": "— (источники не найдены)",
+    "pos_count": 0,
+    "neg_count": 0,
+    "reviews_status": "No public web reviews found",
     "red_flags": []
   },
   "live_feed_slot__141": {
@@ -276,10 +278,12 @@
   },
   "rosas___p_a_r_t_s": {
     "name": "Rosas / P.A.R.T.S.",
-    "website": "https://www.rosas.be/en/news/1174-winter-holiday-workshop-for-teens-dance-performance-and-visual-arts-ages-12-15-16-19",
+    "website": "https://www.rosas.be/en/news/1173-guided-tours-at-our-renewed-home-base-164vanvolxem",
     "positive_reviews": [],
     "negative_reviews": [],
-    "reviews_status": "— (источники не найдены)",
+    "pos_count": 0,
+    "neg_count": 0,
+    "reviews_status": "No public web reviews found",
     "red_flags": []
   },
   "live_feed_slot__144": {
@@ -344,18 +348,22 @@
   },
   "staatsballett_berlin": {
     "name": "Staatsballett Berlin",
-    "website": "https://www.staatsballett-berlin.de/spielplan.html",
+    "website": "https://www.staatsballett-berlin.de/unterstuetzen/post-dance-support.html",
     "positive_reviews": [],
     "negative_reviews": [],
-    "reviews_status": "— (источники не найдены)",
+    "pos_count": 0,
+    "neg_count": 0,
+    "reviews_status": "No public web reviews found",
     "red_flags": []
   },
   "wiener_staatsballett": {
     "name": "Wiener Staatsballett",
-    "website": "https://www.wiener-staatsballett.at/",
+    "website": "https://www.wiener-staatsballett.at/en/",
     "positive_reviews": [],
     "negative_reviews": [],
-    "reviews_status": "— (источники не найдены)",
+    "pos_count": 0,
+    "neg_count": 0,
+    "reviews_status": "No public web reviews found",
     "red_flags": []
   },
   "danza_es_inaem": {
@@ -373,23 +381,29 @@
     "website": "https://www.teatroreal.es/",
     "positive_reviews": [],
     "negative_reviews": [],
-    "reviews_status": "— (источники не найдены)",
+    "pos_count": 0,
+    "neg_count": 0,
+    "reviews_status": "No public web reviews found",
     "red_flags": []
   },
   "teatro_alla_scala": {
     "name": "Teatro alla Scala",
-    "website": "https://www.teatroallascala.org/it/il-teatro/fondazione-teatro-alla-scala.html",
+    "website": "https://www.teatroallascala.org/en/the-theater/fondazione-teatro-alla-scala.html",
     "positive_reviews": [],
     "negative_reviews": [],
-    "reviews_status": "— (источники не найдены)",
+    "pos_count": 0,
+    "neg_count": 0,
+    "reviews_status": "No public web reviews found",
     "red_flags": []
   },
   "china_dance": {
     "name": "China Dance",
-    "website": "https://www.chinadance.cn/portal.php",
+    "website": "https://www.chinadance.cn/",
     "positive_reviews": [],
     "negative_reviews": [],
-    "reviews_status": "— (источники не найдены)",
+    "pos_count": 0,
+    "neg_count": 0,
+    "reviews_status": "No public web reviews found",
     "red_flags": []
   },
   "hkapa_performing_arts": {
@@ -518,7 +532,7 @@
   },
   "dancing_opportunities__rss": {
     "name": "Dancing Opportunities (RSS)",
-    "website": "https://dancingopportunities.com/audition-notice-salzburg-festival-2027/",
+    "website": "https://dancingopportunities.com/audition-notice-18-70-years-old-performers/",
     "positive_reviews": [],
     "negative_reviews": [],
     "pos_count": 0,
@@ -923,6 +937,36 @@
   "the_stage_jobs___dance": {
     "name": "The Stage Jobs — Dance",
     "website": "https://www.thestage.co.uk/jobs/dance/",
+    "positive_reviews": [],
+    "negative_reviews": [],
+    "pos_count": 0,
+    "neg_count": 0,
+    "reviews_status": "No public web reviews found",
+    "red_flags": []
+  },
+  "suzanne_dellal_centre": {
+    "name": "Suzanne Dellal Centre",
+    "website": "https://suzannedellal.org.il/en/project/international-exposure/",
+    "positive_reviews": [],
+    "negative_reviews": [],
+    "pos_count": 0,
+    "neg_count": 0,
+    "reviews_status": "No public web reviews found",
+    "red_flags": []
+  },
+  "bayerisches_staatsballett": {
+    "name": "Bayerisches Staatsballett",
+    "website": "https://www.staatsoper.de/bayerisches-staatsballett/ensemble/vorsprechen",
+    "positive_reviews": [],
+    "negative_reviews": [],
+    "pos_count": 0,
+    "neg_count": 0,
+    "reviews_status": "No public web reviews found",
+    "red_flags": []
+  },
+  "new_national_theatre_tokyo": {
+    "name": "New National Theatre Tokyo",
+    "website": "https://www.nntt.jac.go.jp/english/ballet/the-national-ballet-of-japan/dancers/",
     "positive_reviews": [],
     "negative_reviews": [],
     "pos_count": 0,
