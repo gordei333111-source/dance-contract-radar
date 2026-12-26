@@ -39,7 +39,7 @@
     .btn-gold { background: var(--gold-grad); color: #0A0A0B; border: none; }
     .btn-live.on { background: #163322; border-color: var(--ok); color: var(--ok); }
 
-    .container { max-width: 1440px; margin: 0 auto; padding: 12px 16px 84px; }
+    .container { max-width: 1440px; margin: 0 auto; padding: 12px 16px 88px; }
     .presets { display: flex; gap: 8px; overflow-x: auto; padding-bottom: 8px; margin-bottom: 10px; }
     .preset-chip { white-space: nowrap; flex-shrink: 0; }
     .preset-chip.active { background: var(--gold-grad); color: #0A0A0B; border: none; }
@@ -53,12 +53,28 @@
 
     .filters-panel {
       background: var(--surface); border: 1px solid var(--border); border-radius: 14px;
-      padding: 12px; margin-bottom: 14px; display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 10px;
+      padding: 12px; margin-bottom: 10px; display: grid; grid-template-columns: repeat(auto-fill, minmax(185px, 1fr)); gap: 10px;
     }
     .field { display: flex; flex-direction: column; gap: 4px; font-size: 0.75rem; color: var(--muted); }
     .field input[type="range"] { padding: 0; min-height: 32px; accent-color: var(--gold); }
+    .multi-genres {
+      display: flex; flex-wrap: wrap; gap: 5px; max-height: 76px; overflow-y: auto;
+      background: var(--surface-2); border: 1px solid var(--border); border-radius: 10px; padding: 6px;
+    }
+    .genre-pill {
+      display: inline-flex; align-items: center; gap: 4px; font-size: 0.74rem; color: var(--text);
+      padding: 2px 7px; border-radius: 8px; background: rgba(255,255,255,0.04); cursor: pointer;
+    }
+    .genre-pill input { min-height: auto; width: auto; margin: 0; padding: 0; }
 
-    .kpi-strip { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; margin-bottom: 14px; }
+    .active-filters-bar { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 12px; align-items: center; }
+    .active-chip {
+      display: inline-flex; align-items: center; gap: 6px; font-size: 0.75rem;
+      background: rgba(229,193,88,0.14); border: 1px solid var(--border); color: var(--gold);
+      border-radius: 999px; padding: 4px 10px; cursor: pointer;
+    }
+
+    .kpi-strip { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; margin-bottom: 12px; }
     .kpi-box { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 10px 12px; }
     .kpi-label { font-size: 0.72rem; color: var(--muted); }
     .kpi-num { font-size: 1.08rem; font-weight: 800; color: var(--gold); margin-top: 2px; }
@@ -128,17 +144,17 @@
     <div>
       <h1 class="brand-title">DANCE CONTRACT RADAR</h1>
       <div class="meta-bar">
-        <span id="t-freshness">Загрузка...</span>
-        <span id="t-new-count" class="badge">Новых: 0</span>
-        <span id="t-live-status" class="badge">Auto 5s: OFF</span>
+        <span id="t-freshness"></span>
+        <span id="t-new-count" class="badge"></span>
+        <span id="t-live-status" class="badge"></span>
         <span id="t-offline-pill" class="badge" style="display:none">OFFLINE</span>
       </div>
     </div>
     <div class="meta-bar">
       <button class="btn-live" id="btn-auto5">Auto 5s</button>
       <button id="btn-lang">EN / RU</button>
-      <button id="btn-reload">Обновить JSON</button>
-      <button id="btn-profile">Профиль %</button>
+      <button id="btn-reload"></button>
+      <button id="btn-profile"></button>
       <button id="btn-export-csv">CSV</button>
       <button id="btn-export-json">JSON</button>
     </div>
@@ -149,77 +165,35 @@
 
     <div class="nav-strip" id="nav-strip">
       <div class="nav-group">
-        <button class="nav-btn active" data-view="contracts" id="nav-contracts">Контракты</button>
-        <button class="nav-btn" data-view="tracker" id="nav-tracker">Трекер заявок</button>
-        <button class="nav-btn" data-view="health" id="nav-health">Источники</button>
+        <button class="nav-btn active" data-view="contracts" id="nav-contracts"></button>
+        <button class="nav-btn" data-view="tracker" id="nav-tracker"></button>
+        <button class="nav-btn" data-view="health" id="nav-health"></button>
       </div>
       <div class="nav-group">
-        <button id="btn-toggle-filters">Фильтры</button>
-        <button id="btn-reset-filters">Сбросить</button>
-        <button id="btn-save-preset">+ Пресет</button>
-        <a href="#top" style="text-decoration:none;border:1px solid var(--border);background:var(--surface-2);color:var(--text);border-radius:10px;padding:8px 10px;font-size:0.82rem;">↑ Вверх</a>
+        <button id="btn-toggle-filters"></button>
+        <button id="btn-reset-filters"></button>
+        <button id="btn-save-preset"></button>
+        <a href="#top" id="btn-up" style="text-decoration:none;border:1px solid var(--border);background:var(--surface-2);color:var(--text);border-radius:10px;padding:8px 10px;font-size:0.82rem;"></a>
       </div>
     </div>
 
     <section class="filters-panel open" id="filters-panel">
-      <div class="field"><label>Поиск</label><input id="f-search" type="search" placeholder="круиз, latin, Berlin..." /></div>
-      <div class="field"><label>Жанр</label>
-        <select id="f-genre">
-          <option value="">Все жанры</option>
-          <option value="ballroom">Бальные / Ballroom</option><option value="latin">Латина / Latin</option>
-          <option value="standard">Стандарт / Standard</option><option value="classical">Классика / Classical</option>
-          <option value="neoclassical">Неоклассика</option><option value="contemporary">Контемп / Contemporary</option>
-          <option value="modern">Модерн / Modern</option><option value="jazz">Джаз / Jazz</option>
-          <option value="hiphop">Хип-хоп / Hip-Hop</option><option value="musical">Мюзикл / Musical</option>
-          <option value="show">Шоу / Show</option><option value="acro">Акро / Acro</option>
-          <option value="kpop">K-pop</option><option value="folk">Народные / Folk</option>
-        </select>
-      </div>
-      <div class="field"><label>Регион</label>
-        <select id="f-region">
-          <option value="">Все регионы</option><option value="cruise_global">Круизы / Worldwide</option>
-          <option value="europe">Европа / Europe</option><option value="north_america">Северная Америка</option>
-          <option value="asia">Азия / Asia</option><option value="middle_east">Ближний Восток</option>
-          <option value="latin_america">Латинская Америка</option><option value="other">Другое</option>
-        </select>
-      </div>
-      <div class="field"><label>Мин. Value/мес: <span id="v-minpay">0</span></label><input id="f-minpay" type="range" min="0" max="10000" step="100" value="0" /></div>
-      <div class="field"><label>Тип контракта</label>
-        <select id="f-type">
-          <option value="">Любой тип</option><option value="cruise">Круиз / Cruise</option>
-          <option value="park">Парк / Park</option><option value="tour">Тур / Tour</option>
-          <option value="show">Шоу / Show</option><option value="season">Сезон / Season</option>
-          <option value="gig">Разовый / Gig</option><option value="other">Другое</option>
-        </select>
-      </div>
-      <div class="field"><label>Пара (Couple)</label>
-        <select id="f-couple"><option value="">Не важно</option><option value="true">Да (Couple)</option><option value="false">Соло / Нет</option></select>
-      </div>
-      <div class="field"><label>Виза спонсируется</label>
-        <select id="f-visa"><option value="">Не важно</option><option value="true">Да</option></select>
-      </div>
-      <div class="field"><label>Жильё</label>
-        <select id="f-housing"><option value="">Не важно</option><option value="true">Да</option></select>
-      </div>
-      <div class="field"><label>Перелёт</label>
-        <select id="f-flights"><option value="">Не важно</option><option value="true">Да</option></select>
-      </div>
-      <div class="field"><label>Дедлайн до (дней)</label>
-        <select id="f-deadline"><option value="">Любой</option><option value="7">7 дней</option><option value="14">14 дней</option><option value="30">30 дней</option></select>
-      </div>
-      <div class="field"><label>Источник</label><input id="f-source" type="text" placeholder="Prime Line, TG:, Audition..." /></div>
-      <div class="field"><label>Антискам / Негатив</label>
-        <select id="f-neg"><option value="">Все</option><option value="no_caution">Без Caution</option><option value="only_verified">Только Verified</option></select>
-      </div>
-      <div class="field"><label>Сортировка</label>
-        <select id="f-sort">
-          <option value="score">Total Value Score (USD/мес)</option>
-          <option value="pay">Базовый гонорар USD/мес</option>
-          <option value="deadline">Ближайший дедлайн</option>
-        </select>
-      </div>
+      <div class="field"><label id="lbl-search"></label><input id="f-search" type="search" /></div>
+      <div class="field"><label id="lbl-source"></label><select id="f-source"></select></div>
+      <div class="field"><label id="lbl-genres"></label><div class="multi-genres" id="f-genres-multi"></div></div>
+      <div class="field"><label id="lbl-region"></label><select id="f-region" onchange="rebuildRegionSelect()"></select></div>
+      <div class="field"><label><span id="lbl-minpay"></span>: <span id="v-minpay">0</span></label><input id="f-minpay" type="range" min="0" max="10000" step="100" value="0" /></div>
+      <div class="field"><label id="lbl-type"></label><select id="f-type"></select></div>
+      <div class="field"><label id="lbl-couple"></label><select id="f-couple"></select></div>
+      <div class="field"><label id="lbl-visa"></label><select id="f-visa"></select></div>
+      <div class="field"><label id="lbl-housing"></label><select id="f-housing"></select></div>
+      <div class="field"><label id="lbl-flights"></label><select id="f-flights"></select></div>
+      <div class="field"><label id="lbl-deadline"></label><select id="f-deadline"></select></div>
+      <div class="field"><label id="lbl-neg"></label><select id="f-neg"></select></div>
+      <div class="field"><label id="lbl-sort"></label><select id="f-sort"></select></div>
     </section>
 
+    <div class="active-filters-bar" id="active-filters-bar"></div>
     <div class="kpi-strip" id="kpi-strip"></div>
     <div class="summary-line" id="contracts-summary"></div>
     <section id="view-contracts" class="grid"></section>
@@ -227,46 +201,137 @@
     <section id="view-health" style="display:none"></section>
   </main>
 
-  <nav class="mobile-bottom-nav" aria-label="Навигация">
-    <button onclick="switchView('contracts')">Контракты</button>
-    <button onclick="toggleFiltersMobile()">Фильтры</button>
-    <button onclick="toggleAuto5()">Auto 5s</button>
-    <button onclick="switchView('tracker')">Трекер</button>
-  </nav>
+  <nav class="mobile-bottom-nav" id="mob-nav" aria-label="Navigation"></nav>
 
   <div class="undo-bar" id="undo-bar">
-    <span id="undo-text">Действие выполнено</span>
+    <span id="undo-text"></span>
     <button class="btn-gold" id="btn-undo">Undo</button>
   </div>
 
   <div class="modal-backdrop" id="profile-modal">
     <div class="modal">
-      <h3>Локальный профиль артиста</h3>
-      <label class="field">Жанры: <input id="p-genres" placeholder="latin, standard, ballroom" /></label>
-      <label class="field">Рост (см): <input id="p-height" type="number" placeholder="170" /></label>
-      <label class="field">Возраст: <input id="p-age" type="number" placeholder="24" /></label>
-      <label class="field">Паспорта: <input id="p-passports" placeholder="RU, EU, UA" /></label>
+      <h3 id="pm-title"></h3>
+      <label class="field"><span id="pm-genres-lbl"></span><input id="p-genres" placeholder="latin, standard, ballroom" /></label>
+      <label class="field"><span id="pm-height-lbl"></span><input id="p-height" type="number" placeholder="170" /></label>
+      <label class="field"><span id="pm-age-lbl"></span><input id="p-age" type="number" placeholder="24" /></label>
+      <label class="field"><span id="pm-pass-lbl"></span><input id="p-passports" placeholder="RU, EU, UA" /></label>
       <div style="display:flex;gap:8px;justify-content:flex-end">
-        <button id="p-close">Закрыть</button><button class="btn-gold" id="p-save">Сохранить</button>
+        <button id="p-close"></button><button class="btn-gold" id="p-save"></button>
       </div>
     </div>
   </div>
 
   <script>
+    const I18N = {
+      ru: {
+        docTitle: "Dance Contract Radar — PWA",
+        loading: "Загрузка...", updatedAgo: (h) => `данные обновлены ${h} ч назад`, noData: "нет данных",
+        newSinceVisit: (n) => `Новых с прошлого визита: ${n}`,
+        reload: "Обновить JSON", profile: "Профиль %",
+        contracts: "Контракты", tracker: "Трекер заявок", sourcesTab: (n) => `Источники (${n})`,
+        filtersBtn: "Фильтры", resetAll: "Сбросить всё", savePreset: "+ Пресет", upBtn: "↑ Вверх",
+        searchLbl: "Поиск", searchPh: "круиз, latin, Berlin...",
+        sourceLbl: "Источник (предложений в скобках)", allSources: (n) => `Все источники (${n})`,
+        genresLbl: "Жанры (можно выбрать несколько)", regionLbl: "Регион",
+        regions: [["", "Все регионы"], ["cruise_global", "Круизы / Worldwide"], ["europe", "Европа"], ["north_america", "Северная Америка"], ["asia", "Азия"], ["middle_east", "Ближний Восток"], ["latin_america", "Латинская Америка"], ["other", "Другое"]],
+        minPayLbl: "Мин. Value/мес", typeLbl: "Тип контракта",
+        types: [["", "Любой тип"], ["cruise", "Круиз"], ["park", "Парк"], ["tour", "Тур"], ["show", "Шоу"], ["season", "Сезон"], ["gig", "Разовый"], ["other", "Другое"]],
+        coupleLbl: "Пара (Couple)", coupleOpts: [["", "Не важно"], ["true", "Да (Couple)"], ["false", "Соло / Нет"]],
+        visaLbl: "Виза спонсируется", housingLbl: "Жильё", flightsLbl: "Перелёт",
+        anyYes: [["", "Не важно"], ["true", "Да"]],
+        deadlineLbl: "Дедлайн до (дней)", deadlineOpts: [["", "Любой"], ["7", "7 дней"], ["14", "14 дней"], ["30", "30 дней"]],
+        negLbl: "Антискам / Негатив", negOpts: [["", "Все"], ["no_caution", "Без Caution"], ["only_verified", "Только Verified"]],
+        sortLbl: "Сортировка", sortOpts: [["score", "Total Value Score (USD/мес)"], ["pay", "Базовый гонорар USD/мес"], ["deadline", "Ближайший дедлайн"]],
+        activeFilters: (n) => `Активные фильтры (${n}):`,
+        kpiTotal: "Всего контрактов", kpiPay: "Со ставкой / оплатой", kpiCouple: "Для пар (Couple)", kpiLive: "Живых источников",
+        shownSummary: (a, b) => `Показано: <b>${a}</b> из <b>${b}</b>`, showHidden: (n) => `Показать скрытые (${n})`,
+        emptyContracts: "Нет контрактов по текущим фильтрам. Нажмите «Все контракты» или «Сбросить всё».",
+        genresCard: "Жанры", locCard: "Локация / Регион", basePayCard: "Базовая ставка", notSpecified: "Не указана",
+        condCard: "Условия", housingShort: "Жильё", visaShort: "Виза", flightsShort: "Перелёт",
+        tvsLabel: "Total Value Score", dossierTitle: "Досье работодателя", noReviews: "— (источники не найдены)",
+        posReviews: "Положительные", negReviews: "Отрицательные",
+        trackerSelect: "Трекер статуса...", hideBtn: "Скрыть", statusUpdated: "Статус обновлён", hiddenMsg: "Скрыто",
+        trackerEmpty: "В трекере пока нет записей.",
+        thSource: "Источник", thLang: "Яз.", thStatus: "Статус", thOffers: "Предложений", thUpdated: "Обновлено", thLink: "Ссылка", findings: "находок", hoursShort: "ч",
+        mobContracts: "Контракты", mobFilters: "Фильтры", mobTracker: "Трекер",
+        pmTitle: "Локальный профиль артиста", pmGenres: "Жанры:", pmHeight: "Рост (см):", pmAge: "Возраст:", pmPass: "Паспорта:", pmClose: "Закрыть", pmSave: "Сохранить",
+        presetPrompt: "Название своего пресета:",
+        presets: {
+          all_contracts: "Все контракты", ballroom_couple: "Бальная пара — Latin + Standard, couple=true",
+          classical: "Классика", neoclassical: "Неоклассика", contemporary: "Контемп", modern: "Модерн",
+          jazz: "Джаз", hiphop: "Хип-хоп/стрит", ballroom: "Бальные", musical: "Мюзикл/шоу",
+          acro: "Акро", kpop: "K-pop", folk: "Народные"
+        },
+        genreNames: {
+          ballroom: "Бальные", latin: "Латина", standard: "Стандарт", classical: "Классика",
+          neoclassical: "Неоклассика", contemporary: "Контемп", modern: "Модерн", jazz: "Джаз",
+          hiphop: "Хип-хоп/стрит", musical: "Мюзикл", show: "Шоу", acro: "Акро", kpop: "K-pop", folk: "Народные"
+        },
+        statuses: { saved: "Сохранено", applied: "Отправлено", audition: "Прослушивание", offer: "Оффер", rejected: "Отказ" }
+      },
+      en: {
+        docTitle: "Dance Contract Radar — PWA",
+        loading: "Loading...", updatedAgo: (h) => `updated ${h}h ago`, noData: "no data",
+        newSinceVisit: (n) => `New since last visit: ${n}`,
+        reload: "Reload JSON", profile: "Profile %",
+        contracts: "Contracts", tracker: "Tracker", sourcesTab: (n) => `Sources (${n})`,
+        filtersBtn: "Filters", resetAll: "Reset all", savePreset: "+ Preset", upBtn: "↑ Top",
+        searchLbl: "Search", searchPh: "cruise, latin, Berlin...",
+        sourceLbl: "Source (offers count in brackets)", allSources: (n) => `All sources (${n})`,
+        genresLbl: "Genres (multi-select)", regionLbl: "Region",
+        regions: [["", "All regions"], ["cruise_global", "Cruises / Worldwide"], ["europe", "Europe"], ["north_america", "North America"], ["asia", "Asia"], ["middle_east", "Middle East"], ["latin_america", "Latin America"], ["other", "Other"]],
+        minPayLbl: "Min. Value/mo", typeLbl: "Contract type",
+        types: [["", "Any type"], ["cruise", "Cruise"], ["park", "Theme Park"], ["tour", "Tour"], ["show", "Show"], ["season", "Season"], ["gig", "Gig"], ["other", "Other"]],
+        coupleLbl: "Couple", coupleOpts: [["", "Any"], ["true", "Yes (Couple)"], ["false", "Solo / No"]],
+        visaLbl: "Visa sponsored", housingLbl: "Housing", flightsLbl: "Flights",
+        anyYes: [["", "Any"], ["true", "Yes"]],
+        deadlineLbl: "Deadline within (days)", deadlineOpts: [["", "Any"], ["7", "7 days"], ["14", "14 days"], ["30", "30 days"]],
+        negLbl: "Anti-scam / Flags", negOpts: [["", "All"], ["no_caution", "No Caution"], ["only_verified", "Verified only"]],
+        sortLbl: "Sort by", sortOpts: [["score", "Total Value Score (USD/mo)"], ["pay", "Base pay USD/mo"], ["deadline", "Nearest deadline"]],
+        activeFilters: (n) => `Active filters (${n}):`,
+        kpiTotal: "Total contracts", kpiPay: "With salary / pay", kpiCouple: "Couples", kpiLive: "Online sources",
+        shownSummary: (a, b) => `Showing: <b>${a}</b> of <b>${b}</b>`, showHidden: (n) => `Show hidden (${n})`,
+        emptyContracts: "No contracts match current filters. Click 'All contracts' or 'Reset all'.",
+        genresCard: "Genres", locCard: "Location / Region", basePayCard: "Base pay", notSpecified: "Not specified",
+        condCard: "Benefits", housingShort: "Housing", visaShort: "Visa", flightsShort: "Flights",
+        tvsLabel: "Total Value Score", dossierTitle: "Employer dossier", noReviews: "— (no sources found)",
+        posReviews: "Positive", negReviews: "Negative",
+        trackerSelect: "Tracker status...", hideBtn: "Hide", statusUpdated: "Status updated", hiddenMsg: "Hidden",
+        trackerEmpty: "No tracked contracts yet.",
+        thSource: "Source", thLang: "Lang", thStatus: "Status", thOffers: "Offers", thUpdated: "Updated", thLink: "Link", findings: "found", hoursShort: "h",
+        mobContracts: "Contracts", mobFilters: "Filters", mobTracker: "Tracker",
+        pmTitle: "Local Performer Profile", pmGenres: "Genres:", pmHeight: "Height (cm):", pmAge: "Age:", pmPass: "Passports:", pmClose: "Close", pmSave: "Save",
+        presetPrompt: "Custom preset name:",
+        presets: {
+          all_contracts: "All contracts", ballroom_couple: "Ballroom Couple — Latin + Standard, couple=true",
+          classical: "Classical", neoclassical: "Neoclassical", contemporary: "Contemporary", modern: "Modern",
+          jazz: "Jazz", hiphop: "Hip-hop / Street", ballroom: "Ballroom", musical: "Musical / Show",
+          acro: "Acro / Circus", kpop: "K-pop", folk: "Folk"
+        },
+        genreNames: {
+          ballroom: "Ballroom", latin: "Latin", standard: "Standard", classical: "Ballet",
+          neoclassical: "Neoclassical", contemporary: "Contemporary", modern: "Modern", jazz: "Jazz",
+          hiphop: "Hip-hop/Street", musical: "Musical", show: "Show", acro: "Acro", kpop: "K-pop", folk: "Folk"
+        },
+        statuses: { saved: "Saved", applied: "Applied", audition: "Audition", offer: "Offer", rejected: "Rejected" }
+      }
+    };
+
+    const GENRES_LIST = Object.keys(I18N.ru.genreNames);
     const BUILTIN_PRESETS = [
-      { id: "all_contracts", name: "Все контракты", filters: { genre: "", couple: "" } },
-      { id: "ballroom_couple", name: "Бальная пара — Latin + Standard, couple=true", filters: { genre: "latin", couple: "true" } },
-      { id: "classical", name: "Классика", filters: { genre: "classical", couple: "" } },
-      { id: "neoclassical", name: "Неоклассика", filters: { genre: "neoclassical", couple: "" } },
-      { id: "contemporary", name: "Контемп", filters: { genre: "contemporary", couple: "" } },
-      { id: "modern", name: "Модерн", filters: { genre: "modern", couple: "" } },
-      { id: "jazz", name: "Джаз", filters: { genre: "jazz", couple: "" } },
-      { id: "hiphop", name: "Хип-хоп/стрит", filters: { genre: "hiphop", couple: "" } },
-      { id: "ballroom", name: "Бальные", filters: { genre: "ballroom", couple: "" } },
-      { id: "musical", name: "Мюзикл/шоу", filters: { genre: "musical", couple: "" } },
-      { id: "acro", name: "Акро", filters: { genre: "acro", couple: "" } },
-      { id: "kpop", name: "K-pop", filters: { genre: "kpop", couple: "" } },
-      { id: "folk", name: "Народные", filters: { genre: "folk", couple: "" } },
+      { id: "all_contracts", genres: [], couple: "" },
+      { id: "ballroom_couple", genres: ["latin", "standard", "ballroom"], couple: "true" },
+      { id: "classical", genres: ["classical"], couple: "" },
+      { id: "neoclassical", genres: ["neoclassical"], couple: "" },
+      { id: "contemporary", genres: ["contemporary"], couple: "" },
+      { id: "modern", genres: ["modern"], couple: "" },
+      { id: "jazz", genres: ["jazz"], couple: "" },
+      { id: "hiphop", genres: ["hiphop"], couple: "" },
+      { id: "ballroom", genres: ["ballroom"], couple: "" },
+      { id: "musical", genres: ["musical", "show"], couple: "" },
+      { id: "acro", genres: ["acro"], couple: "" },
+      { id: "kpop", genres: ["kpop"], couple: "" },
+      { id: "folk", genres: ["folk"], couple: "" },
     ];
     const SYNONYMS = {
       ballroom: ["ballroom", "бальн", "standard", "latin"], latin: ["latin", "латин", "salsa", "bachata", "cha"],
@@ -275,8 +340,6 @@
       hiphop: ["hiphop", "hip-hop", "хип-хоп", "street", "стрит"],
     };
     const STATUSES = ["saved", "applied", "audition", "offer", "rejected"];
-    const STATUS_RU = { saved: "Сохранено", applied: "Отправлено", audition: "Прослушивание", offer: "Оффер", rejected: "Отказ" };
-    const STATUS_EN = { saved: "Saved", applied: "Applied", audition: "Audition", offer: "Offer", rejected: "Rejected" };
 
     let state = {
       lang: localStorage.getItem("dcr_lang") || "ru", contracts: [], employers: {}, health: [], meta: {},
@@ -285,8 +348,11 @@
       customPresets: JSON.parse(localStorage.getItem("dcr_presets") || "[]"),
       profile: JSON.parse(localStorage.getItem("dcr_profile") || "{}"),
       seenIds: new Set(JSON.parse(localStorage.getItem("dcr_seen_ids") || "[]")),
+      selectedGenres: new Set(),
       activePreset: "all_contracts", lastAction: null, auto5Timer: null, auto5On: false,
     };
+
+    const L = () => I18N[state.lang] || I18N.ru;
 
     const saveLocal = () => {
       localStorage.setItem("dcr_lang", state.lang);
@@ -295,6 +361,108 @@
       localStorage.setItem("dcr_presets", JSON.stringify(state.customPresets));
       localStorage.setItem("dcr_profile", JSON.stringify(state.profile));
       localStorage.setItem("dcr_seen_ids", JSON.stringify([...state.seenIds]));
+    };
+
+    const fillSelect = (id, pairs) => {
+      const el = document.getElementById(id);
+      const prev = el.value;
+      el.innerHTML = pairs.map(([v, txt]) => `<option value="${v}">${txt}</option>`).join("");
+      if ([...el.options].some(o => o.value === prev)) el.value = prev;
+    };
+
+    const applyStaticTranslations = () => {
+      const d = L();
+      document.documentElement.lang = state.lang;
+      document.title = d.docTitle;
+      document.getElementById("btn-reload").textContent = d.reload;
+      document.getElementById("btn-profile").textContent = d.profile;
+      document.getElementById("nav-contracts").textContent = d.contracts;
+      document.getElementById("nav-tracker").textContent = d.tracker;
+      document.getElementById("btn-toggle-filters").textContent = d.filtersBtn;
+      document.getElementById("btn-reset-filters").textContent = d.resetAll;
+      document.getElementById("btn-save-preset").textContent = d.savePreset;
+      document.getElementById("btn-up").textContent = d.upBtn;
+
+      document.getElementById("lbl-search").textContent = d.searchLbl;
+      document.getElementById("f-search").placeholder = d.searchPh;
+      document.getElementById("lbl-source").textContent = d.sourceLbl;
+      document.getElementById("lbl-genres").textContent = d.genresLbl;
+      document.getElementById("lbl-region").textContent = d.regionLbl;
+      document.getElementById("lbl-minpay").textContent = d.minPayLbl;
+      document.getElementById("lbl-type").textContent = d.typeLbl;
+      document.getElementById("lbl-couple").textContent = d.coupleLbl;
+      document.getElementById("lbl-visa").textContent = d.visaLbl;
+      document.getElementById("lbl-housing").textContent = d.housingLbl;
+      document.getElementById("lbl-flights").textContent = d.flightsLbl;
+      document.getElementById("lbl-deadline").textContent = d.deadlineLbl;
+      document.getElementById("lbl-neg").textContent = d.negLbl;
+      document.getElementById("lbl-sort").textContent = d.sortLbl;
+
+      fillSelect("f-region", d.regions);
+      fillSelect("f-type", d.types);
+      fillSelect("f-couple", d.coupleOpts);
+      fillSelect("f-visa", d.anyYes);
+      fillSelect("f-housing", d.anyYes);
+      fillSelect("f-flights", d.anyYes);
+      fillSelect("f-deadline", d.deadlineOpts);
+      fillSelect("f-neg", d.negOpts);
+      fillSelect("f-sort", d.sortOpts);
+
+      document.getElementById("pm-title").textContent = d.pmTitle;
+      document.getElementById("pm-genres-lbl").textContent = d.pmGenres;
+      document.getElementById("pm-height-lbl").textContent = d.pmHeight;
+      document.getElementById("pm-age-lbl").textContent = d.pmAge;
+      document.getElementById("pm-pass-lbl").textContent = d.pmPass;
+      document.getElementById("p-close").textContent = d.pmClose;
+      document.getElementById("p-save").textContent = d.pmSave;
+
+      document.getElementById("mob-nav").innerHTML = `
+        <button onclick="switchView('contracts')">${d.mobContracts}</button>
+        <button onclick="toggleFiltersMobile()">${d.mobFilters}</button>
+        <button onclick="toggleAuto5()">Auto 5s</button>
+        <button onclick="switchView('tracker')">${d.mobTracker}</button>`;
+    };
+
+    const initGenreCheckboxes = () => {
+      const gNames = L().genreNames;
+      const box = document.getElementById("f-genres-multi");
+      box.innerHTML = GENRES_LIST.map(val => `
+        <label class="genre-pill">
+          <input type="checkbox" value="${val}" ${state.selectedGenres.has(val) ? "checked" : ""} onchange="toggleGenre('${val}', this.checked)" />
+          <span>${gNames[val] || val}</span>
+        </label>`).join("");
+    };
+
+    window.toggleGenre = (g, checked) => {
+      if (checked) state.selectedGenres.add(g); else state.selectedGenres.delete(g);
+      renderAll();
+    };
+
+    const getSourceOfferCounts = () => {
+      const counts = new Map();
+      for (const c of state.contracts) {
+        if (state.hidden.includes(c.id)) continue;
+        for (const s of (c.sources || [])) {
+          const key = s.name || s.url;
+          if (key) counts.set(key, (counts.get(key) || 0) + 1);
+        }
+      }
+      for (const h of state.health) {
+        if (!counts.has(h.name)) counts.set(h.name, h.count || 0);
+      }
+      return counts;
+    };
+
+    const rebuildSourceSelect = () => {
+      const d = L();
+      const sel = document.getElementById("f-source");
+      const prev = sel.value;
+      const counts = getSourceOfferCounts();
+      const sorted = [...counts.entries()].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]));
+      const totalOffers = state.contracts.filter(c => !state.hidden.includes(c.id)).length;
+      sel.innerHTML = `<option value="">${d.allSources(totalOffers)}</option>` + sorted.map(([name, cnt]) =>
+        `<option value="${name.replace(/"/g, "&quot;")}" ${prev === name ? "selected" : ""}>${name} (${cnt})</option>`
+      ).join("");
     };
 
     window.switchView = (v) => {
@@ -315,13 +483,10 @@
       const btn = document.getElementById("btn-auto5");
       const badge = document.getElementById("t-live-status");
       if (state.auto5On) {
-        btn.classList.add("on");
-        badge.textContent = "Auto 5s: ON";
-        loadData();
-        state.auto5Timer = setInterval(loadData, 5000);
+        btn.classList.add("on"); badge.textContent = "Auto 5s: ON";
+        loadData(); state.auto5Timer = setInterval(loadData, 5000);
       } else {
-        btn.classList.remove("on");
-        badge.textContent = "Auto 5s: OFF";
+        btn.classList.remove("on"); badge.textContent = "Auto 5s: OFF";
         if (state.auto5Timer) { clearInterval(state.auto5Timer); state.auto5Timer = null; }
       }
     };
@@ -351,22 +516,39 @@
     };
 
     const resetAllFilters = () => {
-      ["f-search", "f-genre", "f-region", "f-type", "f-couple", "f-visa", "f-housing", "f-flights", "f-deadline", "f-source", "f-neg"].forEach(id => { document.getElementById(id).value = ""; });
+      ["f-search", "f-source", "f-region", "f-type", "f-couple", "f-visa", "f-housing", "f-flights", "f-deadline", "f-neg"].forEach(id => { document.getElementById(id).value = ""; });
       document.getElementById("f-minpay").value = "0"; document.getElementById("v-minpay").textContent = "0";
-      document.getElementById("f-sort").value = "score"; state.activePreset = "all_contracts"; renderAll();
+      document.getElementById("f-sort").value = "score";
+      state.selectedGenres.clear();
+      state.activePreset = "all_contracts";
+      initGenreCheckboxes();
+      renderAll();
+    };
+
+    const matchesSingleGenre = (c, genre) => {
+      const syns = SYNONYMS[genre] || [genre];
+      const blob = `${c.title?.en || ""} ${c.title?.ru || ""} ${(c.genres || []).join(" ")}`.toLowerCase();
+      return (c.genres || []).some(g => syns.some(s => g.toLowerCase().includes(s) || s.includes(g.toLowerCase()))) || syns.some(s => blob.includes(s));
     };
 
     const getFilteredContracts = () => {
       const q = document.getElementById("f-search").value.trim().toLowerCase();
-      const genre = document.getElementById("f-genre").value, region = document.getElementById("f-region").value;
-      const minPay = Number(document.getElementById("f-minpay").value || 0), cType = document.getElementById("f-type").value;
-      const couple = document.getElementById("f-couple").value, visa = document.getElementById("f-visa").value;
-      const housing = document.getElementById("f-housing").value, flights = document.getElementById("f-flights").value;
-      const dlDays = Number(document.getElementById("f-deadline").value || 0), srcQ = document.getElementById("f-source").value.trim().toLowerCase();
-      const negMode = document.getElementById("f-neg").value, sortBy = document.getElementById("f-sort").value;
+      const srcSel = document.getElementById("f-source").value;
+      const region = document.getElementById("f-region").value;
+      const minPay = Number(document.getElementById("f-minpay").value || 0);
+      const cType = document.getElementById("f-type").value;
+      const couple = document.getElementById("f-couple").value;
+      const visa = document.getElementById("f-visa").value;
+      const housing = document.getElementById("f-housing").value;
+      const flights = document.getElementById("f-flights").value;
+      const dlDays = Number(document.getElementById("f-deadline").value || 0);
+      const negMode = document.getElementById("f-neg").value;
+      const sortBy = document.getElementById("f-sort").value;
+      const activeGenres = [...state.selectedGenres];
 
       let list = state.contracts.filter(c => {
         if (state.hidden.includes(c.id) || (c.total_value_score || 0) < minPay) return false;
+        if (srcSel && !(c.sources || []).some(s => (s.name || s.url) === srcSel)) return false;
         if (region && c.location?.region !== region) return false;
         if (cType && c.contract_type !== cType) return false;
         if (couple === "true" && c.couple !== true) return false;
@@ -374,13 +556,8 @@
         if (visa === "true" && !c.benefits?.visa_sponsored) return false;
         if (housing === "true" && !c.benefits?.housing) return false;
         if (flights === "true" && !c.benefits?.flights) return false;
-        if (genre) {
-          const syns = SYNONYMS[genre] || [genre];
-          const blob = `${c.title?.en || ""} ${c.title?.ru || ""} ${(c.genres || []).join(" ")}`.toLowerCase();
-          if (!(c.genres || []).some(g => syns.some(s => g.toLowerCase().includes(s) || s.includes(g.toLowerCase()))) && !syns.some(s => blob.includes(s))) return false;
-        }
+        if (activeGenres.length && !activeGenres.some(g => matchesSingleGenre(c, g))) return false;
         if (dlDays > 0) { const d = daysUntil(c.dates?.deadline); if (d === null || d < 0 || d > dlDays) return false; }
-        if (srcQ && !(c.sources || []).some(s => ((s.name || "") + " " + (s.url || "")).toLowerCase().includes(srcQ))) return false;
         if (negMode === "no_caution" && (c.badges || []).includes("Caution")) return false;
         if (negMode === "only_verified" && !(c.badges || []).includes("Verified")) return false;
         if (q && !JSON.stringify(c).toLowerCase().includes(q)) return false;
@@ -392,6 +569,44 @@
       return list;
     };
 
+    const renderActiveFilterChips = () => {
+      const d = L();
+      const chips = [];
+      const q = document.getElementById("f-search").value.trim();
+      const src = document.getElementById("f-source").value;
+      const reg = document.getElementById("f-region").value;
+      const minp = Number(document.getElementById("f-minpay").value || 0);
+      const tp = document.getElementById("f-type").value;
+      const cp = document.getElementById("f-couple").value;
+      const dl = document.getElementById("f-deadline").value;
+      const neg = document.getElementById("f-neg").value;
+
+      if (q) chips.push([`${d.searchLbl}: ${q}`, () => { document.getElementById("f-search").value = ""; }]);
+      if (src) chips.push([`${d.thSource}: ${src}`, () => { document.getElementById("f-source").value = ""; }]);
+      for (const g of state.selectedGenres) chips.push([`${d.genresCard}: ${d.genreNames[g] || g}`, () => { state.selectedGenres.delete(g); initGenreCheckboxes(); }]);
+      if (reg) chips.push([`${d.regionLbl}: ${reg}`, () => { document.getElementById("f-region").value = ""; }]);
+      if (minp > 0) chips.push([`${d.minPayLbl}: $${minp}`, () => { document.getElementById("f-minpay").value = "0"; document.getElementById("v-minpay").textContent = "0"; }]);
+      if (tp) chips.push([`${d.typeLbl}: ${tp}`, () => { document.getElementById("f-type").value = ""; }]);
+      if (cp) chips.push([`${d.coupleLbl}: ${cp}`, () => { document.getElementById("f-couple").value = ""; }]);
+      if (document.getElementById("f-visa").value === "true") chips.push([`${d.visaShort} ✓`, () => { document.getElementById("f-visa").value = ""; }]);
+      if (document.getElementById("f-housing").value === "true") chips.push([`${d.housingShort} ✓`, () => { document.getElementById("f-housing").value = ""; }]);
+      if (document.getElementById("f-flights").value === "true") chips.push([`${d.flightsShort} ✓`, () => { document.getElementById("f-flights").value = ""; }]);
+      if (dl) chips.push([`${d.deadlineLbl} <= ${dl}`, () => { document.getElementById("f-deadline").value = ""; }]);
+      if (neg) chips.push([`${d.negLbl}: ${neg}`, () => { document.getElementById("f-neg").value = ""; }]);
+
+      const bar = document.getElementById("active-filters-bar");
+      bar.innerHTML = chips.length
+        ? `<span style="font-size:0.76rem;color:var(--muted)">${d.activeFilters(chips.length)}</span>` + chips.map(([lbl], idx) =>
+            `<button class="active-chip" onclick="removeChip(${idx})">${lbl} ✕</button>`
+          ).join("")
+        : "";
+      window._chipRemovers = chips.map(([, fn]) => fn);
+    };
+
+    window.removeChip = (idx) => {
+      if (window._chipRemovers?.[idx]) { window._chipRemovers[idx](); renderAll(); }
+    };
+
     const downloadIcs = (c) => {
       const title = (state.lang === "ru" ? c.title?.ru : c.title?.en) || "Audition";
       const dt = (c.dates?.deadline || c.dates?.start || "20270201").replace(/-/g, "");
@@ -400,38 +615,51 @@
     };
 
     const renderKpi = (items) => {
+      const d = L();
       const withPay = items.filter(c => (c.compensation?.usd_month_base || 0) > 0).length;
       const couples = items.filter(c => c.couple === true).length;
       const onlineSrc = state.health.filter(h => h.status === "online").length;
-      const totalSrc = state.health.length || state.meta?.sources_total || 520;
+      const totalSrc = state.health.length || state.meta?.sources_total || 350;
       document.getElementById("kpi-strip").innerHTML = `
-        <div class="kpi-box"><div class="kpi-label">Всего контрактов</div><div class="kpi-num">${items.length}</div></div>
-        <div class="kpi-box"><div class="kpi-label">Со ставкой / оплатой</div><div class="kpi-num">${withPay}</div></div>
-        <div class="kpi-box"><div class="kpi-label">Для пар (Couple)</div><div class="kpi-num">${couples}</div></div>
-        <div class="kpi-box"><div class="kpi-label">Живых источников</div><div class="kpi-num">${onlineSrc} / ${totalSrc}</div></div>`;
+        <div class="kpi-box"><div class="kpi-label">${d.kpiTotal}</div><div class="kpi-num">${items.length}</div></div>
+        <div class="kpi-box"><div class="kpi-label">${d.kpiPay}</div><div class="kpi-num">${withPay}</div></div>
+        <div class="kpi-box"><div class="kpi-label">${d.kpiCouple}</div><div class="kpi-num">${couples}</div></div>
+        <div class="kpi-box"><div class="kpi-label">${d.kpiLive}</div><div class="kpi-num">${onlineSrc} / ${totalSrc}</div></div>`;
     };
 
     const renderPresets = () => {
+      const pNames = L().presets;
       const bar = document.getElementById("presets-bar"); bar.innerHTML = "";
-      [...BUILTIN_PRESETS, ...state.customPresets].forEach(p => {
+      const all = [...BUILTIN_PRESETS.map(p => ({ ...p, name: pNames[p.id] || p.id })), ...state.customPresets];
+      all.forEach(p => {
         const b = document.createElement("button");
         b.className = "preset-chip" + (state.activePreset === p.id ? " active" : "");
         b.textContent = p.name;
-        b.onclick = () => { state.activePreset = p.id; document.getElementById("f-genre").value = p.filters.genre || ""; document.getElementById("f-couple").value = p.filters.couple || ""; renderAll(); };
+        b.onclick = () => {
+          state.activePreset = p.id;
+          state.selectedGenres = new Set(p.genres || []);
+          document.getElementById("f-couple").value = p.couple || "";
+          initGenreCheckboxes();
+          renderAll();
+        };
         bar.appendChild(b);
       });
     };
 
     const renderContracts = () => {
+      const d = L();
+      rebuildSourceSelect();
+      renderActiveFilterChips();
       const wrap = document.getElementById("view-contracts"), summary = document.getElementById("contracts-summary");
       const visibleTotal = state.contracts.filter(c => !state.hidden.includes(c.id)).length, items = getFilteredContracts();
       renderKpi(items);
-      summary.innerHTML = `<span>Показано: <b>${items.length}</b> из <b>${visibleTotal}</b></span>` + (state.hidden.length ? `<button onclick="unhideAll()">Показать скрытые (${state.hidden.length})</button>` : "");
-      if (!items.length) { wrap.innerHTML = `<div class="card"><p>Нет контрактов по текущим фильтрам. Нажмите «Все контракты» или «Сбросить».</p></div>`; return; }
+      summary.innerHTML = `<span>${d.shownSummary(items.length, visibleTotal)}</span>` + (state.hidden.length ? `<button onclick="unhideAll()">${d.showHidden(state.hidden.length)}</button>` : "");
+      if (!items.length) { wrap.innerHTML = `<div class="card"><p>${d.emptyContracts}</p></div>`; return; }
 
       const newlyAdded = items.filter(c => !state.seenIds.has(c.id));
-      document.getElementById("t-new-count").textContent = "Новых с прошлого визита: " + newlyAdded.length;
-      const stLabels = state.lang === "ru" ? STATUS_RU : STATUS_EN;
+      document.getElementById("t-new-count").textContent = d.newSinceVisit(newlyAdded.length);
+      const stLabels = d.statuses;
+      const counts = getSourceOfferCounts();
 
       wrap.innerHTML = items.map(c => {
         const isNew = !state.seenIds.has(c.id);
@@ -445,37 +673,37 @@
         const negList = (emp.negative_reviews || []).length ? emp.negative_reviews.map(x => `<li>${x}</li>`).join("") : "<li>—</li>";
         const hasAnyRev = (emp.positive_reviews || []).length || (emp.negative_reviews || []).length;
         const pct = matchScore(c), curStatus = state.tracker[c.id] || "";
-        const srcLinks = (c.sources || []).map(s => `<a href="${s.url}" target="_blank" rel="noopener">${s.name}</a>`).join(" · ");
+        const srcLinks = (c.sources || []).map(s => `<a href="${s.url}" target="_blank" rel="noopener">${s.name} (${counts.get(s.name) ?? 1})</a>`).join(" · ");
 
         return `
           <article class="card ${isNew ? "is-new" : ""}">
             <div class="badges">${isNew ? `<span class="badge">NEW</span>` : ""}${pct !== null ? `<span class="badge">${pct}% match</span>` : ""}${badgesHtml}</div>
             <div><div style="font-size:1.02rem;font-weight:700">${title}</div><div style="color:var(--muted);font-size:0.84rem">${c.employer} · ${c.contract_type} ${c.couple ? "· Couple" : ""}</div></div>
             <div class="info-grid">
-              <div class="info-cell"><span>Жанры</span>${(c.genres || []).join(", ") || "—"}</div>
-              <div class="info-cell"><span>Локация / Регион</span>${[c.location?.city, c.location?.country].filter(Boolean).join(", ") || c.location?.region || "—"}</div>
-              <div class="info-cell"><span>Базовая ставка</span>${basePay > 0 ? `~$${Math.round(basePay)}/mo` : "Не указана"}</div>
-              <div class="info-cell"><span>Условия</span>Жильё:${c.benefits?.housing ? "✓" : "—"} · Виза:${c.benefits?.visa_sponsored ? "✓" : "—"} · Перелёт:${c.benefits?.flights ? "✓" : "—"}</div>
+              <div class="info-cell"><span>${d.genresCard}</span>${(c.genres || []).map(g => d.genreNames[g] || g).join(", ") || "—"}</div>
+              <div class="info-cell"><span>${d.locCard}</span>${[c.location?.city, c.location?.country].filter(Boolean).join(", ") || c.location?.region || "—"}</div>
+              <div class="info-cell"><span>${d.basePayCard}</span>${basePay > 0 ? `~$${Math.round(basePay)}/mo` : d.notSpecified}</div>
+              <div class="info-cell"><span>${d.condCard}</span>${d.housingShort}:${c.benefits?.housing ? "✓" : "—"} · ${d.visaShort}:${c.benefits?.visa_sponsored ? "✓" : "—"} · ${d.flightsShort}:${c.benefits?.flights ? "✓" : "—"}</div>
             </div>
             <div class="score-box">
-              <div><div style="font-size:0.74rem;color:var(--muted)">Total Value Score</div><div class="score-val">~$${Math.round(c.total_value_score || 0)}/mo</div></div>
+              <div><div style="font-size:0.74rem;color:var(--muted)">${d.tvsLabel}</div><div class="score-val">~$${Math.round(c.total_value_score || 0)}/mo</div></div>
               <div style="font-size:0.78rem;color:var(--muted)">${srcLinks}</div>
             </div>
             <div class="dossier">
-              <strong>Досье работодателя</strong>${!hasAnyRev ? `<div style="color:var(--muted);margin-top:4px">— (источники не найдены)</div>` : ""}
+              <strong>${d.dossierTitle}</strong>${!hasAnyRev ? `<div style="color:var(--muted);margin-top:4px">${d.noReviews}</div>` : ""}
               <div class="dossier-cols">
-                <div><b>Положительные</b><ul style="margin:4px 0 0 16px;padding:0">${posList}</ul></div>
-                <div><b>Отрицательные</b><ul style="margin:4px 0 0 16px;padding:0">${negList}</ul></div>
+                <div><b>${d.posReviews}</b><ul style="margin:4px 0 0 16px;padding:0">${posList}</ul></div>
+                <div><b>${d.negReviews}</b><ul style="margin:4px 0 0 16px;padding:0">${negList}</ul></div>
               </div>
               ${(c.red_flags || []).length ? `<div style="color:var(--warn);margin-top:6px">Red flags: ${c.red_flags.join(", ")}</div>` : ""}
             </div>
             <div class="actions">
               <select onchange="setTrackerStatus('${c.id}', this.value)">
-                <option value="">Трекер статуса...</option>
+                <option value="">${d.trackerSelect}</option>
                 ${STATUSES.map(st => `<option value="${st}" ${curStatus === st ? "selected" : ""}>${stLabels[st]}</option>`).join("")}
               </select>
               <button onclick="icsById('${c.id}')">.ics</button>
-              <button onclick="hideById('${c.id}')">Скрыть</button>
+              <button onclick="hideById('${c.id}')">${d.hideBtn}</button>
             </div>
           </article>`;
       }).join("");
@@ -483,36 +711,42 @@
     };
 
     window.unhideAll = () => { state.hidden = []; saveLocal(); renderContracts(); };
-    window.setTrackerStatus = (id, st) => { const prev = state.tracker[id] || ""; if (st) state.tracker[id] = st; else delete state.tracker[id]; saveLocal(); showUndo("Статус обновлён", () => { if (prev) state.tracker[id] = prev; else delete state.tracker[id]; saveLocal(); }); };
+    window.setTrackerStatus = (id, st) => { const d = L(); const prev = state.tracker[id] || ""; if (st) state.tracker[id] = st; else delete state.tracker[id]; saveLocal(); showUndo(d.statusUpdated, () => { if (prev) state.tracker[id] = prev; else delete state.tracker[id]; saveLocal(); }); };
     window.icsById = (id) => { const c = state.contracts.find(x => x.id === id); if (c) downloadIcs(c); };
-    window.hideById = (id) => { if (!state.hidden.includes(id)) { state.hidden.push(id); saveLocal(); renderContracts(); showUndo("Скрыто", () => { state.hidden = state.hidden.filter(x => x !== id); saveLocal(); }); } };
+    window.hideById = (id) => { const d = L(); if (!state.hidden.includes(id)) { state.hidden.push(id); saveLocal(); renderContracts(); showUndo(d.hiddenMsg, () => { state.hidden = state.hidden.filter(x => x !== id); saveLocal(); }); } };
 
     const renderTracker = () => {
-      const wrap = document.getElementById("view-tracker"), entries = Object.entries(state.tracker), stLabels = state.lang === "ru" ? STATUS_RU : STATUS_EN;
-      wrap.innerHTML = !entries.length ? `<div class="card"><p>В трекере пока нет записей.</p></div>` : `<div class="grid">` + entries.map(([id, st]) => {
+      const d = L();
+      const wrap = document.getElementById("view-tracker"), entries = Object.entries(state.tracker), stLabels = d.statuses;
+      wrap.innerHTML = !entries.length ? `<div class="card"><p>${d.trackerEmpty}</p></div>` : `<div class="grid">` + entries.map(([id, st]) => {
         const c = state.contracts.find(x => x.id === id), title = c ? ((state.lang === "ru" ? c.title?.ru : c.title?.en) || c.title?.en) : id;
         return `<div class="card"><span class="badge">${stLabels[st] || st}</span><strong>${title}</strong><span style="color:var(--muted)">${c?.employer || ""}</span></div>`;
       }).join("") + `</div>`;
     };
 
     const renderHealth = () => {
-      const total = state.health.length || state.meta?.sources_total || 520;
-      document.getElementById("nav-health").textContent = `Источники (${total})`;
+      const d = L();
+      const total = state.health.length || state.meta?.sources_total || 350;
+      const counts = getSourceOfferCounts();
+      document.getElementById("nav-health").textContent = d.sourcesTab(total);
       const rows = state.health.map(h => {
         const cls = h.status === "online" ? "st-online" : (h.status === "requires-setup" ? "st-requires-setup" : "st-error");
-        const hrs = h.updated_at ? Math.max(0, Math.round((Date.now() - new Date(h.updated_at)) / 3600000)) + " ч" : "—";
-        return `<tr><td>${h.name}</td><td>${h.lang || ""}</td><td class="${cls}"><b>${h.status}</b> (${h.count ?? 0})</td><td>${hrs}</td><td><a href="${h.url}" target="_blank" style="color:var(--gold)">URL</a></td></tr>`;
+        const hrs = h.updated_at ? Math.max(0, Math.round((Date.now() - new Date(h.updated_at)) / 3600000)) + " " + d.hoursShort : "—";
+        const offers = counts.get(h.name) ?? (h.count ?? 0);
+        return `<tr><td>${h.name}</td><td>${h.lang || ""}</td><td class="${cls}"><b>${h.status}</b> (${d.findings}: ${h.count ?? 0})</td><td><b>${offers}</b></td><td>${hrs}</td><td><a href="${h.url}" target="_blank" style="color:var(--gold)">URL</a></td></tr>`;
       }).join("");
-      document.getElementById("view-health").innerHTML = `<div class="card" style="overflow-x:auto"><table class="health-table"><thead><tr><th>Источник</th><th>Яз.</th><th>Статус</th><th>Обновлено</th><th>Ссылка</th></tr></thead><tbody>${rows}</tbody></table></div>`;
+      document.getElementById("view-health").innerHTML = `<div class="card" style="overflow-x:auto"><table class="health-table"><thead><tr><th>${d.thSource}</th><th>${d.thLang}</th><th>${d.thStatus}</th><th>${d.thOffers}</th><th>${d.thUpdated}</th><th>${d.thLink}</th></tr></thead><tbody>${rows}</tbody></table></div>`;
     };
 
     const renderFreshness = () => {
+      const d = L();
       const upd = state.meta?.last_updated;
-      const ago = upd ? `данные обновлены ${Math.max(0, Math.round((Date.now() - new Date(upd)) / 3600000))} ч назад` : "нет данных";
+      const ago = upd ? d.updatedAgo(Math.max(0, Math.round((Date.now() - new Date(upd)) / 3600000))) : d.noData;
       document.getElementById("t-freshness").textContent = ago + (state.meta?.gemini_used ? " · Gemini ON" : " · Heuristic") + (state.meta?.is_demo_mode ? " · DEMO" : "");
+      document.getElementById("t-live-status").textContent = state.auto5On ? "Auto 5s: ON" : "Auto 5s: OFF";
     };
 
-    const renderAll = () => { renderPresets(); renderFreshness(); renderContracts(); renderTracker(); renderHealth(); };
+    const renderAll = () => { applyStaticTranslations(); initGenreCheckboxes(); renderPresets(); renderFreshness(); renderContracts(); renderTracker(); renderHealth(); };
 
     async function fetchJsonSmart(relPath) {
       for (const u of ["./" + relPath, "../" + relPath, "/dance-contract-radar/" + relPath, "/dance-contract-radar/docs/" + relPath]) {
@@ -533,19 +767,21 @@
       renderAll();
     }
 
+    applyStaticTranslations();
+    initGenreCheckboxes();
     document.getElementById("btn-auto5").onclick = toggleAuto5;
     document.getElementById("btn-lang").onclick = () => { state.lang = state.lang === "ru" ? "en" : "ru"; saveLocal(); renderAll(); };
     document.getElementById("btn-reload").onclick = loadData;
     document.getElementById("btn-reset-filters").onclick = resetAllFilters;
     document.getElementById("btn-toggle-filters").onclick = () => document.getElementById("filters-panel").classList.toggle("open");
     document.getElementById("btn-save-preset").onclick = () => {
-      const name = prompt("Название своего пресета:"); if (!name) return;
+      const name = prompt(L().presetPrompt); if (!name) return;
       const id = "custom_" + Date.now();
-      state.customPresets.push({ id, name, filters: { genre: document.getElementById("f-genre").value, couple: document.getElementById("f-couple").value } });
+      state.customPresets.push({ id, name, genres: [...state.selectedGenres], couple: document.getElementById("f-couple").value });
       state.activePreset = id; saveLocal(); renderPresets();
     };
     document.querySelectorAll(".nav-btn").forEach(btn => { btn.onclick = () => switchView(btn.dataset.view); });
-    ["f-search", "f-genre", "f-region", "f-minpay", "f-type", "f-couple", "f-visa", "f-housing", "f-flights", "f-deadline", "f-source", "f-neg", "f-sort"].forEach(id => {
+    ["f-search", "f-source", "f-region", "f-minpay", "f-type", "f-couple", "f-visa", "f-housing", "f-flights", "f-deadline", "f-neg", "f-sort"].forEach(id => {
       document.getElementById(id).addEventListener("input", () => {
         if (id === "f-minpay") document.getElementById("v-minpay").textContent = document.getElementById(id).value;
         renderContracts();
