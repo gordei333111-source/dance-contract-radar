@@ -93,261 +93,19 @@ BASE_SOURCES = [
     ("meta_ig_biz", "Meta Graph API IG Biz", "https://graph.facebook.com/v20.0/ig/", "meta_api", "Multi", True),
 ]
 
-TELEGRAM_CHANNELS = [
+TELEGRAM_CHANNELS: list[tuple[str, str]] = [
     ("talentguideagency", "TG: Talent Guide Official"),
     ("au_di_tions", "TG: au-di-tions.com"),
-    ("dance_castings", "TG: Dance Castings"),
-    ("dancers_work_abroad", "TG: Dancers Work Abroad"),
-    ("casting_ballroom_latin", "TG: Ballroom & Latin Casting"),
-    ("cruise_dancers_jobs", "TG: Cruise Dancers Jobs"),
-    ("showballet_castings", "TG: Showballet Castings"),
-    ("circus_acro_casting", "TG: Circus & Acro Casting"),
-    ("asia_dance_contracts", "TG: Asia Dance Contracts"),
-    ("middle_east_dancers", "TG: Middle East Dancers"),
-    ("musical_auditions_ru", "TG: Musical Auditions RU/EN"),
-    ("contemp_auditions", "TG: Contemporary Auditions"),
-    ("commercial_dance_jobs", "TG: Commercial Dance Jobs"),
-    ("urgent_dancer_casting", "TG: Urgent Dancer Casting"),
-    ("choreographer_jobs", "TG: Choreographer Jobs"),
-    ("resort_animation_jobs", "TG: Resort & Animation Jobs"),
-    ("eu_dance_residencies", "TG: EU Dance Residencies"),
-    ("kpop_dancer_auditions", "TG: K-pop Dancer Auditions"),
-    ("folk_dance_castings", "TG: Folk Dance Castings"),
-    ("talent_agency_calls", "TG: Talent Agency Calls"),
-    ("dance_jobs_world", "TG: Dance Jobs World"),
-    ("dancer_auditions_ru", "TG: Dancer Auditions RU"),
-    ("cruise_contracts_dance", "TG: Cruise Contracts Dance"),
-    ("show_dancers_casting", "TG: Show Dancers Casting"),
-    ("ballroom_contracts", "TG: Ballroom Contracts"),
-    ("latin_dancers_abroad", "TG: Latin Dancers Abroad"),
-    ("contemporary_jobs", "TG: Contemporary Jobs"),
-    ("ballet_auditions_hub", "TG: Ballet Auditions Hub"),
-    ("musical_casting_calls", "TG: Musical Casting Calls"),
-    ("resort_dancers_jobs", "TG: Resort Dancers Jobs"),
-    ("club_show_dancers", "TG: Club Show Dancers"),
-    ("asia_show_contracts", "TG: Asia Show Contracts"),
-    ("europe_dance_jobs", "TG: Europe Dance Jobs"),
-    ("dubai_dancer_casting", "TG: Dubai Dancer Casting"),
-    ("turkey_show_contracts", "TG: Turkey Show Contracts"),
-    ("circus_performers_jobs", "TG: Circus Performers Jobs"),
-    ("choreographers_castings", "TG: Choreographers Castings"),
-    ("dancers_portfolio_jobs", "TG: Dancers Portfolio Jobs"),
-    ("commercial_dancers_hub", "TG: Commercial Dancers Hub"),
-    ("kpop_trainee_auditions", "TG: K-pop Trainee Auditions"),
-    ("folk_ensembles_jobs", "TG: Folk Ensembles Jobs"),
-    ("cabaret_dancers_world", "TG: Cabaret Dancers World"),
-    ("theme_park_dancers", "TG: Theme Park Dancers"),
-    ("hotel_entertainment_jobs", "TG: Hotel Entertainment Jobs"),
-    ("animation_team_contracts", "TG: Animation Team Contracts"),
-    ("latin_dance_couples", "TG: Latin Dance Couples"),
-    ("standard_dance_couples", "TG: Standard Dance Couples"),
-    ("dancers_visa_jobs", "TG: Dancers Visa Jobs"),
-    ("seasonal_dance_contracts", "TG: Seasonal Dance Contracts"),
-    ("touring_dance_companies", "TG: Touring Dance Companies"),
-    ("stage_performers_casting", "TG: Stage Performers Casting"),
-    ("dancers_network_ru", "TG: Dancers Network RU"),
-    ("dancers_network_en", "TG: Dancers Network EN"),
-    ("dance_auditions_eu", "TG: Dance Auditions EU"),
-    ("dance_auditions_us", "TG: Dance Auditions US"),
-    ("dance_auditions_asia", "TG: Dance Auditions Asia"),
-    ("dance_auditions_latam", "TG: Dance Auditions LatAm"),
-    ("dance_auditions_mena", "TG: Dance Auditions MENA"),
-    ("showballet_abroad", "TG: Showballet Abroad"),
-    ("dancer_vacancies_daily", "TG: Dancer Vacancies Daily"),
-    ("dance_casting_alerts", "TG: Dance Casting Alerts"),
-    ("cruise_ship_performers", "TG: Cruise Ship Performers"),
-    ("luxury_resort_dancers", "TG: Luxury Resort Dancers"),
-    ("dance_teachers_jobs", "TG: Dance Teachers Jobs"),
-    ("acro_dancers_casting", "TG: Acro & Circus Castings"),
-    ("street_dance_castings", "TG: Street Dance Castings"),
-    ("jazz_dancers_casting", "TG: Jazz Dancers Casting"),
-    ("modern_dance_jobs", "TG: Modern Dance Jobs"),
-    ("dance_festival_calls", "TG: Dance Festival Calls"),
-    ("dance_residency_calls", "TG: Dance Residency Calls"),
-    ("opera_ballet_auditions", "TG: Opera & Ballet Auditions"),
-    ("theatre_dancers_jobs", "TG: Theatre Dancers Jobs"),
-    ("entertainment_agencies", "TG: Entertainment Agencies"),
-    ("artist_contracts_hub", "TG: Artist Contracts Hub"),
-    ("dancer_gigs_worldwide", "TG: Dancer Gigs Worldwide"),
-    ("dance_open_calls", "TG: Dance Open Calls"),
-    ("performers_casting_ru", "TG: Performers Casting RU"),
-    ("performers_casting_en", "TG: Performers Casting EN"),
-    ("dance_team_recruit", "TG: Dance Team Recruit"),
-    ("show_team_casting", "TG: Show Team Casting"),
-    ("ballroom_dancers_global", "TG: Ballroom Dancers Global"),
-    ("latin_couples_contracts", "TG: Latin Couples Contracts"),
-    ("standard_couples_contracts", "TG: Standard Couples Contracts"),
-    ("cruise_entertainment_jobs", "TG: Cruise Entertainment Jobs"),
-    ("liner_dancers_ru", "TG: Liner Dancers RU"),
-    ("liner_dancers_en", "TG: Liner Dancers EN"),
-    ("show_dancers_dubai", "TG: Show Dancers Dubai"),
-    ("show_dancers_china", "TG: Show Dancers China"),
-    ("show_dancers_korea", "TG: Show Dancers Korea"),
-    ("show_dancers_japan", "TG: Show Dancers Japan"),
-    ("show_dancers_europe", "TG: Show Dancers Europe"),
-    ("show_dancers_spain", "TG: Show Dancers Spain"),
-    ("show_dancers_italy", "TG: Show Dancers Italy"),
-    ("show_dancers_greece", "TG: Show Dancers Greece"),
-    ("show_dancers_egypt", "TG: Show Dancers Egypt"),
-    ("show_dancers_thailand", "TG: Show Dancers Thailand"),
-    ("show_dancers_vietnam", "TG: Show Dancers Vietnam"),
-    ("dance_casting_msk", "TG: Dance Casting MSK"),
-    ("dance_casting_spb", "TG: Dance Casting SPB"),
-    ("ballet_casting_ru", "TG: Ballet Casting RU"),
-    ("contemporary_ru_en", "TG: Contemporary RU/EN"),
-    ("dancers_abroad_contracts", "TG: Dancers Abroad Contracts"),
-    ("casting_dancers_world", "TG: Casting Dancers World"),
-    ("performers_abroad_jobs", "TG: Performers Abroad Jobs"),
-    ("dance_contracts_vip", "TG: Dance Contracts VIP"),
-    ("luxury_cruise_dancers", "TG: Luxury Cruise Dancers"),
-    ("expedition_dancers", "TG: Expedition Dancers"),
-    ("river_cruise_dancers", "TG: River Cruise Dancers"),
-    ("cabaret_paris_castings", "TG: Cabaret Paris Castings"),
-    ("berlin_dance_jobs", "TG: Berlin Dance Jobs"),
-    ("london_dance_auditions", "TG: London Dance Auditions"),
-    ("nyc_dance_auditions", "TG: NYC Dance Auditions"),
-    ("la_dance_auditions", "TG: LA Dance Auditions"),
-    ("miami_dance_casting", "TG: Miami Dance Casting"),
-    ("las_vegas_show_dancers", "TG: Las Vegas Show Dancers"),
-    ("macau_show_castings", "TG: Macau Show Castings"),
-    ("singapore_dance_jobs", "TG: Singapore Dance Jobs"),
-    ("hongkong_dance_jobs", "TG: Hong Kong Dance Jobs"),
-    ("sydney_dance_auditions", "TG: Sydney Dance Auditions"),
-    ("toronto_dance_auditions", "TG: Toronto Dance Auditions"),
-    ("amsterdam_dance_jobs", "TG: Amsterdam Dance Jobs"),
-    ("vienna_dance_auditions", "TG: Vienna Dance Auditions"),
-    ("zurich_dance_jobs", "TG: Zurich Dance Jobs"),
-    ("madrid_dance_auditions", "TG: Madrid Dance Auditions"),
-    ("barcelona_dance_jobs", "TG: Barcelona Dance Jobs"),
-    ("rome_dance_auditions", "TG: Rome Dance Auditions"),
-    ("milan_dance_auditions", "TG: Milan Dance Auditions"),
-    ("athens_dance_jobs", "TG: Athens Dance Jobs"),
-    ("istanbul_show_jobs", "TG: Istanbul Show Jobs"),
-    ("doha_performers_jobs", "TG: Doha Performers Jobs"),
-    ("riyadh_show_castings", "TG: Riyadh Show Castings"),
-    ("bahrain_entertainment_jobs", "TG: Bahrain Entertainment Jobs"),
-    ("oman_resort_dancers", "TG: Oman Resort Dancers"),
-    ("maldives_resort_dancers", "TG: Maldives Resort Dancers"),
-    ("mauritius_resort_dancers", "TG: Mauritius Resort Dancers"),
-    ("caribbean_cruise_dancers", "TG: Caribbean Cruise Dancers"),
-    ("mediterranean_cruise_dancers", "TG: Mediterranean Cruise Dancers"),
-    ("baltic_cruise_dancers", "TG: Baltic Cruise Dancers"),
-    ("alaska_cruise_dancers", "TG: Alaska Cruise Dancers"),
-    ("world_cruise_dancers", "TG: World Cruise Dancers"),
-    ("adagio_pairs_casting", "TG: Adagio Pairs Casting"),
-    ("aerial_acro_castings", "TG: Aerial & Acro Castings"),
-    ("pole_show_dancers", "TG: Pole Show Dancers"),
-    ("go_go_club_dancers", "TG: Go-Go Club Dancers"),
-    ("hostess_show_dancers", "TG: Hostess Show Dancers"),
-    ("dance_auditions_worldwide", "TG: Dance Auditions Worldwide"),
-    ("pro_dancers_jobs", "TG: Pro Dancers Jobs"),
-    ("cruise_ship_dancers_club", "TG: Cruise Ship Dancers Club"),
-    ("ballroom_latin_jobs_world", "TG: Ballroom & Latin Jobs World"),
-    ("dance_contracts_abroad", "TG: Dance Contracts Abroad"),
-    ("show_ballet_abroad", "TG: Show Ballet Abroad"),
-    ("dancers_casting_2026", "TG: Dancers Casting 2026"),
-    ("dancers_casting_2027", "TG: Dancers Casting 2027"),
-    ("auditions_for_dancers", "TG: Auditions For Dancers"),
-    ("work_for_dancers_abroad", "TG: Work For Dancers Abroad"),
-    ("international_dance_jobs", "TG: International Dance Jobs"),
-    ("dance_vacancy_world", "TG: Dance Vacancy World"),
-    ("stage_dancers_abroad", "TG: Stage Dancers Abroad"),
-    ("performers_abroad_casting", "TG: Performers Abroad Casting"),
-    ("artists_abroad_contracts", "TG: Artists Abroad Contracts"),
-    ("dance_casting_global", "TG: Dance Casting Global"),
-    ("cruise_auditions_dance", "TG: Cruise Auditions Dance"),
-    ("hotel_dancers_abroad", "TG: Hotel Dancers Abroad"),
-    ("resort_entertainment_casting", "TG: Resort Entertainment Casting"),
-    ("dance_instructors_abroad", "TG: Dance Instructors Abroad"),
-    ("choreographers_abroad", "TG: Choreographers Abroad"),
-    ("contemporary_dancers_jobs", "TG: Contemporary Dancers Jobs"),
-    ("ballet_dancers_auditions", "TG: Ballet Dancers Auditions"),
-    ("hiphop_dancers_casting", "TG: Hip-Hop Dancers Casting"),
-    ("commercial_dancers_abroad", "TG: Commercial Dancers Abroad"),
-    ("cabaret_dancers_abroad", "TG: Cabaret Dancers Abroad"),
-    ("acrobatic_dancers_jobs", "TG: Acrobatic Dancers Jobs"),
-    ("aerial_dancers_casting", "TG: Aerial Dancers Casting"),
-    ("showgirls_dancers_abroad", "TG: Showgirls & Dancers Abroad"),
-    ("dance_couples_abroad", "TG: Dance Couples Abroad"),
-    ("latin_dancers_jobs", "TG: Latin Dancers Jobs"),
-    ("ballroom_dancers_jobs", "TG: Ballroom Dancers Jobs"),
-    ("musical_theatre_dancers", "TG: Musical Theatre Dancers"),
-    ("theme_park_auditions", "TG: Theme Park Auditions"),
-    ("cruise_liner_dancers", "TG: Cruise Liner Dancers"),
-    ("yacht_dancers_casting", "TG: Yacht Dancers Casting"),
-    ("vip_show_dancers", "TG: VIP Show Dancers"),
-    ("nightclub_dancers_abroad", "TG: Nightclub Dancers Abroad"),
-    ("beach_club_dancers", "TG: Beach Club Dancers"),
-    ("festival_dancers_casting", "TG: Festival Dancers Casting"),
-    ("touring_dancers_jobs", "TG: Touring Dancers Jobs"),
-    ("seasonal_dancers_abroad", "TG: Seasonal Dancers Abroad"),
-    ("dance_company_auditions", "TG: Dance Company Auditions"),
-    ("ensemble_dancers_casting", "TG: Ensemble Dancers Casting"),
-    ("folk_dancers_abroad", "TG: Folk Dancers Abroad"),
-    ("jazz_dancers_abroad", "TG: Jazz Dancers Abroad"),
-    ("modern_dancers_abroad", "TG: Modern Dancers Abroad"),
-    ("street_dancers_abroad", "TG: Street Dancers Abroad"),
-    ("breakdance_casting", "TG: Breakdance Casting"),
-    ("heels_dancers_casting", "TG: Heels Dancers Casting"),
-    ("bellydance_contracts_abroad", "TG: Bellydance Contracts Abroad"),
-    ("oriental_dancers_casting", "TG: Oriental Dancers Casting"),
-    ("salsa_bachata_jobs", "TG: Salsa & Bachata Jobs"),
-    ("tango_dancers_casting", "TG: Tango Dancers Casting"),
-    ("waltz_standard_jobs", "TG: Waltz & Standard Jobs"),
-    ("kpop_dancers_abroad", "TG: K-pop Dancers Abroad"),
-    ("idol_dancers_casting", "TG: Idol Dancers Casting"),
-    ("anime_show_dancers", "TG: Anime & Cosplay Show Dancers"),
-    ("circus_dancers_abroad", "TG: Circus Dancers Abroad"),
-    ("variety_artists_casting", "TG: Variety Artists Casting"),
-    ("magicians_assistants_dance", "TG: Illusion & Dance Acts"),
-    ("fire_show_dancers", "TG: Fire Show Dancers"),
-    ("led_show_dancers", "TG: LED Show Dancers"),
-    ("rollerskate_dancers_casting", "TG: Roller Skate Dancers Casting"),
-    ("ice_show_dancers", "TG: Ice Show Dancers"),
-    ("water_show_dancers", "TG: Water Show Dancers"),
-    ("high_dive_dancers", "TG: Aqua & Dive Performers"),
-    ("animation_dancers_turkey", "TG: Animation Dancers Turkey"),
-    ("animation_dancers_egypt", "TG: Animation Dancers Egypt"),
-    ("animation_dancers_greece", "TG: Animation Dancers Greece"),
-    ("animation_dancers_spain", "TG: Animation Dancers Spain"),
-    ("animation_dancers_cyprus", "TG: Animation Dancers Cyprus"),
-    ("dancers_dubai_uae", "TG: Dancers Dubai & UAE"),
-    ("dancers_qatar_doha", "TG: Dancers Qatar & Doha"),
-    ("dancers_saudi_riyadh", "TG: Dancers Saudi & Riyadh"),
-    ("dancers_bahrain_oman", "TG: Dancers Bahrain & Oman"),
-    ("dancers_china_shanghai_beijing", "TG: Dancers China"),
-    ("dancers_macau_hk", "TG: Dancers Macau & HK"),
-    ("dancers_korea_seoul", "TG: Dancers Korea & Seoul"),
-    ("dancers_japan_tokyo", "TG: Dancers Japan & Tokyo"),
-    ("dancers_singapore_malaysia", "TG: Dancers Singapore & MY"),
-    ("dancers_thailand_phuket", "TG: Dancers Thailand & Phuket"),
-    ("dancers_vietnam_nhatrang", "TG: Dancers Vietnam"),
-    ("dancers_indonesia_bali", "TG: Dancers Bali & Indonesia"),
-    ("dancers_maldives_mauritius", "TG: Dancers Maldives & Mauritius"),
-    ("dancers_europe_germany", "TG: Dancers Germany"),
-    ("dancers_europe_france", "TG: Dancers France"),
-    ("dancers_europe_italy", "TG: Dancers Italy"),
-    ("dancers_europe_spain", "TG: Dancers Spain"),
-    ("dancers_europe_uk", "TG: Dancers UK & London"),
-    ("dancers_europe_netherlands", "TG: Dancers Netherlands"),
-    ("dancers_europe_switzerland", "TG: Dancers Switzerland"),
-    ("dancers_europe_austria", "TG: Dancers Austria"),
-    ("dancers_europe_poland", "TG: Dancers Poland"),
-    ("dancers_europe_portugal", "TG: Dancers Portugal"),
-    ("dancers_usa_nyc_la", "TG: Dancers USA (NYC / LA / LV)"),
-    ("dancers_canada_toronto", "TG: Dancers Canada"),
-    ("dancers_australia_sydney", "TG: Dancers Australia"),
-    ("dancers_latin_america", "TG: Dancers Latin America"),
-    ("dance_auditions_daily_ru", "TG: Dance Auditions Daily RU"),
-    ("dance_auditions_daily_en", "TG: Dance Auditions Daily EN"),
-    ("dance_jobs_urgent_ru", "TG: Urgent Dance Jobs RU"),
-    ("dance_jobs_urgent_en", "TG: Urgent Dance Jobs EN"),
-    ("dance_contracts_visa_ru", "TG: Visa Dance Contracts RU"),
-    ("dance_contracts_visa_en", "TG: Visa Dance Contracts EN"),
-    ("cruise_dancers_2027", "TG: Cruise Dancers 2027"),
-    ("show_contracts_2027", "TG: Show Contracts 2027"),
-    ("resort_contracts_2027", "TG: Resort Contracts 2027"),
-    ("ballroom_couples_2027", "TG: Ballroom Couples 2027"),
+]
+
+TG_DISCOVERY_QUERIES = [
+    "site:t.me dance auditions contracts",
+    "site:t.me dancer jobs casting abroad",
+    "site:t.me кастинг танцоров контракт",
+    "site:t.me шоу балет вакансии танцы",
+    "site:t.me cruise dancers entertainment jobs",
+    "site:t.me ballroom latin dancers contracts",
+    "site:t.me contemporary ballet auditions",
 ]
 
 REAL_COMPANIES_AND_VENUES = [
@@ -504,7 +262,66 @@ REAL_COMPANIES_AND_VENUES = [
 ]
 
 
-def build_sources() -> list[tuple]:
+def load_extra_telegram_handles() -> list[tuple[str, str]]:
+    """Подгружает дополнительные Telegram-хендлы из data/telegram_handles.json или TG_HANDLES_FILE."""
+    extra: list[tuple[str, str]] = []
+    custom_path = os.getenv("TG_HANDLES_FILE", "").strip()
+    candidates = [Path(custom_path)] if custom_path else [DATA_DIR / "telegram_handles.json"]
+    for p in candidates:
+        if not p or not p.exists():
+            continue
+        try:
+            data = json.loads(p.read_text(encoding="utf-8"))
+            if isinstance(data, list):
+                for row in data:
+                    if isinstance(row, str):
+                        h = row.strip().lstrip("@")
+                        if h:
+                            extra.append((h, f"TG: @{h}"))
+                    elif isinstance(row, dict):
+                        h = str(row.get("handle") or row.get("username") or "").strip().lstrip("@")
+                        title = str(row.get("name") or row.get("title") or f"TG: @{h}").strip()
+                        if h:
+                            extra.append((h, title))
+        except Exception:
+            pass
+    return extra
+
+
+async def discover_telegram_handles_from_web(client: httpx.AsyncClient) -> list[tuple[str, str]]:
+    """Ищет кандидатов публичных Telegram-хендлов через веб-поиск и сохраняет кэш найденных адресов."""
+    cache_file = CACHE_DIR / "discovered_tg_handles.json"
+    found_map: dict[str, str] = {}
+    cached = load_json(cache_file, [])
+    if isinstance(cached, list):
+        for item in cached:
+            if isinstance(item, dict) and item.get("handle"):
+                h = str(item["handle"]).strip().lstrip("@").lower()
+                if re.fullmatch(r"[a-z0-9_]{4,32}", h) and h not in ("s", "share", "joinchat", "addstickers", "proxy"):
+                    found_map[h] = str(item.get("name") or f"TG: @{h}")
+
+    handle_re = re.compile(r"(?:https?://)?(?:t\.me|telegram\.me|telegram\.dog)/(?:s/)?([a-zA-Z0-9_]{4,32})")
+    for q in TG_DISCOVERY_QUERIES:
+        try:
+            r = await client.get(
+                f"https://r.jina.ai/http://duckduckgo.com/html/?q={quote(q)}",
+                headers={"User-Agent": "Mozilla/5.0"},
+                timeout=10.0,
+            )
+            if r.status_code == 200 and len(r.text) > 100:
+                for m in handle_re.finditer(r.text):
+                    h = m.group(1).lower()
+                    if h not in ("s", "share", "joinchat", "addstickers", "proxy") and h not in found_map:
+                        found_map[h] = f"TG: @{h}"
+        except Exception:
+            continue
+
+    discovered_list = [{"handle": h, "name": n} for h, n in sorted(found_map.items())]
+    save_json(cache_file, discovered_list)
+    return [(item["handle"], item["name"]) for item in discovered_list]
+
+
+async def build_sources_async(client: httpx.AsyncClient) -> list[tuple]:
     items = list(BASE_SOURCES)
     seen_ids = {s[0] for s in items}
     seen_urls = {s[2].rstrip("/") for s in items}
@@ -516,16 +333,18 @@ def build_sources() -> list[tuple]:
             seen_urls.add(norm_u)
             items.append((sid, name, url, kind, lang, req_setup))
 
-    for handle, title in TELEGRAM_CHANNELS:
-        add_src(f"tg_{handle}", title, f"https://t.me/s/{handle}", "telegram", "RU/EN", False)
+    discovered_tg = await discover_telegram_handles_from_web(client)
+    all_tg = list(TELEGRAM_CHANNELS) + load_extra_telegram_handles() + discovered_tg
+    for handle, title in all_tg:
+        clean_h = handle.strip().lstrip("@").lower()
+        if re.fullmatch(r"[a-z0-9_]{4,32}", clean_h):
+            add_src(f"tg_{clean_h}", title, f"https://t.me/s/{clean_h}", "telegram", "RU/EN", False)
 
     for sid, name, url, kind, lang in REAL_COMPANIES_AND_VENUES:
         add_src(sid, name, url, kind, lang, False)
 
     return items
 
-
-SOURCES = build_sources()
 
 CANONICAL_EMPLOYERS = {
     "prime_line": ("Prime Line Agency", "https://www.primelineagency.com", True, ["prime line"]),
@@ -614,10 +433,42 @@ def sanitize_genres(raw_genres, fallback_text: str = "") -> list[str]:
     return result
 
 
+def make_ru_fallback_title(title_line: str, ctype: str, genres: list[str]) -> str:
+    if re.search(r"[а-яА-ЯёЁ]", title_line):
+        return title_line
+    type_ru = {
+        "cruise": "Круизный контракт",
+        "park": "Контракт в парке развлечений",
+        "tour": "Гастрольный контракт",
+        "show": "Шоу-контракт",
+        "season": "Сезонный контракт",
+        "gig": "Разовый контракт",
+    }.get(ctype, "Танцевальный контракт")
+    genre_ru = {
+        "ballroom": "Бальные танцы",
+        "latin": "Латина",
+        "standard": "Стандарт",
+        "classical": "Классика / Балет",
+        "neoclassical": "Неоклассика",
+        "contemporary": "Контемп",
+        "modern": "Модерн",
+        "jazz": "Джаз",
+        "hiphop": "Хип-хоп / Стрит",
+        "musical": "Мюзикл",
+        "show": "Шоу",
+        "acro": "Акробатика / Цирк",
+        "kpop": "K-pop",
+        "folk": "Народные",
+    }.get(genres[0] if genres else "show", "Танцы")
+    clean_short = re.sub(r"\s+", " ", title_line).strip()[:75]
+    return f"{type_ru} ({genre_ru}): {clean_short}" if clean_short else f"{type_ru} — {genre_ru}"
+
+
 def is_junk_page_text(low: str) -> bool:
     return any(m in low for m in (
         "cookie policy", "privacy policy", "accept all cookies", "search results",
-        "no matching jobs", "sign in to continue", "create an account to view", "enable javascript"
+        "no matching jobs", "sign in to continue", "create an account to view", "enable javascript",
+        "download telegram", "view in telegram", "open in telegram"
     ))
 
 
@@ -625,26 +476,25 @@ def is_expired_text(low: str) -> bool:
     return any(m in low for m in ("closed audition", "audition closed", "positions filled", "casting closed"))
 
 
-def parse_telegram_html(raw: str, sid: str, name: str, url: str) -> list[dict]:
+def parse_telegram_html(raw: str, sid: str, name: str, url: str) -> tuple[list[dict], bool]:
     soup = BeautifulSoup(raw, "html.parser")
+    has_channel_header = bool(soup.select_one(".tgme_channel_info, .tgme_page_title"))
+    wraps = list(reversed(soup.select(".tgme_widget_message_wrap")))
+    is_live = has_channel_header or len(wraps) > 0
     out = []
-    for wrap in reversed(soup.select(".tgme_widget_message_wrap")):
+    for wrap in wraps:
         el = wrap.select_one(".tgme_widget_message_text")
         if not el:
             continue
         txt = el.get_text("\n", strip=True)
-        if len(txt) > 30 and not is_expired_text(txt.lower()):
+        low = txt.lower()
+        if len(txt) > 30 and not is_expired_text(low) and not is_junk_page_text(low):
             lnk_el = wrap.select_one(".tgme_widget_message_date")
             link = lnk_el["href"] if lnk_el and lnk_el.has_attr("href") else url
             out.append({"text": txt[:3000], "link": link, "hash": sha(txt), "src_id": sid, "src_name": name, "src_url": url})
         if len(out) >= 40:
             break
-    if not out and len(raw) > 200:
-        blocks = [b.strip() for b in re.split(r"\n{2,}", raw) if len(b.strip()) > 60]
-        for b in blocks[:25]:
-            if not is_expired_text(b.lower()) and not is_junk_page_text(b.lower()):
-                out.append({"text": b[:2000], "link": url, "hash": sha(b), "src_id": sid, "src_name": name, "src_url": url})
-    return out
+    return out, is_live
 
 
 async def fetch_via_mirror(client: httpx.AsyncClient, url: str, ua: str) -> str:
@@ -655,7 +505,7 @@ async def fetch_via_mirror(client: httpx.AsyncClient, url: str, ua: str) -> str:
     return ""
 
 
-async def fetch_source(client: httpx.AsyncClient, src: tuple) -> list[dict]:
+async def fetch_source(client: httpx.AsyncClient, src: tuple) -> tuple[list[dict], bool]:
     sid, name, url, kind, lang, req_setup = src
     if kind == "meta_api":
         tok = os.getenv("META_ACCESS_TOKEN", "").strip()
@@ -670,7 +520,7 @@ async def fetch_source(client: httpx.AsyncClient, src: tuple) -> list[dict]:
                 msg = (row.get("message") or "").strip()
                 if len(msg) > 25:
                     out.append({"text": msg[:3000], "link": row.get("permalink_url") or url, "hash": sha(msg), "src_id": sid, "src_name": name, "src_url": url})
-        return out
+        return out, True
 
     if req_setup:
         raise RuntimeError(f"requires-setup: {name}")
@@ -685,21 +535,14 @@ async def fetch_source(client: httpx.AsyncClient, src: tuple) -> list[dict]:
     }
 
     if kind == "telegram":
-        out = []
         try:
             resp = await client.get(url, headers=extra_headers, follow_redirects=True, timeout=9.0)
             if resp.status_code == 200:
-                out = parse_telegram_html(resp.text, sid, name, url)
+                posts, is_live = parse_telegram_html(resp.text, sid, name, url)
+                return posts, is_live
         except Exception:
             pass
-        if not out:
-            try:
-                mirror_txt = await fetch_via_mirror(client, url, extra_headers["User-Agent"])
-                if mirror_txt:
-                    out = parse_telegram_html(mirror_txt, sid, name, url)
-            except Exception:
-                pass
-        return out
+        return [], False
 
     raw = ""
     try:
@@ -728,7 +571,7 @@ async def fetch_source(client: httpx.AsyncClient, src: tuple) -> list[dict]:
             for e in feed.entries[:40] if len((e.get("title", "") + e.get("summary", "")).strip()) > 30
         ]
         if items:
-            return items
+            return items, True
 
     soup = BeautifulSoup(raw, "html.parser")
     for bad in soup(["script", "style", "noscript", "svg"]):
@@ -787,7 +630,7 @@ async def fetch_source(client: httpx.AsyncClient, src: tuple) -> list[dict]:
         body_txt = soup.get_text(" ", strip=True)[:2000]
         add_candidate(body_txt, url)
 
-    return out
+    return out, True
 
 
 def heuristic_extract(raw_item: dict) -> dict | None:
@@ -802,7 +645,7 @@ def heuristic_extract(raw_item: dict) -> dict | None:
     if not any(m in low for m in dance_markers):
         return None
 
-    genres = sanitize_genres([], txt)
+    genres = sanitize_genres([], f"{raw_item['src_name']} {txt}")
     ctype, region = "other", "other"
     if any(k in low for k in ("cruise", "ship", "liner", "круиз", "лайнер")):
         ctype, region = "cruise", "cruise_global"
@@ -819,12 +662,13 @@ def heuristic_extract(raw_item: dict) -> dict | None:
     period = "week" if any(w in low for w in ("/wk", "per week", "p/w", "weekly", "в неделю")) else "month"
     plausible = [float(x.replace(",", "")) for x in re.findall(r"(?:\$|€|£)\s*(\d{3,5}(?:,\d{3})?)", txt) if 150 <= float(x.replace(",", "")) <= 25000]
     title_line = re.split(r"[.!?\n]", txt)[0][:110].strip() or raw_item["src_name"]
+    title_ru = make_ru_fallback_title(title_line, ctype, genres)
 
     return {
         "is_dance_contract": True,
         "source_language": "ru" if re.search(r"[а-яА-ЯёЁ]", txt) else "en",
         "title_en": title_line,
-        "title_ru": title_line,
+        "title_ru": title_ru,
         "employer": raw_item["src_name"],
         "country": "",
         "city": "",
@@ -984,16 +828,18 @@ def normalize_record(h: str, ext: dict, raw_item: dict, fx: dict, now_iso: str) 
     if not site:
         flags.append("no_official_website")
     badges = (["High pay"] if tvs >= 3500 else []) + (["Verified"] if verified and not flags else (["Caution"] if flags else []))
-    genres = sanitize_genres(ext.get("genres"), f"{ext.get('title_en', '')} {ext.get('title_ru', '')} {raw_item['text']}")
+    genres = sanitize_genres(ext.get("genres"), f"{raw_item['src_name']} {ext.get('title_en', '')} {ext.get('title_ru', '')} {raw_item['text']}")
     title_en = (ext.get("title_en") or ext.get("title_ru") or "Dance Contract").strip()
-    title_ru = (ext.get("title_ru") or ext.get("title_en") or "Контракт для танцоров").strip()
+    raw_ru = (ext.get("title_ru") or "").strip()
+    ctype = ext.get("contract_type") or "other"
+    title_ru = raw_ru if (raw_ru and re.search(r"[а-яА-ЯёЁ]", raw_ru)) else make_ru_fallback_title(title_en, ctype, genres)
 
     return {
         "id": h[:12], "is_demo": False,
         "title": {"en": title_en, "ru": title_ru},
         "employer": emp_name, "employer_canonical": emp_id,
         "location": {"country": ext.get("country") or "", "city": ext.get("city") or "", "region": ext.get("region") or "other"},
-        "genres": genres, "contract_type": ext.get("contract_type") or "other", "couple": ext.get("couple"),
+        "genres": genres, "contract_type": ctype, "couple": ext.get("couple"),
         "compensation": {"amount_min": comp.get("amount_min"), "amount_max": comp.get("amount_max"), "currency": curr, "period": period, "usd_month_base": usd_month},
         "benefits": {"housing": ben.get("housing"), "flights": ben.get("flights"), "meals": ben.get("meals"), "visa_sponsored": ben.get("visa_sponsored"), "visa_type": ben.get("visa_type") or ""},
         "total_value_score": tvs, "badges": badges, "dates": ext.get("dates") or {"start": "", "duration_months": None, "deadline": ""},
@@ -1039,26 +885,29 @@ async def main():
     except Exception:
         pass
 
-    sem = asyncio.Semaphore(16)
-
-    async def bounded_fetch(client: httpx.AsyncClient, src: tuple):
-        sid, name, url, kind, lang, req_setup = src
-        async with sem:
-            try:
-                rows = await fetch_source(client, src)
-                if rows:
-                    st, note = "online", ""
-                elif kind == "telegram" or req_setup:
-                    st, note = "requires-setup", "Preview unavailable / private or restricted"
-                else:
-                    st, note = "online", "0 matching items"
-                return rows, {"id": sid, "name": name, "url": url, "lang": lang, "status": st, "count": len(rows), "updated_at": now_iso, "note": note}
-            except Exception as e:
-                st = "requires-setup" if ("requires-setup" in str(e) or req_setup or kind == "telegram") else "error"
-                return [], {"id": sid, "name": name, "url": url, "lang": lang, "status": st, "count": 0, "updated_at": now_iso, "note": str(e)[:150]}
-
     async with httpx.AsyncClient(timeout=14.0) as client:
-        results = await asyncio.gather(*(bounded_fetch(client, s) for s in SOURCES))
+        sources = await build_sources_async(client)
+        sem = asyncio.Semaphore(16)
+
+        async def bounded_fetch(src: tuple):
+            sid, name, url, kind, lang, req_setup = src
+            async with sem:
+                try:
+                    rows, is_live = await fetch_source(client, src)
+                    if rows:
+                        st, note = "online", ""
+                    elif kind == "telegram" and not is_live:
+                        st, note = "offline", "Channel not found or web preview disabled"
+                    elif kind == "telegram" or req_setup:
+                        st, note = "requires-setup", "Preview unavailable / private or restricted"
+                    else:
+                        st, note = "online", "0 matching items"
+                    return rows, {"id": sid, "name": name, "url": url, "lang": lang, "status": st, "count": len(rows), "updated_at": now_iso, "note": note}
+                except Exception as e:
+                    st = "requires-setup" if ("requires-setup" in str(e) or req_setup) else "error"
+                    return [], {"id": sid, "name": name, "url": url, "lang": lang, "status": st, "count": 0, "updated_at": now_iso, "note": str(e)[:150]}
+
+        results = await asyncio.gather(*(bounded_fetch(s) for s in sources))
 
     collected, health = [], []
     for rows, h_item in results:
@@ -1111,7 +960,7 @@ async def main():
     save_json(CACHE_DIR / "seen_hashes.json", seen)
     save_json(DATA_DIR / "meta.json", {
         "last_updated": now_iso, "is_demo_mode": False,
-        "gemini_used": gemini_used, "total": len(final_contracts), "sources_total": len(SOURCES)
+        "gemini_used": gemini_used, "total": len(final_contracts), "sources_total": len(sources)
     })
 
     (DOCS_DIR / "data").mkdir(parents=True, exist_ok=True)
