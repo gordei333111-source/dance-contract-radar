@@ -585,151 +585,471 @@ PWA_HTML = """<!DOCTYPE html>
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="theme-color" content="#0A0A0B" />
+  <meta name="theme-color" content="#000000" />
   <link rel="manifest" href="manifest.json" />
-  <title>Dance Contract Radar — PWA</title>
+  <title>Dance Contract Radar</title>
   <style>
     :root {
-      --bg: #0A0A0B; --surface: #121216; --surface-2: #18181F;
-      --border: rgba(229, 193, 88, 0.24); --gold: #E5C158;
-      --gold-grad: linear-gradient(135deg, #F6E27A 0%, #D4AF37 52%, #9A7418 100%);
-      --text: #F5F3EE; --muted: #A7A298; --ok: #38C172; --warn: #F59E0B; --bad: #EF4444;
+      --bg: #000000;
+      --elevated: #1C1C1E;
+      --elevated-2: #2C2C2E;
+      --glass: rgba(28, 28, 30, 0.78);
+      --glass-border: rgba(255, 255, 255, 0.12);
+      --hairline: rgba(255, 255, 255, 0.09);
+      --label: #FFFFFF;
+      --secondary: rgba(235, 235, 245, 0.62);
+      --tertiary: rgba(235, 235, 245, 0.38);
+      --accent: #0A84FF;
+      --accent-soft: rgba(10, 132, 255, 0.16);
+      --green: #30D158;
+      --green-soft: rgba(48, 209, 88, 0.16);
+      --amber: #FF9F0A;
+      --amber-soft: rgba(255, 159, 10, 0.16);
+      --red: #FF453A;
+      --red-soft: rgba(255, 69, 58, 0.16);
+      --shadow: 0 10px 30px rgba(0, 0, 0, 0.45);
     }
-    * { box-sizing: border-box; }
+
+    @media (prefers-color-scheme: light) {
+      :root:not(.force-dark) {
+        --bg: #F2F2F7;
+        --elevated: #FFFFFF;
+        --elevated-2: #F2F2F7;
+        --glass: rgba(255, 255, 255, 0.82);
+        --glass-border: rgba(60, 60, 67, 0.14);
+        --hairline: rgba(60, 60, 67, 0.12);
+        --label: #000000;
+        --secondary: rgba(60, 60, 67, 0.68);
+        --tertiary: rgba(60, 60, 67, 0.44);
+        --accent: #007AFF;
+        --accent-soft: rgba(0, 122, 255, 0.12);
+        --green: #248A3D;
+        --green-soft: rgba(36, 138, 61, 0.12);
+        --amber: #C93400;
+        --amber-soft: rgba(255, 149, 0, 0.14);
+        --red: #D70015;
+        --red-soft: rgba(255, 59, 48, 0.12);
+        --shadow: 0 8px 24px rgba(0, 0, 0, 0.06);
+      }
+    }
+
+    * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
     html { scroll-behavior: smooth; }
     body {
-      margin: 0; background: var(--bg); color: var(--text);
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; line-height: 1.45;
-      background-image: radial-gradient(circle at 12% 0%, rgba(212,175,55,0.09), transparent 42%);
+      margin: 0;
+      background: var(--bg);
+      color: var(--label);
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Inter", system-ui, sans-serif;
+      line-height: 1.45;
+      -webkit-font-smoothing: antialiased;
     }
-    header {
-      position: sticky; top: 0; z-index: 30; background: rgba(10,10,11,0.95);
-      backdrop-filter: blur(10px); border-bottom: 1px solid var(--border);
-      padding: 10px 16px; display: flex; flex-wrap: wrap; gap: 8px; align-items: center; justify-content: space-between;
-    }
-    .brand-title {
-      font-size: 1.2rem; font-weight: 800; letter-spacing: 0.03em; margin: 0;
-      background: var(--gold-grad); -webkit-background-clip: text; -webkit-text-fill-color: transparent;
-    }
-    .meta-bar { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; font-size: 0.82rem; color: var(--muted); }
-    button, select, input {
-      min-height: 38px; border-radius: 10px; border: 1px solid var(--border);
-      background: var(--surface-2); color: var(--text); padding: 0 10px; font-size: 0.85rem;
-    }
-    button { cursor: pointer; font-weight: 600; }
-    button:hover, select:hover, input:focus { border-color: var(--gold); outline: none; }
-    .btn-gold { background: var(--gold-grad); color: #0A0A0B; border: none; }
-    .btn-live.on { background: #163322; border-color: var(--ok); color: var(--ok); }
 
-    .container { max-width: 1440px; margin: 0 auto; padding: 12px 16px 88px; }
-    .presets { display: flex; gap: 8px; overflow-x: auto; padding-bottom: 8px; margin-bottom: 10px; }
-    .preset-chip { white-space: nowrap; flex-shrink: 0; }
-    .preset-chip.active { background: var(--gold-grad); color: #0A0A0B; border: none; }
+    .num { font-variant-numeric: tabular-nums; }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 30;
+      background: var(--glass);
+      backdrop-filter: saturate(180%) blur(24px);
+      -webkit-backdrop-filter: saturate(180%) blur(24px);
+      border-bottom: 1px solid var(--hairline);
+      padding: 12px 20px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .brand-title {
+      font-size: 1.25rem;
+      font-weight: 700;
+      letter-spacing: -0.022em;
+      margin: 0;
+      color: var(--label);
+    }
+
+    .meta-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+      font-size: 0.8rem;
+      color: var(--secondary);
+    }
+
+    button, select, input {
+      min-height: 36px;
+      border-radius: 10px;
+      border: 1px solid var(--glass-border);
+      background: var(--elevated-2);
+      color: var(--label);
+      padding: 0 12px;
+      font-size: 0.84rem;
+      font-family: inherit;
+      transition: background-color 0.16s ease, border-color 0.16s ease, transform 0.12s ease;
+    }
+
+    button {
+      font-weight: 590;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+    }
+
+    button:active { transform: scale(0.98); }
+    button:hover, select:hover, input:focus { border-color: var(--accent); outline: none; }
+
+    .btn-primary {
+      background: var(--accent);
+      color: #FFFFFF;
+      border-color: var(--accent);
+    }
+
+    .btn-live.on {
+      background: var(--green-soft);
+      border-color: var(--green);
+      color: var(--green);
+    }
+
+    .container {
+      max-width: 1380px;
+      margin: 0 auto;
+      padding: 16px 20px 92px;
+    }
+
+    .presets {
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      padding-bottom: 10px;
+      margin-bottom: 12px;
+      scrollbar-width: none;
+    }
+    .presets::-webkit-scrollbar { display: none; }
+
+    .preset-chip {
+      white-space: nowrap;
+      flex-shrink: 0;
+      border-radius: 999px;
+      min-height: 32px;
+      padding: 0 14px;
+      font-size: 0.8rem;
+      background: var(--elevated);
+    }
+
+    .preset-chip.active {
+      background: var(--accent);
+      color: #FFFFFF;
+      border-color: var(--accent);
+    }
 
     .nav-strip {
-      display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; align-items: center; justify-content: space-between;
-      background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 8px 10px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 14px;
+      align-items: center;
+      justify-content: space-between;
+      background: var(--elevated);
+      border: 1px solid var(--hairline);
+      border-radius: 14px;
+      padding: 8px 10px;
+      box-shadow: var(--shadow);
     }
+
     .nav-group { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
-    .nav-btn.active { border-color: var(--gold); color: var(--gold); background: rgba(229,193,88,0.12); }
+
+    .nav-btn {
+      background: transparent;
+      border-color: transparent;
+      color: var(--secondary);
+      border-radius: 9px;
+    }
+
+    .nav-btn.active {
+      background: var(--accent-soft);
+      color: var(--accent);
+      border-color: transparent;
+    }
 
     .filters-panel {
-      background: var(--surface); border: 1px solid var(--border); border-radius: 14px;
-      padding: 12px; margin-bottom: 10px; display: grid; grid-template-columns: repeat(auto-fill, minmax(185px, 1fr)); gap: 10px;
+      background: var(--elevated);
+      border: 1px solid var(--hairline);
+      border-radius: 18px;
+      padding: 16px;
+      margin-bottom: 12px;
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(195px, 1fr));
+      gap: 12px;
+      box-shadow: var(--shadow);
     }
-    .field { display: flex; flex-direction: column; gap: 4px; font-size: 0.75rem; color: var(--muted); }
-    .field input[type="range"] { padding: 0; min-height: 32px; accent-color: var(--gold); }
+
+    .field {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+      font-size: 0.74rem;
+      font-weight: 500;
+      color: var(--secondary);
+    }
+
+    .field input[type="range"] {
+      padding: 0;
+      min-height: 32px;
+      background: transparent;
+      border: none;
+      accent-color: var(--accent);
+    }
+
     .multi-genres {
-      display: flex; flex-wrap: wrap; gap: 5px; max-height: 76px; overflow-y: auto;
-      background: var(--surface-2); border: 1px solid var(--border); border-radius: 10px; padding: 6px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px;
+      max-height: 78px;
+      overflow-y: auto;
+      background: var(--elevated-2);
+      border: 1px solid var(--glass-border);
+      border-radius: 10px;
+      padding: 6px;
     }
+
     .genre-pill {
-      display: inline-flex; align-items: center; gap: 4px; font-size: 0.74rem; color: var(--text);
-      padding: 2px 7px; border-radius: 8px; background: rgba(255,255,255,0.04); cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      font-size: 0.74rem;
+      color: var(--label);
+      padding: 3px 8px;
+      border-radius: 7px;
+      background: var(--elevated);
+      cursor: pointer;
     }
-    .genre-pill input { min-height: auto; width: auto; margin: 0; padding: 0; }
 
-    .active-filters-bar { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 12px; align-items: center; }
+    .genre-pill input { min-height: auto; width: auto; margin: 0; padding: 0; accent-color: var(--accent); }
+
+    .active-filters-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 14px;
+      align-items: center;
+    }
+
     .active-chip {
-      display: inline-flex; align-items: center; gap: 6px; font-size: 0.75rem;
-      background: rgba(229,193,88,0.14); border: 1px solid var(--border); color: var(--gold);
-      border-radius: 999px; padding: 4px 10px; cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.75rem;
+      min-height: 28px;
+      padding: 0 11px;
+      background: var(--accent-soft);
+      border: 1px solid transparent;
+      color: var(--accent);
+      border-radius: 999px;
+      cursor: pointer;
     }
 
-    .kpi-strip { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; margin-bottom: 12px; }
-    .kpi-box { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 10px 12px; }
-    .kpi-label { font-size: 0.72rem; color: var(--muted); }
-    .kpi-num { font-size: 1.08rem; font-weight: 800; color: var(--gold); margin-top: 2px; }
+    .kpi-strip {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+      gap: 12px;
+      margin-bottom: 14px;
+    }
 
-    .summary-line { font-size: 0.84rem; color: var(--muted); margin-bottom: 10px; display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
-    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); gap: 14px; }
+    .kpi-box {
+      background: var(--elevated);
+      border: 1px solid var(--hairline);
+      border-radius: 16px;
+      padding: 14px 16px;
+      box-shadow: var(--shadow);
+    }
+
+    .kpi-label { font-size: 0.74rem; color: var(--secondary); font-weight: 500; }
+    .kpi-num { font-size: 1.35rem; font-weight: 700; letter-spacing: -0.02em; color: var(--label); margin-top: 4px; }
+
+    .summary-line {
+      font-size: 0.84rem;
+      color: var(--secondary);
+      margin-bottom: 12px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(345px, 1fr));
+      gap: 16px;
+    }
+
     .card {
-      background: linear-gradient(160deg, rgba(24,24,31,0.97), rgba(14,14,18,0.99));
-      border: 1px solid var(--border); border-radius: 16px; padding: 14px; display: flex; flex-direction: column; gap: 9px;
+      background: var(--elevated);
+      border: 1px solid var(--hairline);
+      border-radius: 20px;
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      box-shadow: var(--shadow);
+      transition: transform 0.18s ease, border-color 0.18s ease;
     }
-    .card.is-new { border-color: var(--gold); box-shadow: 0 0 0 1px rgba(229,193,88,0.28); }
-    .badges { display: flex; flex-wrap: wrap; gap: 5px; }
+
+    .card:hover { transform: translateY(-2px); border-color: var(--glass-border); }
+    .card.is-new { border-color: var(--accent); }
+
+    .badges { display: flex; flex-wrap: wrap; gap: 6px; }
+
     .badge {
-      font-size: 0.7rem; font-weight: 700; padding: 2px 8px; border-radius: 999px;
-      border: 1px solid var(--border); background: rgba(229,193,88,0.1); color: var(--gold);
+      font-size: 0.7rem;
+      font-weight: 600;
+      padding: 3px 9px;
+      border-radius: 999px;
+      background: var(--elevated-2);
+      color: var(--secondary);
+      border: 1px solid var(--hairline);
     }
-    .badge.warn { color: var(--warn); border-color: rgba(245,158,11,0.4); background: rgba(245,158,11,0.1); }
-    .badge.demo { color: #93C5FD; border-color: rgba(147,197,253,0.35); background: rgba(59,130,246,0.12); }
+
+    .badge.accent { background: var(--accent-soft); color: var(--accent); border-color: transparent; }
+    .badge.ok { background: var(--green-soft); color: var(--green); border-color: transparent; }
+    .badge.warn { background: var(--amber-soft); color: var(--amber); border-color: transparent; }
 
     .info-grid {
-      display: grid; grid-template-columns: repeat(2, 1fr); gap: 6px;
-      background: rgba(10,10,12,0.6); border: 1px solid rgba(255,255,255,0.06); border-radius: 10px; padding: 8px 10px; font-size: 0.79rem;
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 8px;
+      background: var(--elevated-2);
+      border-radius: 14px;
+      padding: 10px 12px;
+      font-size: 0.8rem;
     }
-    .info-cell span { color: var(--muted); display: block; font-size: 0.69rem; }
-    .score-box { display: flex; justify-content: space-between; align-items: baseline; border-top: 1px solid rgba(255,255,255,0.06); padding-top: 8px; }
-    .score-val { font-size: 1.12rem; font-weight: 800; color: var(--gold); }
-    .dossier { background: rgba(10,10,11,0.65); border: 1px solid rgba(255,255,255,0.07); border-radius: 10px; padding: 9px; font-size: 0.78rem; }
-    .dossier-cols { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 5px; }
-    .actions { display: flex; flex-wrap: wrap; gap: 7px; margin-top: auto; }
+
+    .info-cell span { color: var(--tertiary); display: block; font-size: 0.69rem; margin-bottom: 2px; }
+
+    .score-box {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      border-top: 1px solid var(--hairline);
+      padding-top: 10px;
+      gap: 10px;
+    }
+
+    .score-val { font-size: 1.2rem; font-weight: 700; letter-spacing: -0.02em; color: var(--green); }
+
+    .dossier {
+      background: var(--elevated-2);
+      border-radius: 14px;
+      padding: 12px;
+      font-size: 0.78rem;
+    }
+
+    .dossier-cols { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 6px; color: var(--secondary); }
+
+    .actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto; padding-top: 4px; }
     .actions button, .actions a {
-      min-height: 38px; display: inline-flex; align-items: center; justify-content: center;
-      text-decoration: none; border-radius: 10px; padding: 0 10px; font-size: 0.82rem;
-      border: 1px solid var(--border); background: var(--surface-2); color: var(--text);
+      min-height: 36px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      text-decoration: none;
+      border-radius: 10px;
+      padding: 0 12px;
+      font-size: 0.82rem;
+      border: 1px solid var(--glass-border);
+      background: var(--elevated-2);
+      color: var(--label);
     }
 
     .mobile-bottom-nav { display: none; }
+
     .undo-bar {
-      position: fixed; bottom: 68px; left: 50%; transform: translateX(-50%); z-index: 50;
-      background: #1B1A14; border: 1px solid var(--gold); border-radius: 12px; padding: 9px 14px; display: none; gap: 10px; align-items: center;
+      position: fixed;
+      bottom: 72px;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 50;
+      background: var(--glass);
+      backdrop-filter: saturate(180%) blur(20px);
+      border: 1px solid var(--glass-border);
+      border-radius: 14px;
+      padding: 10px 16px;
+      display: none;
+      gap: 12px;
+      align-items: center;
+      box-shadow: var(--shadow);
     }
+
     .modal-backdrop {
-      position: fixed; inset: 0; background: rgba(0,0,0,0.75); z-index: 60;
-      display: none; align-items: center; justify-content: center; padding: 16px;
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.55);
+      backdrop-filter: blur(8px);
+      z-index: 60;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
     }
-    .modal { background: var(--surface); border: 1px solid var(--border); border-radius: 16px; max-width: 540px; width: 100%; padding: 18px; display: flex; flex-direction: column; gap: 10px; }
+
+    .modal {
+      background: var(--elevated);
+      border: 1px solid var(--glass-border);
+      border-radius: 20px;
+      max-width: 520px;
+      width: 100%;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      box-shadow: var(--shadow);
+    }
+
     .health-table { width: 100%; border-collapse: collapse; font-size: 0.82rem; }
-    .health-table th, .health-table td { border-bottom: 1px solid rgba(255,255,255,0.08); padding: 7px; text-align: left; }
-    .st-online { color: var(--ok); } .st-error { color: var(--bad); } .st-requires-setup { color: var(--warn); }
+    .health-table th, .health-table td { border-bottom: 1px solid var(--hairline); padding: 9px 8px; text-align: left; }
+    .health-table th { color: var(--secondary); font-weight: 600; font-size: 0.75rem; }
+    .st-online { color: var(--green); }
+    .st-error { color: var(--red); }
+    .st-requires-setup { color: var(--amber); }
 
     @media (max-width: 768px) {
-      .container { padding-bottom: 92px; }
+      header { padding: 10px 14px; }
+      .container { padding: 12px 14px 96px; }
       .grid { grid-template-columns: 1fr; }
       .filters-panel { display: none; }
       .filters-panel.open { display: grid; }
       .mobile-bottom-nav {
-        display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px;
-        position: fixed; left: 0; right: 0; bottom: 0; z-index: 45;
-        background: rgba(12,12,15,0.97); backdrop-filter: blur(12px);
-        border-top: 1px solid var(--border); padding: 7px 10px;
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 6px;
+        position: fixed;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        z-index: 45;
+        background: var(--glass);
+        backdrop-filter: saturate(180%) blur(24px);
+        -webkit-backdrop-filter: saturate(180%) blur(24px);
+        border-top: 1px solid var(--hairline);
+        padding: 8px 10px;
       }
-      .mobile-bottom-nav button { min-height: 42px; font-size: 0.78rem; padding: 0 6px; }
+      .mobile-bottom-nav button { min-height: 40px; font-size: 0.78rem; padding: 0 6px; border-radius: 10px; }
     }
   </style>
 </head>
 <body id="top">
   <header>
     <div>
-      <h1 class="brand-title">DANCE CONTRACT RADAR</h1>
-      <div class="meta-bar">
+      <h1 class="brand-title">Dance Contract Radar</h1>
+      <div class="meta-bar num">
         <span id="t-freshness"></span>
-        <span id="t-new-count" class="badge"></span>
+        <span id="t-new-count" class="badge accent"></span>
         <span id="t-live-status" class="badge"></span>
-        <span id="t-offline-pill" class="badge" style="display:none">OFFLINE</span>
+        <span id="t-offline-pill" class="badge warn" style="display:none">OFFLINE</span>
       </div>
     </div>
     <div class="meta-bar">
@@ -755,7 +1075,7 @@ PWA_HTML = """<!DOCTYPE html>
         <button id="btn-toggle-filters"></button>
         <button id="btn-reset-filters"></button>
         <button id="btn-save-preset"></button>
-        <a href="#top" id="btn-up" style="text-decoration:none;border:1px solid var(--border);background:var(--surface-2);color:var(--text);border-radius:10px;padding:8px 10px;font-size:0.82rem;"></a>
+        <a href="#top" id="btn-up" style="text-decoration:none;border:1px solid var(--glass-border);background:var(--elevated-2);color:var(--label);border-radius:10px;padding:8px 12px;font-size:0.82rem;font-weight:590;"></a>
       </div>
     </div>
 
@@ -763,8 +1083,8 @@ PWA_HTML = """<!DOCTYPE html>
       <div class="field"><label id="lbl-search"></label><input id="f-search" type="search" /></div>
       <div class="field"><label id="lbl-source"></label><select id="f-source"></select></div>
       <div class="field"><label id="lbl-genres"></label><div class="multi-genres" id="f-genres-multi"></div></div>
-      <div class="field"><label id="lbl-region"></label><select id="f-region" onchange="rebuildRegionSelect()"></select></div>
-      <div class="field"><label><span id="lbl-minpay"></span>: <span id="v-minpay">0</span></label><input id="f-minpay" type="range" min="0" max="10000" step="100" value="0" /></div>
+      <div class="field"><label id="lbl-region"></label><select id="f-region"></select></div>
+      <div class="field"><label><span id="lbl-minpay"></span>: <span id="v-minpay" class="num">0</span></label><input id="f-minpay" type="range" min="0" max="10000" step="100" value="0" /></div>
       <div class="field"><label id="lbl-type"></label><select id="f-type"></select></div>
       <div class="field"><label id="lbl-couple"></label><select id="f-couple"></select></div>
       <div class="field"><label id="lbl-visa"></label><select id="f-visa"></select></div>
@@ -776,7 +1096,7 @@ PWA_HTML = """<!DOCTYPE html>
     </section>
 
     <div class="active-filters-bar" id="active-filters-bar"></div>
-    <div class="kpi-strip" id="kpi-strip"></div>
+    <div class="kpi-strip num" id="kpi-strip"></div>
     <div class="summary-line" id="contracts-summary"></div>
     <section id="view-contracts" class="grid"></section>
     <section id="view-tracker" style="display:none"></section>
@@ -787,18 +1107,18 @@ PWA_HTML = """<!DOCTYPE html>
 
   <div class="undo-bar" id="undo-bar">
     <span id="undo-text"></span>
-    <button class="btn-gold" id="btn-undo">Undo</button>
+    <button class="btn-primary" id="btn-undo">Undo</button>
   </div>
 
   <div class="modal-backdrop" id="profile-modal">
     <div class="modal">
-      <h3 id="pm-title"></h3>
+      <h3 id="pm-title" style="margin:0;font-size:1.05rem;font-weight:700;"></h3>
       <label class="field"><span id="pm-genres-lbl"></span><input id="p-genres" placeholder="latin, standard, ballroom" /></label>
       <label class="field"><span id="pm-height-lbl"></span><input id="p-height" type="number" placeholder="170" /></label>
       <label class="field"><span id="pm-age-lbl"></span><input id="p-age" type="number" placeholder="24" /></label>
       <label class="field"><span id="pm-pass-lbl"></span><input id="p-passports" placeholder="RU, EU, UA" /></label>
-      <div style="display:flex;gap:8px;justify-content:flex-end">
-        <button id="p-close"></button><button class="btn-gold" id="p-save"></button>
+      <div style="display:flex;gap:8px;justify-content:flex-end;margin-top:4px;">
+        <button id="p-close"></button><button class="btn-primary" id="p-save"></button>
       </div>
     </div>
   </div>
@@ -806,12 +1126,12 @@ PWA_HTML = """<!DOCTYPE html>
   <script>
     const I18N = {
       ru: {
-        docTitle: "Dance Contract Radar — PWA",
-        loading: "Загрузка...", updatedAgo: (h) => `данные обновлены ${h} ч назад`, noData: "нет данных",
-        newSinceVisit: (n) => `Новых с прошлого визита: ${n}`,
-        reload: "Обновить JSON", profile: "Профиль %",
+        docTitle: "Dance Contract Radar",
+        loading: "Загрузка...", updatedAgo: (h) => `обновлено ${h} ч назад`, noData: "нет данных",
+        newSinceVisit: (n) => `Новых: ${n}`,
+        reload: "Обновить", profile: "Профиль %",
         contracts: "Контракты", tracker: "Трекер заявок", sourcesTab: (n) => `Источники (${n})`,
-        filtersBtn: "Фильтры", resetAll: "Сбросить всё", savePreset: "+ Пресет", upBtn: "↑ Вверх",
+        filtersBtn: "Фильтры", resetAll: "Сбросить", savePreset: "+ Пресет", upBtn: "↑ Вверх",
         searchLbl: "Поиск", searchPh: "круиз, latin, Berlin...",
         sourceLbl: "Источник (предложений в скобках)", allSources: (n) => `Все источники (${n})`,
         genresLbl: "Жанры (можно выбрать несколько)", regionLbl: "Регион",
@@ -826,8 +1146,8 @@ PWA_HTML = """<!DOCTYPE html>
         sortLbl: "Сортировка", sortOpts: [["score", "Total Value Score (USD/мес)"], ["pay", "Базовый гонорар USD/мес"], ["deadline", "Ближайший дедлайн"]],
         activeFilters: (n) => `Активные фильтры (${n}):`,
         kpiTotal: "Всего контрактов", kpiPay: "Со ставкой / оплатой", kpiCouple: "Для пар (Couple)", kpiLive: "Живых источников",
-        shownSummary: (a, b) => `Показано: <b>${a}</b> из <b>${b}</b>`, showHidden: (n) => `Показать скрытые (${n})`,
-        emptyContracts: "Нет контрактов по текущим фильтрам. Нажмите «Все контракты» или «Сбросить всё».",
+        shownSummary: (a, b) => `Показано: <b class="num">${a}</b> из <b class="num">${b}</b>`, showHidden: (n) => `Показать скрытые (${n})`,
+        emptyContracts: "Нет контрактов по текущим фильтрам. Нажмите «Все контракты» или «Сбросить».",
         genresCard: "Жанры", locCard: "Локация / Регион", basePayCard: "Базовая ставка", notSpecified: "Не указана",
         condCard: "Условия", housingShort: "Жильё", visaShort: "Виза", flightsShort: "Перелёт",
         tvsLabel: "Total Value Score", dossierTitle: "Досье работодателя", noReviews: "— (источники не найдены)",
@@ -852,12 +1172,12 @@ PWA_HTML = """<!DOCTYPE html>
         statuses: { saved: "Сохранено", applied: "Отправлено", audition: "Прослушивание", offer: "Оффер", rejected: "Отказ" }
       },
       en: {
-        docTitle: "Dance Contract Radar — PWA",
+        docTitle: "Dance Contract Radar",
         loading: "Loading...", updatedAgo: (h) => `updated ${h}h ago`, noData: "no data",
-        newSinceVisit: (n) => `New since last visit: ${n}`,
-        reload: "Reload JSON", profile: "Profile %",
+        newSinceVisit: (n) => `New: ${n}`,
+        reload: "Reload", profile: "Profile %",
         contracts: "Contracts", tracker: "Tracker", sourcesTab: (n) => `Sources (${n})`,
-        filtersBtn: "Filters", resetAll: "Reset all", savePreset: "+ Preset", upBtn: "↑ Top",
+        filtersBtn: "Filters", resetAll: "Reset", savePreset: "+ Preset", upBtn: "↑ Top",
         searchLbl: "Search", searchPh: "cruise, latin, Berlin...",
         sourceLbl: "Source (offers count in brackets)", allSources: (n) => `All sources (${n})`,
         genresLbl: "Genres (multi-select)", regionLbl: "Region",
@@ -872,8 +1192,8 @@ PWA_HTML = """<!DOCTYPE html>
         sortLbl: "Sort by", sortOpts: [["score", "Total Value Score (USD/mo)"], ["pay", "Base pay USD/mo"], ["deadline", "Nearest deadline"]],
         activeFilters: (n) => `Active filters (${n}):`,
         kpiTotal: "Total contracts", kpiPay: "With salary / pay", kpiCouple: "Couples", kpiLive: "Online sources",
-        shownSummary: (a, b) => `Showing: <b>${a}</b> of <b>${b}</b>`, showHidden: (n) => `Show hidden (${n})`,
-        emptyContracts: "No contracts match current filters. Click 'All contracts' or 'Reset all'.",
+        shownSummary: (a, b) => `Showing: <b class="num">${a}</b> of <b class="num">${b}</b>`, showHidden: (n) => `Show hidden (${n})`,
+        emptyContracts: "No contracts match current filters. Click 'All contracts' or 'Reset'.",
         genresCard: "Genres", locCard: "Location / Region", basePayCard: "Base pay", notSpecified: "Not specified",
         condCard: "Benefits", housingShort: "Housing", visaShort: "Visa", flightsShort: "Flights",
         tvsLabel: "Total Value Score", dossierTitle: "Employer dossier", noReviews: "— (no sources found)",
@@ -1178,7 +1498,7 @@ PWA_HTML = """<!DOCTYPE html>
 
       const bar = document.getElementById("active-filters-bar");
       bar.innerHTML = chips.length
-        ? `<span style="font-size:0.76rem;color:var(--muted)">${d.activeFilters(chips.length)}</span>` + chips.map(([lbl], idx) =>
+        ? `<span style="font-size:0.76rem;color:var(--secondary)">${d.activeFilters(chips.length)}</span>` + chips.map(([lbl], idx) =>
             `<button class="active-chip" onclick="removeChip(${idx})">${lbl} ✕</button>`
           ).join("")
         : "";
@@ -1249,35 +1569,35 @@ PWA_HTML = """<!DOCTYPE html>
         const emp = state.employers[c.employer_canonical] || { positive_reviews: [], negative_reviews: [] };
         const dLeft = daysUntil(c.dates?.deadline);
         const dlBadge = dLeft !== null && dLeft >= 0 && dLeft <= 7 ? `<span class="badge warn">Closing soon (${dLeft}d)</span>` : (dLeft !== null && dLeft > 7 ? `<span class="badge">Deadline: ${c.dates.deadline}</span>` : "");
-        const badgesHtml = (c.badges || []).map(b => `<span class="badge ${b === "DEMO" ? "demo" : (b === "Caution" ? "warn" : "")}">${b}</span>`).join("") + dlBadge;
+        const badgesHtml = (c.badges || []).map(b => `<span class="badge ${b === "Verified" ? "ok" : (b === "Caution" ? "warn" : "accent")}">${b}</span>`).join("") + dlBadge;
         const basePay = c.compensation?.usd_month_base || 0;
         const posList = (emp.positive_reviews || []).length ? emp.positive_reviews.map(x => `<li>${x}</li>`).join("") : "<li>—</li>";
         const negList = (emp.negative_reviews || []).length ? emp.negative_reviews.map(x => `<li>${x}</li>`).join("") : "<li>—</li>";
         const hasAnyRev = (emp.positive_reviews || []).length || (emp.negative_reviews || []).length;
         const pct = matchScore(c), curStatus = state.tracker[c.id] || "";
-        const srcLinks = (c.sources || []).map(s => `<a href="${s.url}" target="_blank" rel="noopener">${s.name} (${counts.get(s.name) ?? 1})</a>`).join(" · ");
+        const srcLinks = (c.sources || []).map(s => `<a href="${s.url}" target="_blank" rel="noopener" style="color:var(--accent);text-decoration:none;">${s.name} (${counts.get(s.name) ?? 1})</a>`).join(" · ");
 
         return `
           <article class="card ${isNew ? "is-new" : ""}">
-            <div class="badges">${isNew ? `<span class="badge">NEW</span>` : ""}${pct !== null ? `<span class="badge">${pct}% match</span>` : ""}${badgesHtml}</div>
-            <div><div style="font-size:1.02rem;font-weight:700">${title}</div><div style="color:var(--muted);font-size:0.84rem">${c.employer} · ${c.contract_type} ${c.couple ? "· Couple" : ""}</div></div>
+            <div class="badges">${isNew ? `<span class="badge accent">NEW</span>` : ""}${pct !== null ? `<span class="badge ok">${pct}% match</span>` : ""}${badgesHtml}</div>
+            <div><div style="font-size:1.03rem;font-weight:650;letter-spacing:-0.015em;">${title}</div><div style="color:var(--secondary);font-size:0.83rem;margin-top:2px;">${c.employer} · ${c.contract_type} ${c.couple ? "· Couple" : ""}</div></div>
             <div class="info-grid">
               <div class="info-cell"><span>${d.genresCard}</span>${(c.genres || []).map(g => d.genreNames[g] || g).join(", ") || "—"}</div>
               <div class="info-cell"><span>${d.locCard}</span>${[c.location?.city, c.location?.country].filter(Boolean).join(", ") || c.location?.region || "—"}</div>
-              <div class="info-cell"><span>${d.basePayCard}</span>${basePay > 0 ? `~$${Math.round(basePay)}/mo` : d.notSpecified}</div>
-              <div class="info-cell"><span>${d.condCard}</span>${d.housingShort}:${c.benefits?.housing ? "✓" : "—"} · ${d.visaShort}:${c.benefits?.visa_sponsored ? "✓" : "—"} · ${d.flightsShort}:${c.benefits?.flights ? "✓" : "—"}</div>
+              <div class="info-cell num"><span>${d.basePayCard}</span>${basePay > 0 ? `~$${Math.round(basePay)}/mo` : d.notSpecified}</div>
+              <div class="info-cell num"><span>${d.condCard}</span>${d.housingShort}:${c.benefits?.housing ? "✓" : "—"} · ${d.visaShort}:${c.benefits?.visa_sponsored ? "✓" : "—"} · ${d.flightsShort}:${c.benefits?.flights ? "✓" : "—"}</div>
             </div>
             <div class="score-box">
-              <div><div style="font-size:0.74rem;color:var(--muted)">${d.tvsLabel}</div><div class="score-val">~$${Math.round(c.total_value_score || 0)}/mo</div></div>
-              <div style="font-size:0.78rem;color:var(--muted)">${srcLinks}</div>
+              <div class="num"><div style="font-size:0.72rem;color:var(--secondary)">${d.tvsLabel}</div><div class="score-val">~$${Math.round(c.total_value_score || 0)}/mo</div></div>
+              <div style="font-size:0.78rem;color:var(--secondary);text-align:right;">${srcLinks}</div>
             </div>
             <div class="dossier">
-              <strong>${d.dossierTitle}</strong>${!hasAnyRev ? `<div style="color:var(--muted);margin-top:4px">${d.noReviews}</div>` : ""}
+              <strong style="font-weight:600;">${d.dossierTitle}</strong>${!hasAnyRev ? `<div style="color:var(--tertiary);margin-top:4px">${d.noReviews}</div>` : ""}
               <div class="dossier-cols">
-                <div><b>${d.posReviews}</b><ul style="margin:4px 0 0 16px;padding:0">${posList}</ul></div>
-                <div><b>${d.negReviews}</b><ul style="margin:4px 0 0 16px;padding:0">${negList}</ul></div>
+                <div><b style="color:var(--green)">${d.posReviews}</b><ul style="margin:4px 0 0 16px;padding:0">${posList}</ul></div>
+                <div><b style="color:var(--amber)">${d.negReviews}</b><ul style="margin:4px 0 0 16px;padding:0">${negList}</ul></div>
               </div>
-              ${(c.red_flags || []).length ? `<div style="color:var(--warn);margin-top:6px">Red flags: ${c.red_flags.join(", ")}</div>` : ""}
+              ${(c.red_flags || []).length ? `<div style="color:var(--red);margin-top:6px">Red flags: ${c.red_flags.join(", ")}</div>` : ""}
             </div>
             <div class="actions">
               <select onchange="setTrackerStatus('${c.id}', this.value)">
@@ -1300,9 +1620,9 @@ PWA_HTML = """<!DOCTYPE html>
     const renderTracker = () => {
       const d = L();
       const wrap = document.getElementById("view-tracker"), entries = Object.entries(state.tracker), stLabels = d.statuses;
-      wrap.innerHTML = !entries.length ? `<div class="card"><p>${d.trackerEmpty}</p></div>` : `<div class="grid">` + entries.map(([id, st]) => {
+      wrap.innerHTML = !entries.length ? `<div class="card"><p style="margin:0;color:var(--secondary)">${d.trackerEmpty}</p></div>` : `<div class="grid">` + entries.map(([id, st]) => {
         const c = state.contracts.find(x => x.id === id), title = c ? ((state.lang === "ru" ? c.title?.ru : c.title?.en) || c.title?.en) : id;
-        return `<div class="card"><span class="badge">${stLabels[st] || st}</span><strong>${title}</strong><span style="color:var(--muted)">${c?.employer || ""}</span></div>`;
+        return `<div class="card"><span class="badge accent">${stLabels[st] || st}</span><strong style="font-size:0.98rem">${title}</strong><span style="color:var(--secondary);font-size:0.83rem">${c?.employer || ""}</span></div>`;
       }).join("") + `</div>`;
     };
 
@@ -1315,7 +1635,7 @@ PWA_HTML = """<!DOCTYPE html>
         const cls = h.status === "online" ? "st-online" : (h.status === "requires-setup" ? "st-requires-setup" : "st-error");
         const hrs = h.updated_at ? Math.max(0, Math.round((Date.now() - new Date(h.updated_at)) / 3600000)) + " " + d.hoursShort : "—";
         const offers = counts.get(h.name) ?? (h.count ?? 0);
-        return `<tr><td>${h.name}</td><td>${h.lang || ""}</td><td class="${cls}"><b>${h.status}</b> (${d.findings}: ${h.count ?? 0})</td><td><b>${offers}</b></td><td>${hrs}</td><td><a href="${h.url}" target="_blank" style="color:var(--gold)">URL</a></td></tr>`;
+        return `<tr><td>${h.name}</td><td>${h.lang || ""}</td><td class="${cls}"><b>${h.status}</b> (${d.findings}: ${h.count ?? 0})</td><td class="num"><b>${offers}</b></td><td class="num">${hrs}</td><td><a href="${h.url}" target="_blank" style="color:var(--accent);text-decoration:none;">URL</a></td></tr>`;
       }).join("");
       document.getElementById("view-health").innerHTML = `<div class="card" style="overflow-x:auto"><table class="health-table"><thead><tr><th>${d.thSource}</th><th>${d.thLang}</th><th>${d.thStatus}</th><th>${d.thOffers}</th><th>${d.thUpdated}</th><th>${d.thLink}</th></tr></thead><tbody>${rows}</tbody></table></div>`;
     };
@@ -1397,10 +1717,10 @@ PWA_HTML = """<!DOCTYPE html>
 
 PWA_MANIFEST = json.dumps({
     "name": "Dance Contract Radar", "short_name": "ContractRadar", "start_url": "./index.html",
-    "display": "standalone", "background_color": "#0A0A0B", "theme_color": "#0A0A0B", "icons": []
+    "display": "standalone", "background_color": "#000000", "theme_color": "#000000", "icons": []
 }, indent=2)
 
-PWA_SW = """const CACHE_NAME = 'dcr-v5';
+PWA_SW = """const CACHE_NAME = 'dcr-v6';
 self.addEventListener('install', e => e.waitUntil(caches.open(CACHE_NAME).then(c => c.addAll(['./', './index.html', './manifest.json']))));
 self.addEventListener('fetch', e => e.respondWith(fetch(e.request).then(res => { const clone = res.clone(); caches.open(CACHE_NAME).then(c => c.put(e.request, clone)); return res; }).catch(() => caches.match(e.request))));
 """
@@ -1483,7 +1803,7 @@ async def fetch_source(client: httpx.AsyncClient, src: tuple) -> list[dict]:
 
     await asyncio.sleep(0.08)
     extra_headers = {
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+        "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
         "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
         "Accept-Language": "ru-RU,ru;q=0.9,en-US;q=0.8,en;q=0.7",
         "Referer": "https://t.me/" if kind == "telegram" else f"{parsed.scheme}://{parsed.netloc}/",
