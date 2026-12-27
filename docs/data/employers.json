@@ -554,18 +554,22 @@
   },
   "hong_kong_ballet": {
     "name": "Hong Kong Ballet",
-    "website": "https://www.hkballet.com/about-hkb/",
+    "website": "https://www.hkballet.com/pr-press-release/hong-kong-ballet-announces-residency-at-westk-performing-arts-centre-2026-27-season-hong-kong-bling-unveiled-at-regent-hong-kong-alongside-a-historic-new-dance-chapter-for-hong-kong/",
     "positive_reviews": [],
     "negative_reviews": [],
-    "reviews_status": "— (источники не найдены)",
+    "pos_count": 0,
+    "neg_count": 0,
+    "reviews_status": "No public web reviews found",
     "red_flags": []
   },
   "the_australian_ballet": {
     "name": "The Australian Ballet",
-    "website": "https://australianballet.com.au/support-us",
+    "website": "https://australianballet.com.au/season-packages",
     "positive_reviews": [],
     "negative_reviews": [],
-    "reviews_status": "— (источники не найдены)",
+    "pos_count": 0,
+    "neg_count": 0,
+    "reviews_status": "No public web reviews found",
     "red_flags": []
   },
   "the_national_ballet_of_canada": {
