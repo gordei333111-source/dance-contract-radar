@@ -421,23 +421,29 @@
     "website": "https://www.dubaiopera.com/en/events/dance/the-great-gatsby",
     "positive_reviews": [],
     "negative_reviews": [],
-    "reviews_status": "— (источники не найдены)",
+    "pos_count": 0,
+    "neg_count": 0,
+    "reviews_status": "No public web reviews found",
     "red_flags": []
   },
   "grand_audition": {
     "name": "Grand Audition",
-    "website": "https://www.grandaudition.net/directors",
+    "website": "https://www.grandaudition.net/application-information",
     "positive_reviews": [],
     "negative_reviews": [],
-    "reviews_status": "— (источники не найдены)",
+    "pos_count": 0,
+    "neg_count": 0,
+    "reviews_status": "No public web reviews found",
     "red_flags": []
   },
   "dance_usa_opportunities": {
     "name": "Dance/USA Opportunities",
-    "website": "https://www.danceusa.org/",
+    "website": "https://www.danceusa.org/leadership-learning",
     "positive_reviews": [],
     "negative_reviews": [],
-    "reviews_status": "— (источники не найдены)",
+    "pos_count": 0,
+    "neg_count": 0,
+    "reviews_status": "No public web reviews found",
     "red_flags": []
   },
   "dance_ireland_opportunities": {
@@ -461,7 +467,9 @@
     "website": "https://dansenshus.se/ditt-besok/vanliga-fragor/",
     "positive_reviews": [],
     "negative_reviews": [],
-    "reviews_status": "— (источники не найдены)",
+    "pos_count": 0,
+    "neg_count": 0,
+    "reviews_status": "No public web reviews found",
     "red_flags": []
   },
   "dansens_hus_oslo": {
@@ -526,10 +534,12 @@
   },
   "les_grands_ballets_canadiens": {
     "name": "Les Grands Ballets Canadiens",
-    "website": "https://grandsballets.com/en/national-centre-for-dance-therapy/services-for-the-public/",
+    "website": "https://grandsballets.com/en/national-centre-for-dance-therapy/training/",
     "positive_reviews": [],
     "negative_reviews": [],
-    "reviews_status": "— (источники не найдены)",
+    "pos_count": 0,
+    "neg_count": 0,
+    "reviews_status": "No public web reviews found",
     "red_flags": []
   },
   "dancing_opportunities__rss": {
@@ -554,7 +564,7 @@
   },
   "hong_kong_ballet": {
     "name": "Hong Kong Ballet",
-    "website": "https://www.hkballet.com/support-us/",
+    "website": "https://www.hkballet.com/pr-press-release/hong-kong-ballet-announces-residency-at-westk-performing-arts-centre-2026-27-season-hong-kong-bling-unveiled-at-regent-hong-kong-alongside-a-historic-new-dance-chapter-for-hong-kong/",
     "positive_reviews": [],
     "negative_reviews": [],
     "pos_count": 0,
@@ -564,7 +574,7 @@
   },
   "the_australian_ballet": {
     "name": "The Australian Ballet",
-    "website": "https://australianballet.com.au/season-packages",
+    "website": "https://australianballet.com.au/our-dancers",
     "positive_reviews": [],
     "negative_reviews": [],
     "pos_count": 0,
@@ -574,10 +584,12 @@
   },
   "the_national_ballet_of_canada": {
     "name": "The National Ballet of Canada",
-    "website": "https://national.ballet.ca/about-us/meet-us/",
+    "website": "https://national.ballet.ca/education-and-community/creative-action/citadel-dance-exchange/",
     "positive_reviews": [],
     "negative_reviews": [],
-    "reviews_status": "— (источники не найдены)",
+    "pos_count": 0,
+    "neg_count": 0,
+    "reviews_status": "No public web reviews found",
     "red_flags": []
   },
   "dancing_opportunities": {
@@ -983,6 +995,26 @@
   "kibbutz_contemporary_dance": {
     "name": "Kibbutz Contemporary Dance",
     "website": "https://www.kcdc.co.il/en/",
+    "positive_reviews": [],
+    "negative_reviews": [],
+    "pos_count": 0,
+    "neg_count": 0,
+    "reviews_status": "No public web reviews found",
+    "red_flags": []
+  },
+  "boston_ballet": {
+    "name": "Boston Ballet",
+    "website": "https://www.bostonballet.org/articulated-the-boston-ballet-podcast/",
+    "positive_reviews": [],
+    "negative_reviews": [],
+    "pos_count": 0,
+    "neg_count": 0,
+    "reviews_status": "No public web reviews found",
+    "red_flags": []
+  },
+  "kulturmanagement_tanz": {
+    "name": "Kulturmanagement Tanz",
+    "website": "https://www.kulturmanagement.net/Stellenmarkt-Studijobs-Praktika",
     "positive_reviews": [],
     "negative_reviews": [],
     "pos_count": 0,
