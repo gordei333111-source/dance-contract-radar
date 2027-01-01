@@ -564,7 +564,7 @@
   },
   "hong_kong_ballet": {
     "name": "Hong Kong Ballet",
-    "website": "https://www.hkballet.com/engage/",
+    "website": "https://www.hkballet.com/academy/year-programme/",
     "positive_reviews": [],
     "negative_reviews": [],
     "pos_count": 0,
@@ -1015,6 +1015,16 @@
   "kulturmanagement_tanz": {
     "name": "Kulturmanagement Tanz",
     "website": "https://www.kulturmanagement.net/Stellenmarkt-Studijobs-Praktika",
+    "positive_reviews": [],
+    "negative_reviews": [],
+    "pos_count": 0,
+    "neg_count": 0,
+    "reviews_status": "No public web reviews found",
+    "red_flags": []
+  },
+  "musicaltheatreaudition": {
+    "name": "MusicalTheatreAudition",
+    "website": "https://www.musicaltheatreaudition.com/",
     "positive_reviews": [],
     "negative_reviews": [],
     "pos_count": 0,
