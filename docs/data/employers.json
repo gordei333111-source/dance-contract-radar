@@ -644,7 +644,7 @@
   },
   "tg__au_di_tions_com": {
     "name": "TG: au-di-tions.com",
-    "website": "https://t.me/au_di_tions/1741",
+    "website": "https://t.me/au_di_tions/1742",
     "positive_reviews": [],
     "negative_reviews": [],
     "pos_count": 0,
@@ -994,7 +994,7 @@
   },
   "kibbutz_contemporary_dance": {
     "name": "Kibbutz Contemporary Dance",
-    "website": "https://kcdc.co.il/en/courses-and-training/",
+    "website": "https://www.kcdc.co.il/en/",
     "positive_reviews": [],
     "negative_reviews": [],
     "pos_count": 0,
@@ -1025,6 +1025,16 @@
   "musicaltheatreaudition": {
     "name": "MusicalTheatreAudition",
     "website": "https://www.musicaltheatreaudition.com/",
+    "positive_reviews": [],
+    "negative_reviews": [],
+    "pos_count": 0,
+    "neg_count": 0,
+    "reviews_status": "No public web reviews found",
+    "red_flags": []
+  },
+  "entertainers_worldwide___cruise_dancers": {
+    "name": "Entertainers Worldwide — Cruise Dancers",
+    "website": "https://www.entertainersworldwidejobs.com/dancer-jobs/cruise-ship",
     "positive_reviews": [],
     "negative_reviews": [],
     "pos_count": 0,
